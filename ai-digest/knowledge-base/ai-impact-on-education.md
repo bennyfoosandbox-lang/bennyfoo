@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-11-27
-run_count: 109
-digest_count: 106
+last_run: 2026-11-28
+run_count: 110
+digest_count: 107
 entries:
   - fingerprint: deped-project-sabay-grade2-ai-screening-talaan-dropout-300-schools-nov2026
     title: "The Philippines will screen every Grade 2 pupil with an AI speech tool and extend its AI dropout warnings to 300 schools"
@@ -3990,12 +3990,65 @@ entries:
     digest: ai-impact-on-education-2026-Oct-20.html
     urls:
       - https://www.umt.edu/news/2026/10/102026cert.php
+  - fingerprint: college-board-breach-ai-tools-css-profile-offline-dec1-deadlines-nov2026
+    title: "College Board says attackers used AI tools to break into its signup system, knocking the CSS Profile offline days before aid deadlines"
+    first_seen: 2026-11-28
+    digest: ai-impact-on-education-2026-Nov-28.html
+    urls:
+      - https://newsroom.collegeboard.org/securityupdate
+      - https://startupfortune.com/college-board-takes-css-profile-offline-after-hack-it-ties-to-ai-tools/
+      - https://mlq.ai/news/college-board-confirms-breach-pauses-css-profile-cites-ai-tools/
+      - https://www.2-spyware.com/college-board-breach-ai-tools-css-profile-2026
+      - https://windowsforum.com/news/college-board-breach-ai-assisted-signup-exploit-disrupts-css-profile-and-triggers-password-resets.454473/
+      - https://dev.to/hackerme/college-board-data-breach-ai-tools-found-a-flaw-in-its-sign-up-page-is-yours-next-55p3
+  - fingerprint: korea-acting-minister-school-exam-ai-cheating-zero-scores-7989-metal-detectors-nov2026
+    title: "Update: South Korea brings its AI-cheating crackdown into every high school — zeros in all subjects, expulsion, and 7,989 metal detectors"
+    first_seen: 2026-11-28
+    digest: ai-impact-on-education-2026-Nov-28.html
+    urls:
+      - https://cyprus-mail.com/2026/11/24/south-korea-cracks-down-on-ai-assisted-exam-cheating
+      - https://www.thestandard.com.hk/world/article/349445/South-Korea-toughens-school-exam-rules-after-smart-device-cheating-scandal
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008861830
+      - https://www.koreatimes.co.kr/business/tech-science/20261125/govt-reviewing-various-technologies-to-prevent-ai-assisted-cheating-minister
+      - https://www.thenews.com.pk/latest/1424885-south-korea-tightens-high-school-exam-rules-with-metal-detectors-over-ai-cheating
+      - https://en.le360.ma/world/how-an-ai-cheating-scandal-shook-south-koreas-education-system-and-cost-a-minister-his-job_ZZNNSBIHUZAKFBBMMFKPN7F4BU/
+  - fingerprint: deped-guro-xl-apple-laptops-ai-training-iloilo-turnover-231725-nov2026
+    title: "The Philippines starts handing teachers laptops bundled with 'Guro XL' AI training"
+    first_seen: 2026-11-28
+    digest: ai-impact-on-education-2026-Nov-28.html
+    urls:
+      - https://www.manilatimes.net/2026/11/29/news/deped-provides-laptops-ai-training-to-teachers/2479475
+      - https://www.rappler.com/philippines/deped-apple-macbook-neo-laptops-teachers-staff-november-2026/
+      - https://tribune.net.ph/2026/11/03/deped-secures-172654-macbooks-at-p6900-below-retail-price
+      - https://gulfnews.com/technology/philippines-deped-buys-172000-macbooks-first-time-teacher-recipients-get-priority-1.500740676
+  - fingerprint: taiwan-academics-seminar-ban-general-purpose-ai-elementary-nov2026
+    title: "Taiwanese academics call for tighter school AI limits, including a ban on general-purpose AI for elementary pupils"
+    first_seen: 2026-11-28
+    digest: ai-impact-on-education-2026-Nov-28.html
+    urls:
+      - https://taipeitimes.com/News/taiwan/archives/2026/11/28/2003868544
+      - https://udn.com/news/story/6885/9519363
+  - fingerprint: child-online-africa-ghana-ai-coding-basic-curriculum-human-centred-dependency-nov2026
+    title: "Ghana child-safety group asks for a 'human-centred' AI curriculum, separating AI literacy from AI dependency"
+    first_seen: 2026-11-28
+    digest: ai-impact-on-education-2026-Nov-28.html
+    urls:
+      - https://www.myjoyonline.com/child-online-africa-urges-caution-over-ai-integration-in-basic-school-curriculum/
+      - https://www.ecofinagency.com/news-services/2611-61206-ghana-prepares-national-framework-to-regulate-ai-use-in-schools
+      - https://africa.com/top-10-news/ghana-adds-ai-and-coding-to-basic-education
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Nov-28 (Thanksgiving week; fallback window ~4 days)
+- **College Board says attackers used AI tools to break into its signup system, knocking the CSS Profile offline days before aid deadlines** — College Board breach tied to AI tools: CSS Profile and new-account creation offline from Thanksgiving, days before 1 Dec early aid deadlines; scores/exam content not accessed. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-28.html)
+- **Update: South Korea brings its AI-cheating crackdown into every high school — zeros in all subjects, expulsion, and 7,989 metal detectors** — Acting Education Minister Choi Eun-ok (24 Nov): smart device in a school test = zeros for every exam that day; expulsion (high school)/suspension (middle school) in serious cases; 7,989 metal detectors to 2,387 high schools, Wi-Fi off; university exam bans up to 10 years; science ministry studying jamming, watermarks, CCTV behaviour recognition. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-28.html)
+- **The Philippines starts handing teachers laptops bundled with "Guro XL" AI training** — DepEd turnover in Iloilo City (28–29 Nov): first use of Guro XL (DepEd + Apple) teacher programme on using computers and AI in lessons; 231,725 laptops contracted (169,008 MacBook Neo + 62,717 Windows); distribution through March 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-28.html)
+- **Taiwanese academics call for tighter school AI limits, including a ban on general-purpose AI for elementary pupils** — Taipei Times (28 Nov): academics at a Taipei seminar urge tighter limits on AI in schools incl. ban on general-purpose AI tools for elementary students; builds on MOE May 2026 position that commercial AI is unsuitable for under-13s. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-28.html)
+- **Ghana child-safety group asks for a "human-centred" AI curriculum, separating AI literacy from AI dependency** — Child Online Africa (25 Nov) urges Ghana government to adopt a human-centred approach to planned AI/coding in basic-school curriculum and draw a clear line between AI literacy and dependency; MoE had not responded; follows Minister Iddrisu’s 23 Nov Education Week announcement of a national AI-in-education framework. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-28.html)
 
 ## 2026-Nov-27 (fallback window ~2 weeks)
 - **The Philippines will screen every Grade 2 pupil with an AI speech tool and extend its AI dropout warnings to 300 schools** — DepEd's ECAIR: Project SABAY AI speech screener for Grade 2 learning/communication difficulties (~14.5 min vs up to 2 hrs) goes nationwide in 2027; Talaan AI dropout early-warning system expands to 300 schools. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-27.html)
