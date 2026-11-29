@@ -2,10 +2,60 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-11-28
-run_count: 121
-digest_count: 121
+last_run: 2026-11-29
+run_count: 122
+digest_count: 122
 entries:
+  - fingerprint: bp-wipro-3000-finance-staff-transfer-ai-first-finance-ops-nov2026
+    title: "bp is moving about 3,000 finance staff to Wipro, which will run its finance operations on an AI-first model"
+    first_seen: 2026-11-29
+    digest: using-ai-for-business-productivity-2026-Nov-29.html
+    urls:
+      - https://www.bp.com/press-and-publications/press-releases/bp-signs-strategic-partnership-with-wipro-to-build-best-in-class-finance-operations
+      - https://analyticsindiamag.com/ai-news/bp-to-transfer-3000-finance-employees-to-wipro-in-strategic-partnership
+      - https://ffnews.com/news/wipro-to-run-bp-s-finance-operations-with-an-ai-first-model-moving-around-3-000--1c760ed6
+      - https://itbrief.asia/story/bp-signs-wipro-deal-to-overhaul-finance-operations
+      - https://www.londondaily.news/bp-plans-to-transfer-3000-finance-staff-to-wipro-under-ai-led-deal/
+      - https://digidai.github.io/2026/11/26/bp-wipro-finance-worker-transfer/
+  - fingerprint: agoda-ai-developer-report-2026-four-in-five-usage-limits-sea-india-nov2026
+    title: "Agoda: four in five developers in Southeast Asia and India now work under AI usage limits"
+    first_seen: 2026-11-29
+    digest: using-ai-for-business-productivity-2026-Nov-29.html
+    urls:
+      - https://www.agoda.com/press/agoda-releases-ai-developer-report-2026-agentic-ai-adoption-outpaces-enterprise-readiness-across-southeast-asia-and-india/
+      - https://www.manilatimes.net/2026/11/27/tmt-newswire/pr-newswire/four-in-five-developers-in-southeast-asia-and-india-now-work-under-ai-usage-limits-agoda-report-finds/2478859
+      - https://aninews.in/news/business/four-in-five-developers-in-southeast-asia-and-india-now-work-under-ai-usage-limits-agoda-report-finds20261127103537/
+      - https://technode.global/prnasia/agoda-releases-ai-developer-report-2026-agentic-ai-adoption-outpaces-enterprise-readiness-across-southeast-asia-and-india/
+  - fingerprint: google-gemini-4-carbon-argon-api-prices-double-dec1-nov2026
+    title: "Gemini 4 API prices double on Tuesday as Google's introductory rates end"
+    first_seen: 2026-11-29
+    digest: using-ai-for-business-productivity-2026-Nov-29.html
+    urls:
+      - https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/
+      - https://www.ibtimes.sg/A000Ojt
+      - https://www.buildmvpfast.com/blog/gemini-4-argon-pricing-intro-rates-2026
+      - https://aionx.co/gemini-advanced-reviews/gemini-api-price-increase-december-2026/
+      - https://www.gartner.com/en/insights/gartner-first-takes/gemini-enterprise-pricing-changes-push-software-engineering-leaders-ai-finops
+  - fingerprint: personal-agents-muse-dots-byoa-shadow-agents-82pct-csa-nov2026
+    title: "Personal AI agents are arriving at work, and 82% of organisations have already found agents IT didn't know about"
+    first_seen: 2026-11-29
+    digest: using-ai-for-business-productivity-2026-Nov-29.html
+    urls:
+      - https://www.fastcompany.com/91623134/ai-agents-work-employees-risks
+      - https://cloudsecurityalliance.org/articles/the-shadow-ai-agent-problem-in-enterprise-environments
+      - https://itbrief.com.au/story/unknown-ai-agents-plague-82-of-enterprises-survey-finds
+      - https://news.bloomberglaw.com/business-and-practice/advanced-ai-agents-should-prompt-companies-to-act-fast-on-byod
+      - https://www.constellationr.com/insights/news/personal-ai-assistants-proliferate-and-so-will-governance-headaches
+  - fingerprint: swiss-ncsc-first-confirmed-ai-agent-cyberattacks-five-cases-nov2026
+    title: "Switzerland confirms its first cyberattacks carried out with AI agents, and four of five got in"
+    first_seen: 2026-11-29
+    digest: using-ai-for-business-productivity-2026-Nov-29.html
+    urls:
+      - https://www.bacs.admin.ch/en/26-ki-agenten-1-en
+      - https://thenextweb.com/news/switzerland-ai-agent-cyberattacks-critical-infrastructure
+      - https://cybersecuritynews.com/switzerland-ai-agent-cyberattacks/
+      - https://www.theepochtimes.com/world/switzerland-says-ai-agents-used-in-critical-infrastructure-cyberattacks-6130026
+      - https://news.sulat.com/2026/11/26/swiss-ai-agent-attacks/
   - fingerprint: sap-weighs-10000-job-cuts-ai-restructuring-bloomberg-nov2026
     title: "SAP is reportedly weighing at least 10,000 job cuts as it reorganises around AI"
     first_seen: 2026-11-28
@@ -5052,6 +5102,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Nov-29
+- **bp is moving about 3,000 finance staff to Wipro, which will run its finance operations on an AI-first model** — 25 Nov: ~3,000 bp finance employees in India, Hungary and Malaysia transfer to Wipro, which runs bp's core finance ops AI-first from 2027; bp keeps standards, controls, data and tech governance, PwC provides controls oversight; deal value and savings not disclosed. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-29.html)
+- **Agoda: four in five developers in Southeast Asia and India now work under AI usage limits** — 27 Nov: survey of 800+ developers/engineering leaders in 7 APAC markets (Jun–Aug fieldwork with Macramé); 4 in 5 under token quotas, usage caps or budget controls (governance as much as cost); 53% use agents in production workflows; 79% of AI tasks need human approval before production. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-29.html)
+- **Gemini 4 API prices double on Tuesday as Google's introductory rates end** — Introductory Gemini 4 Carbon/Argon API rates expire 30 Nov; from 1 Dec standard input $2→$4 and output $10→$20 per 1M tokens; Vertex intro discount was 50% credits back; Gemini 3.8 Flash rises 1 Jan 2027; consumer plans unchanged; list price, not negotiated contracts. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-29.html)
+- **Personal AI agents are arriving at work, and 82% of organisations have already found agents IT didn't know about** — Fast Company + coverage: consumer personal agents (Muse, Dots) linking to work email/calendars create a BYOD-style 'bring your own agent' problem; CSA survey: 82% found an unknown agent/workflow in past year, 41% more than once, while 68% claimed high visibility; main risk is data flowing to uncontracted vendors; surveys predate Muse/Dots. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-29.html)
+- **Switzerland confirms its first cyberattacks carried out with AI agents, and four of five got in** — 24 Nov NCSC advisory: first confirmed AI-agent cyberattacks in Switzerland, all known cases compromised victims; director Florian Schütz (SRF) later: five confirmed cases, three on infrastructure operators, four of five successful; tools termed agentic offensive frameworks (ARTEX, CyberStrikeAI cited as examples). [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-29.html)
 
 ## 2026-Nov-28
 - **SAP is reportedly weighing at least 10,000 job cuts as it reorganises around AI** — Bloomberg (26–27 Nov, unnamed sources): SAP weighing ≥10,000 cuts, ≥9% of ~110k staff; every department asked to find cuts, focus on product/engineering and sales; total not final, subject to labour talks; SAP declined to comment; follows 2024 restructuring (9–10k roles) and a July 2026 hiring freeze; German employment guarantee to 2028 may push cuts abroad. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-28.html)
