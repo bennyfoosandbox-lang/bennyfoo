@@ -2,10 +2,47 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-11-28
-run_count: 115
-digest_count: 115
+last_run: 2026-11-29
+run_count: 116
+digest_count: 116
 entries:
+  - fingerprint: openclaw-2026-11-11-stable-skill-workshop-oversized-skip-subagent-model-inherit-zsh-approval-gemini-2-5-doctor-nov28
+    title: "OpenClaw 2026.11.11 stops one oversized skill from breaking the Skill Workshop, and warns before Gemini 2.5 is rerouted on 1 Dec"
+    first_seen: 2026-11-29
+    digest: essential-skill-md-for-productivity-2026-Nov-29.html
+    urls:
+      - https://github.com/openclaw/openclaw/releases/tag/v2026.11.11
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.11.11.md
+      - https://www.npmjs.com/package/openclaw
+  - fingerprint: qwen-code-0-29-0-external-workspace-session-skill-catalogs-cross-session-userpromptsubmit-hook-autofix-skill-rules-nov28
+    title: "Qwen Code 0.29.0 lets hosts hand a managed session its own skill catalog, and runs prompt hooks on messages sent from other sessions"
+    first_seen: 2026-11-29
+    digest: essential-skill-md-for-productivity-2026-Nov-29.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0
+      - https://github.com/QwenLM/qwen-code/pull/18099
+      - https://www.npmjs.com/package/@qwen-code/qwen-code
+  - fingerprint: hermes-agent-v0-23-5-plugin-oauth-redirect-pin-plugin-api-turn-origin-cron-default-plugins-preflight-nov27
+    title: "Hermes Agent 0.23.5 gives plugins more to work with and checks default plugins before the gateway starts"
+    first_seen: 2026-11-29
+    digest: essential-skill-md-for-productivity-2026-Nov-29.html
+    urls:
+      - https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5
+      - https://www.npmjs.com/package/hermes-agent
+  - fingerprint: opencode-2-4-0-2-4-2-automations-plugin-auto-update-mcp-events-agent-instructions-report-skill-nov23-26
+    title: "OpenCode 2.4 adds scheduled automations and plugins that update themselves, and 2.4.2 lets plugins give agents their own instructions (from 23–26 Nov)"
+    first_seen: 2026-11-29
+    digest: essential-skill-md-for-productivity-2026-Nov-29.html
+    urls:
+      - https://github.com/anomalyco/opencode/releases/tag/v2.4.0
+      - https://github.com/anomalyco/opencode/releases/tag/v2.4.2
+  - fingerprint: microsoft-apm-0-39-0-0-39-1-exact-refs-transitive-mcp-allow-sibling-skill-links-nov25-26
+    title: "Microsoft APM 0.39 makes skill and agent installs faster and stricter, and 0.39.1 fixes links between sibling skills (from 25–26 Nov)"
+    first_seen: 2026-11-29
+    digest: essential-skill-md-for-productivity-2026-Nov-29.html
+    urls:
+      - https://github.com/microsoft/apm/releases/tag/v0.39.0
+      - https://github.com/microsoft/apm/releases/tag/v0.39.1
   - fingerprint: copilot-cli-1-0-117-stable-1-0-118-0-1-org-agent-models-sandbox-hooks-readonly-mcp-enable-disable-nov27
     title: "Copilot CLI 1.0.117 reaches stable with tighter MCP and extension approvals, and 1.0.118 pre-releases keep Git hooks read-only in sandboxes"
     first_seen: 2026-11-28
@@ -3842,6 +3879,15 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Nov-29
+- **OpenClaw 2026.11.11 stops one oversized skill from breaking the Skill Workshop, and warns before Gemini 2.5 is rerouted on 1 Dec** — OpenClaw 2026.11.11 stable (npm 28 Nov 04:05 UTC; 90 changes, 100 PRs, 40 contributors): Skill Workshop skips+logs oversized learned skill with stray Markdown instead of failing pass (#204881); forked subagent heap fix (#203595), 60s subagent wait (#205476), subagent results keep inherited model (#204896); zsh -O/+O shell approval binding (#204554); secrets apply keeps other accounts' only key (#198880); Doctor warns Gemini 2.5 Pro/Flash before 1 Dec reroute (#205301); context-engine subagent hook transient failures no longer quarantine plugin (#204983); false incomplete-MCP warning fix (#205473). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-29.html)
+- **Qwen Code 0.29.0 lets hosts hand a managed session its own skill catalog, and runs prompt hooks on messages sent from other sessions** — Qwen Code 0.29.0 stable (28 Nov ~10:23 UTC, 67 PRs): #18099 external Workspace session creation accepts caller-supplied session skill catalogs (content-only, pinned, in creation receipt, through admission/Harness/recovery; extensions/hooks/MCP stay closed; DataAgent 409 -> 200 with 16 default skills); #18450 target session's UserPromptSubmit hook runs on cross-session prompts; /autofix-pr --watch per-round approval (#18521) + in-place skill rules hardening (#18546); workspace memory across worktrees with /memory migrate-worktree (#18230). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-29.html)
+- **Hermes Agent 0.23.5 gives plugins more to work with and checks default plugins before the gateway starts** — Hermes Agent v0.23.5 (27 Nov; GitHub 28 Nov 03:20; npm 28 Nov 10:32 UTC; ~338 PRs, 1,262 commits; curated notes deferred to v0.24.0): plugin OAuth redirect URI pinning; plugin API for turn origin, session creation, cron scheduling, gateway silence; profile rename/move/remove fixes for plugin work; bounded default-plugins preflight before local gateway; read_file negative offsets + directory listing; search_files completeness signal; Solstice provider on stateless Interactions API. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-29.html)
+- **OpenCode 2.4 adds scheduled automations and plugins that update themselves, and 2.4.2 lets plugins give agents their own instructions (from 23–26 Nov)** — OpenCode 2.4.0 (23 Nov 09:22): automations — prompt/Code Mode/shell on once/interval/cron/MCP event (#65296, #65186), shell approval at creation, "automations": false; plugin auto-update for @latest/ranges/git semver every 24h with rollback (#64764, #65052, #65056); MCP protocol newest-first fallback (#65282); MCP Events beta (#65271, #65673); config reload only on feeding files, not skill edits (#62158). 2.4.1 (23 Nov): plugin automation API. 2.4.2 (26 Nov): plugins give agents per-agent instructions without cache invalidation; report skill checks docs/duplicates; automations survive failed runs; web fetch Always allow scoped to site; MCP sign-in with query-string URLs. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-29.html)
+- **Microsoft APM 0.39 makes skill and agent installs faster and stricter, and 0.39.1 fixes links between sibling skills (from 25–26 Nov)** — Microsoft APM 0.39.0 (25 Nov 12:56): ~2.4x faster fresh installs, 3-7x faster no-op reinstalls; breaking: exact origin branch/tag refs, transitive MCP needs mcp.allow under org policy (or mcp.trust_transitive), 0.38 --trust-transitive-mcp servers removed unless apm approve, blocking policy enforces scripts/unmanaged_files/max_depth (#4853), helper tools resolved only from PATH outside project; .claude/rules/ layout kept for install-only (#5394). 0.39.1 (26 Nov): agent links to sibling skill point to deployed skill not apm_modules/ (#5523). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-29.html)
+
+Note: Scanned about 100 candidate links from 6 web searches, npm registry timestamps for 12 agent CLIs and the skills CLI, and the latest release and commit pages for Claude Code, Codex, Copilot CLI, Gemini CLI, Qwen Code, OpenClaw, Hermes Agent, OpenCode, Microsoft APM, google/skills, anthropics/skills, anthropics/claude-plugins-official, addyosmani/agent-skills, obra/superpowers, openai/skills and github/awesome-copilot. Firecrawl was skipped as instructed (web search only). Items 1, 2 and 3 are from 27–28 Nov, inside the 24-hour window. It was a quiet US holiday weekend, so the window was widened to 7 days for items 4 and 5 (OpenCode 2.4, 23–26 Nov; Microsoft APM 0.39, 25–26 Nov), which had not been covered before. Skipped 17 candidates already in the knowledge base, including Copilot CLI 1.0.118-0, -1 and -2, the three 27 Nov google/skills Cloud Operator commits, skills CLI 1.9.1, OpenClaw 2026.12.1-beta.1, Claude Code 2.1.332, Codex 0.172.0, Gemini CLI 0.71.1, superpowers 7.0.2, addyosmani/agent-skills 0.6.18, Perplexity Brain skills, Google AdMob skills, DOE Genesis Agent Skills and Claude's manufacturing plugin. Held back: Codex 0.174.0 alphas and Amp nightly builds (no release notes), Crush 0.104.0 (onboarding only). No new commits since 27 Nov in google/skills, anthropics/skills, claude-plugins-official or awesome-copilot. docs.openclaw.ai was unreachable from the run network, so OpenClaw details come from its GitHub changelog. GitHub compare pages for Hermes 0.23.5 timed out, so its item uses the release summary only.
 
 ## 2026-Nov-28
 - **Copilot CLI 1.0.117 reaches stable with tighter MCP and extension approvals, and 1.0.118 pre-releases keep Git hooks read-only in sandboxes** — Copilot CLI 1.0.117 stable (27 Nov ~13:04 UTC, npm Latest): promotes 1.0.117-x fixes (MCP approval no longer covers built-ins, autopilot asks per extension, Forge reject restores skill assets, starts without plugins on bad config.json); custom agents explicit tool opt-in, subagents honour agent-file tool list without prompt, background agents resume after restart, Assisted Permissions asks before branch/package install in plan mode, retry once on request. 1.0.118-0 (27 Nov ~20:09): org custom agents use configured model without --model; readwritePaths sandbox keeps Git config + hooks read-only; null anyOf MCP output schema fix; Windows marketplace git auth no extra console. 1.0.118-1 (~23:01): concurrent copilot mcp enable/disable preserved. 1.0.118-2 (28 Nov ~00:57) history-nav fix only. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-28.html)
