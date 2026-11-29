@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-11-28
-run_count: 110
-digest_count: 107
+last_run: 2026-11-29
+run_count: 111
+digest_count: 108
 entries:
   - fingerprint: deped-project-sabay-grade2-ai-screening-talaan-dropout-300-schools-nov2026
     title: "The Philippines will screen every Grade 2 pupil with an AI speech tool and extend its AI dropout warnings to 300 schools"
@@ -4036,12 +4036,66 @@ entries:
       - https://www.myjoyonline.com/child-online-africa-urges-caution-over-ai-integration-in-basic-school-curriculum/
       - https://www.ecofinagency.com/news-services/2611-61206-ghana-prepares-national-framework-to-regulate-ai-use-in-schools
       - https://africa.com/top-10-news/ghana-adds-ai-and-coding-to-basic-education
+  - fingerprint: england-national-curriculum-overhaul-ai-media-literacy-computing-gcse-powell-nov2026
+    title: "England’s once-in-a-generation curriculum overhaul writes AI and algorithm literacy into every key stage"
+    first_seen: 2026-11-29
+    digest: ai-impact-on-education-2026-Nov-29.html
+    urls:
+      - https://www.lbc.co.uk/article/education-secretary-curriculum-overhaul-5Hjdnh2_2/
+      - https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap
+      - https://www.newshub.co.uk/politics/2026/11/29/englands-curriculum-overhaul-oracy-ai-literacy-and-citizenship/
+      - https://www.aol.co.uk/articles/pupils-learn-disagree-agreeably-curriculum-000100000.html
+      - https://greatdriffieldradio.co.uk/uk/less-science-and-geography-but-students-will-learn-about-financial-scams-and-ai-in-curriculum-overhaul/
+      - https://www.yahoo.com/news/world/articles/pupils-ai-education-plea-downing-105749799.html
+      - https://uk.headtopics.com/news/gateshead-and-durham-pupils-take-ai-literacy-plea-to-90285002
+  - fingerprint: uae-moe-parents-guide-ai-education-12-tools-seven-data-types-nov2026
+    title: "The UAE gives parents an official AI guide — naming 12 tools and seven kinds of data children must never share"
+    first_seen: 2026-11-29
+    digest: ai-impact-on-education-2026-Nov-29.html
+    urls:
+      - https://gulfnews.com/uae/education/ministry-of-education-lists-12-ai-tools-for-safe-and-responsible-classroom-use-1.500764221
+      - https://gulfnews.com/uae/education/uae-schools-seven-types-of-information-students-should-never-share-with-ai-tools-1.500764823
+      - https://www.thenationalnews.com/news/uae/2026/11/27/uae-unveils-parental-guide-to-ai-to-champion-responsible-use-of-technology/
+      - https://windowsforum.com/news/uae-school-ai-rules-four-approved-classroom-tools-vs-12-in-parents-guide.454436/
+  - fingerprint: korea-csat-perfect-scorers-stay-anonymous-ai-cheating-suspicion-nov2026
+    title: "Korea’s perfect CSAT scorers go into hiding — because a perfect score now looks like AI cheating"
+    first_seen: 2026-11-29
+    digest: ai-impact-on-education-2026-Nov-29.html
+    urls:
+      - https://www.koreatimes.co.kr/southkorea/education/20261127/csat-perfect-scorers-shun-spotlight-amid-ai-cheating-suspicions
+      - https://www.koreajoongangdaily.com/korea/once-respected-now-suspected-this-years-csat-top-scorers-choose-to-stay-anonymous/12992111
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008866042
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008865165
+  - fingerprint: abc-asia-exams-ai-smart-glasses-arms-race-taiwan-china-korea-nov2026
+    title: "From Seoul to Taipei to the gaokao, Asia’s high-stakes exams are in an AI-wearables arms race"
+    first_seen: 2026-11-29
+    digest: ai-impact-on-education-2026-Nov-29.html
+    urls:
+      - https://www.abc.net.au/news/2026-11-26/asia-exams-and-ai-smart-glasses-cheating/107419882
+      - https://economy.ac/news/2026/11/202611300618
+      - https://www.newsminimalist.com/articles/ai-and-smart-glasses-threaten-asias-exam-integrity-92ee6dce
+      - https://au.headtopics.com/news/even-buttons-on-clothes-are-suspect-after-asia-s-exam-90184145
+  - fingerprint: us-school-boards-late-nov-2026-ai-wearables-ban-lawrence-county-clarksville-slcusd
+    title: "US school boards keep writing AI rules district by district — from a smart-glasses ban to a stalled three-year plan"
+    first_seen: 2026-11-29
+    digest: ai-impact-on-education-2026-Nov-29.html
+    urls:
+      - https://radio7media.com/2026/11/20/lawrence-county-school-board-approves-policy-targeting-ai-enabled-wearables/
+      - https://www.thegraphic.org/2026/11/24/clarksville-school-board-approves-ai-policy/
+      - https://wisevoter.com/world/us/ca/san-luis-obispo/2026/11/27/san-luis-coastal-ai-classroom-plan-parent-pushback
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Nov-29 (Thanksgiving weekend; fallback window ~12 days for item 5)
+- **England’s once-in-a-generation curriculum overhaul writes AI and algorithm literacy into every key stage** — Powell preview 29 Nov, formal publication 30 Nov: algorithm/AI-content literacy (primary: misleading content; secondary: bias), broader Computing GCSE with data+AI, Year 6 oracy test, compulsory financial ed, KS3 restored; science/geography GCSE content cut; Tory 'dumbing down' criticism. Gateshead/Durham primary pupils' AI-literacy petition to No 10. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-29.html)
+- **The UAE gives parents an official AI guide — naming 12 tools and seven kinds of data children must never share** — MoE Parents' Guide to AI in Education (~26–27 Nov): 12 tools listed (Canva, ImagineArt, Suno, Lovable, Perplexity, NotebookLM, Manus, Falcon, Claude, Gemini, ChatGPT 5, Copilot); 7 data types never to share; tension with 4-tool classroom whitelist and under-13 ban. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-29.html)
+- **Korea’s perfect CSAT scorers go into hiding — because a perfect score now looks like AI cheating** — Korea Times/JoongAng/SBS 27 Nov: ≥3 provisional perfect CSAT scorers stay anonymous; Veritatis Alpha won't name them; official scores 11 Dec; plan to cross-check AI-service logs with telecom records; LEET perfect-scorer suspicion context. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-29.html)
+- **From Seoul to Taipei to the gaokao, Asia’s high-stakes exams are in an AI-wearables arms race** — ABC News 26 Nov regional analysis: Taiwan zero-for-possession rule after NTU June disqualification; China gaokao smart-glasses security gates; Korea 12 smart-glasses cases in qualification exams May–Nov; buttons scrutinised; experts urge assessment redesign over security. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-29.html)
+- **US school boards keep writing AI rules district by district — from a smart-glasses ban to a stalled three-year plan** — Lawrence County TN wearables/smart-glasses restriction (19 Nov); Clarksville AR AI policy for operations and classrooms (17 Nov, reported 24 Nov); San Luis Coastal USD three-year AI plan stalled after parent pushback at 17 Nov meeting, returns Feb/Mar. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-29.html)
 
 ## 2026-Nov-28 (Thanksgiving week; fallback window ~4 days)
 - **College Board says attackers used AI tools to break into its signup system, knocking the CSS Profile offline days before aid deadlines** — College Board breach tied to AI tools: CSS Profile and new-account creation offline from Thanksgiving, days before 1 Dec early aid deadlines; scores/exam content not accessed. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-28.html)
