@@ -2,10 +2,42 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-11-29
-run_count: 111
-digest_count: 108
+last_run: 2026-11-30
+run_count: 112
+digest_count: 109
 entries:
+  - fingerprint: china-moe-ai-literacy-framework-2026-edition-primary-secondary-quality-evaluation-nov2026
+    title: "China issues a national AI-literacy framework for every primary and secondary pupil, and makes it part of how schools are judged"
+    first_seen: 2026-11-30
+    digest: ai-impact-on-education-2026-Nov-30.html
+    urls:
+      - https://www.globaltimes.cn/page/202611/1375330.shtml
+      - https://en.people.cn/n3/2026/1130/c90000-20524578.html
+      - https://pandaily.com/ministry-of-education-ai-literacy-framework-2026-edition
+      - https://www.aiaffairs.com/government/china-ai-literacy-framework-school-students-2026/
+      - https://asiadaily.org/news/21769/
+  - fingerprint: korea-csat-ai-cheating-10-year-ban-bill-passes-education-subcommittee-nov2026
+    title: "Update: South Korea’s 10-year exam ban for AI cheating on the CSAT clears its first legislative vote"
+    first_seen: 2026-11-30
+    digest: ai-impact-on-education-2026-Nov-30.html
+    urls:
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008870711
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008870442
+      - https://www.koreajoongangdaily.com/korea/parliamentary-education-subcommittee-passes-10year-ban-for-cheating-on-csat/12998423
+      - https://en.sedaily.com/politics/2026/11/30/ai-cheating-on-koreas-college-entrance-exam-to-bring-10
+      - https://korean-vibe.com/article/179568438860105
+  - fingerprint: lausd-blocks-google-ai-overviews-weighs-dropping-google-products-ap-nov2026
+    title: "Update: Los Angeles quietly strips Google’s AI from student searches and starts asking whether it needs Google at all"
+    first_seen: 2026-11-30
+    digest: ai-impact-on-education-2026-Nov-30.html
+    urls:
+      - https://ktla.com/news/ap-us-news/ap-as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features/
+      - https://abcnews.com/Technology/wireStory/google-threatens-cut-schools-search-access-los-angeles-138476437
+      - https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features
+      - https://abc7.com/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041/
+      - https://www.fastcompany.com/91649464/it-was-talk-playground-googles-ai-features-blocked-la-school-officials
+      - https://edsource.org/updates/lausd-blocks-students-from-google-ai-following-ultimatum
+      - https://rollingout.com/2026/11/28/los-angeles-schools-google-ai/
   - fingerprint: deped-project-sabay-grade2-ai-screening-talaan-dropout-300-schools-nov2026
     title: "The Philippines will screen every Grade 2 pupil with an AI speech tool and extend its AI dropout warnings to 300 schools"
     first_seen: 2026-11-27
@@ -4089,6 +4121,11 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Nov-30 (short digest: 3 items; item 3 from 72h fallback window)
+- **China issues a national AI-literacy framework for every primary and secondary pupil, and makes it part of how schools are judged** — MoE AI literacy framework (2026 ed.): 4 dimensions (values/knowledge/skills/thinking), 12 indicators, staged primary→junior→senior high; notice ~26 Nov, bulletin 30 Nov; AI literacy folded into school-quality and student evaluation; Q&A warns against exam-ification/workload. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-30.html)
+- **Update: South Korea’s 10-year exam ban for AI cheating on the CSAT clears its first legislative vote** — Education Committee bill-review subcommittee (30 Nov) passes Higher Education Act amendment: serious CSAT cheating incl. AI devices → results voided + 10-year ban (was 1 yr); device possession → 1 yr; legal basis for bounty system; retroactivity to 19 Nov CSAT disputed (L&J committee). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-30.html)
+- **Update: Los Angeles quietly strips Google’s AI from student searches and starts asking whether it needs Google at all** — AP (27–28 Nov): LAUSD (~500k students) quietly disables Google AI Overviews on student devices (AI Mode off since start of year), no formal announcement; district reviewing whether Google Search/products still serve learning; districts weigh dropping Google absent permanent AI-off option. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-30.html)
 
 ## 2026-Nov-29 (Thanksgiving weekend; fallback window ~12 days for item 5)
 - **England’s once-in-a-generation curriculum overhaul writes AI and algorithm literacy into every key stage** — Powell preview 29 Nov, formal publication 30 Nov: algorithm/AI-content literacy (primary: misleading content; secondary: bias), broader Computing GCSE with data+AI, Year 6 oracy test, compulsory financial ed, KS3 restored; science/geography GCSE content cut; Tory 'dumbing down' criticism. Gateshead/Durham primary pupils' AI-literacy petition to No 10. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-29.html)
