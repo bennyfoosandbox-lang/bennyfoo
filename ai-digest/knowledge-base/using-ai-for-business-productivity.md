@@ -2,10 +2,62 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-11-29
-run_count: 122
-digest_count: 122
+last_run: 2026-11-30
+run_count: 123
+digest_count: 123
 entries:
+  - fingerprint: openai-agent-builder-evals-shutdown-nov30-2026
+    title: "OpenAI's Agent Builder shuts down today, and teams have to rebuild their workflows in the Agents SDK or as ChatGPT workspace agents"
+    first_seen: 2026-11-30
+    digest: using-ai-for-business-productivity-2026-Nov-30.html
+    urls:
+      - https://community.openai.com/t/deprecation-notice-agent-builder/1382650
+      - https://community.openai.com/t/deprecation-notice-prompt-objects-in-the-api-will-be-shut-down-on-november-30th-2026/1382593
+      - https://kingy.ai/ai-launch-tracker/openai-agent-builder-is-scheduled-to-shut-down-november-30/
+      - https://dev.to/jangwook_kim_e31e7291ad98/openai-agent-builder-and-evals-winddown-migration-checklist-4no7
+      - https://www.creativeainews.com/articles/openai-agent-builder-deprecated-november-2026/
+      - https://pickaxe.co/post/openai-agent-builder-deprecation
+  - fingerprint: adobe-salesforce-black-friday-2026-actuals-ai-traffic-conversion
+    title: "Black Friday results: US online sales hit a record $13.1 billion, AI-referred visits doubled, and those shoppers converted 68% better"
+    first_seen: 2026-11-30
+    digest: using-ai-for-business-productivity-2026-Nov-30.html
+    urls:
+      - https://thebostonreport.com/2026/11/29/adobe-black-friday-online-sales-record-13-1-billion-2026
+      - https://dailyaibrief.com/news/ai-shopping-traffic-converted-better-black-friday-2026-i4FNC4il
+      - https://marketingnewsroom.com/ecommerce/us-black-friday-online-spend-adobe-ai-traffic/
+      - https://techstrong.ai/articles/ai-drives-record-online-holiday-sales-black-friday-store-traffic-dips/
+      - https://newslantern.com/news/25991/2026-11-29/black-friday-2026-online-sales-hit-record-13-1-billion-as-tech
+      - https://www.byteseu.com/2555856/
+  - fingerprint: aws-forward-deployed-engineering-partner-competency-reinvent-2026
+    title: "AWS launches a Forward Deployed Engineering Competency at re:Invent, aiming to get partners' agent projects into production in 45 to 90 days"
+    first_seen: 2026-11-30
+    digest: using-ai-for-business-productivity-2026-Nov-30.html
+    urls:
+      - https://wisevoter.com/world/2026/11/30/aws-forward-deployed-engineering-ai-competency
+      - https://aws.amazon.com/blogs/apn/introducing-forward-deployed-engineering-for-partners-winning-the-future-of-enterprise-ai/
+      - https://aws.amazon.com/jp/blogs/apn/new-fde-pathways-for-aws-partners-get-ready-for-production-agentic-ai-delivery/
+      - https://wisevoter.com/world/2026/11/29/anthropic-openai-forward-deployed-engineering-firms
+      - https://leadbeyond.de/insights/ai-labs-buying-consulting-firms/
+  - fingerprint: ecb-consumer-survey-44pct-euro-workers-weekly-ai-uneven-output-nov2026
+    title: "ECB: 44% of euro-area workers now use AI at work every week, but many see no extra output because checking it takes time"
+    first_seen: 2026-11-30
+    digest: using-ai-for-business-productivity-2026-Nov-30.html
+    urls:
+      - https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html
+      - https://mobileworldlive.com/europe/skills-gap-threatens-europes-ai-productivity-gains-report-finds
+      - https://dailyaibrief.com/news/ecb-euro-area-workers-ai-use-weekly-HJvZciLb
+      - https://www.briefs.co/news/euro-area-workers-lean-on-ai-as-much-as-u-s-peers-ecb-resear/
+      - https://explainx.ai/blog/ecb-euro-area-weekly-ai-work-adoption-november-2026
+  - fingerprint: intuit-quickbooks-uk-smb-ai-adoption-88pct-overtakes-us-nov2026
+    title: "Intuit QuickBooks: UK small businesses have overtaken US ones in regular AI use for the first time"
+    first_seen: 2026-11-30
+    digest: using-ai-for-business-productivity-2026-Nov-30.html
+    urls:
+      - https://www.bytestart.co.uk/news-insights/uk-small-business-ai-adoption/
+      - https://www.techradar.com/pro/uk-smbs-are-now-using-more-ai-than-their-american-counterparts
+      - https://www.itpro.com/cybersecurity/uk-small-businesses-are-charging-ahead-on-ai-adoption
+      - https://www.smetoday.co.uk/news/uk-small-businesses-overtake-us-in-ai-adoption-for-first-time-as-firms-use-technology-to-drive-growth/
+      - https://www.credit-connect.co.uk/drafts/uk-small-businesses-overtake-us-in-ai-adoption/
   - fingerprint: bp-wipro-3000-finance-staff-transfer-ai-first-finance-ops-nov2026
     title: "bp is moving about 3,000 finance staff to Wipro, which will run its finance operations on an AI-first model"
     first_seen: 2026-11-29
@@ -5102,6 +5154,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Nov-30
+- **OpenAI's Agent Builder shuts down today, and teams have to rebuild their workflows in the Agents SDK or as ChatGPT workspace agents** — Agent Builder shutdown 30 Nov (notice 3 Jun; Evals read-only 31 Oct; Prompt Objects also end 30 Nov); routes = Agents SDK code export or ChatGPT workspace agent; ChatKit stays but Agent-Builder-hosted integrations need own backend; export doesn't convert workflow graph, determinism not guaranteed; fate of published workflows unstated. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-30.html)
+- **Black Friday results: US online sales hit a record $13.1 billion, AI-referred visits doubled, and those shoppers converted 68% better** — Adobe actuals: BF $13.1B (+11.1%, beat $12.9B forecast), Thanksgiving $7.1B (+10.4%); AI-referred visits +100% BF / +162% Thanksgiving; AI traffic converts 68% better (vs 38% gap in 2025); AI share of sales undisclosed. Salesforce: US online orders +5%, AI traffic +67%. Cyber Monday forecast $15.1B. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-30.html)
+- **AWS launches a Forward Deployed Engineering Competency at re:Invent, aiming to get partners' agent projects into production in 45 to 90 days** — 30 Nov re:Invent: AWS FDE Competency for Advanced/Premier partners holding AI + Data competencies with dedicated FDE practice; target 45–90 days to production; builds on $1B AWS FDE org (Jun) and Skill Builder FDE credentials; partner count and measurement unstated. Context: OpenAI (DeployCo, Tomoro) + Anthropic (Ode) ~800 FDEs combined (Barron's estimate, undisclosed). [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-30.html)
+- **ECB: 44% of euro-area workers now use AI at work every week, but many see no extra output because checking it takes time** — ECB blog 27 Nov (Consumer Expectations Survey, Aug 2026): 44% of employed euro-area consumers use AI weekly at work, ~18% daily (≈US rates); ~56% say more work done, 47% better quality; no-gain users cite time checking/correcting output; barriers = skills gaps, privacy/security. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-30.html)
+- **Intuit QuickBooks: UK small businesses have overtaken US ones in regular AI use for the first time** — QuickBooks Small Business Insights Oct 2026 wave (UK n≈1,004, ≤100 staff): UK regular AI use 88% (from 68%), first time ahead of US; daily 48% (from 30%); 79% of UK users say productivity improved (highest of UK/US/CA/AU); cost pressure cited; 87% regular use across all four countries; perceptions not measured gains. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-30.html)
 
 ## 2026-Nov-29
 - **bp is moving about 3,000 finance staff to Wipro, which will run its finance operations on an AI-first model** — 25 Nov: ~3,000 bp finance employees in India, Hungary and Malaysia transfer to Wipro, which runs bp's core finance ops AI-first from 2027; bp keeps standards, controls, data and tech governance, PwC provides controls oversight; deal value and savings not disclosed. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-29.html)
