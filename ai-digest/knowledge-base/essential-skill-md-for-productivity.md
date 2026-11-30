@@ -2,10 +2,49 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-11-29
-run_count: 116
-digest_count: 116
+last_run: 2026-11-30
+run_count: 117
+digest_count: 117
 entries:
+  - fingerprint: openclaw-2026-11-12-plugin-reload-no-restart-mcp-webhook-id-subagent-crash-settle-12-1-beta-2-mcp-servers-live-skill-workshop-drafts-nov29
+    title: "OpenClaw 2026.11.12 lets you reload plugins without restarting, and 2026.12.1-beta.2 picks up new MCP servers live and fixes Skill Workshop drafts"
+    first_seen: 2026-11-30
+    digest: essential-skill-md-for-productivity-2026-Nov-30.html
+    urls:
+      - https://github.com/openclaw/openclaw/releases/tag/v2026.11.12
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.11.12.md
+      - https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.2
+      - https://www.npmjs.com/package/openclaw
+  - fingerprint: awesome-copilot-intent-drift-skill-6367-roslyn-analyzers-markup-6552-nov30
+    title: "A new intent-drift skill in awesome-copilot checks a diff against the original request and reverts only what's out of scope"
+    first_seen: 2026-11-30
+    digest: essential-skill-md-for-productivity-2026-Nov-30.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/6367
+      - https://github.com/github/awesome-copilot/blob/main/skills/intent-drift/SKILL.md
+      - https://github.com/github/awesome-copilot/pull/6552
+  - fingerprint: awesome-copilot-typescript-mcp-plugin-2-0-0-sdk-2x-6650-nov30
+    title: "awesome-copilot's TypeScript MCP plugin goes to 2.0.0 for MCP TypeScript SDK 2.x"
+    first_seen: 2026-11-30
+    digest: essential-skill-md-for-productivity-2026-Nov-30.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/6650
+      - https://github.com/github/awesome-copilot/commits/main
+  - fingerprint: google-skills-cloud-operator-url-not-found-org-viewer-networking-observability-1-0-9-load-balancing-nov29
+    title: "Google's Cloud Operator skills explain the console's \"URL not found\", and its networking skill learns to troubleshoot load balancers"
+    first_seen: 2026-11-30
+    digest: essential-skill-md-for-productivity-2026-Nov-30.html
+    urls:
+      - https://github.com/google/skills/commit/99c3005
+      - https://github.com/google/skills/commit/f2e883f
+      - https://github.com/google/skills/commits/main
+  - fingerprint: qwen-code-0-29-1-touch-skill-menu-worktree-root-shared-external-workspace-autofix-pr-audits-nov29
+    title: "Qwen Code 0.29.1 fixes the skill menu on touch screens and adds a worktree.root setting"
+    first_seen: 2026-11-30
+    digest: essential-skill-md-for-productivity-2026-Nov-30.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1
+      - https://www.npmjs.com/package/@qwen-code/qwen-code
   - fingerprint: openclaw-2026-11-11-stable-skill-workshop-oversized-skip-subagent-model-inherit-zsh-approval-gemini-2-5-doctor-nov28
     title: "OpenClaw 2026.11.11 stops one oversized skill from breaking the Skill Workshop, and warns before Gemini 2.5 is rerouted on 1 Dec"
     first_seen: 2026-11-29
@@ -3879,6 +3918,15 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Nov-30
+- **OpenClaw 2026.11.12 lets you reload plugins without restarting, and 2026.12.1-beta.2 picks up new MCP servers live and fixes Skill Workshop drafts** — OpenClaw 2026.11.12 stable (npm 29 Nov 05:42 UTC; 89 PRs, 38 contributors; no skill entries): plugins reload after prep worker exits without Gateway restart (#206687), /readyz stays up during drain (#206299), MCP Events webhook-id != eventId accepted (#206614), restart settles crashed subagent runs + notifies parent (#206437), Always-allow automations survive upgrade (#206456), Signal /approve unblocked (#194034), IMAP sender match (#206758), SSRF IPv6 allowlist (#204027). 2026.12.1-beta.2 pre-release (29 Nov, ~270 PRs): Skill Workshop archived version restore / drafts applied once / inventory compat (#206182, #205913, #207038), workspace skills during automation recovery (#201747), new MCP servers without restart (#206730), idle stdio MCP released (#205117), plugin reload (#206687), subagent fixes (#206548, #206435, #206441), baseline setup no longer writes starter files or git init (#206517). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-30.html)
+- **A new intent-drift skill in awesome-copilot checks a diff against the original request and reverts only what's out of scope** — github/awesome-copilot PR #6367 (merged 30 Nov, shauryagangrade): new skills/intent-drift (SKILL.md + examples/real-session.md from Copilot CLI 1.0.109 cart-test session); states request + acceptance test, inspects staged/unstaged/untracked, splits mixed hunks, reverts out-of-scope only, reruns check; verdicts on track / drifted (uncorrected) / drifted (corrected); git-only, replaces heuristic scoring version #6242. PR #6552 (AArnott, merged 30 Nov, c3457f7): roslyn-analyzers skill documents {|DiagnosticId:code|} and {|#n:code|}+WithLocation(n) instead of WithSpan, trimmed 514 -> <500 lines for Vally lint. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-30.html)
+- **awesome-copilot's TypeScript MCP plugin goes to 2.0.0 for MCP TypeScript SDK 2.x** — github/awesome-copilot PR #6650 (burakkaygusuz, opened 28 Nov, merged 30 Nov, cdeb649): typescript-mcp-development plugin 2.0.0 for MCP TS SDK 2.x (v2.4.0) + spec 2026-07-28; typescript-mcp-server-generator skill new template (stdio default, zod 4, Vitest 5, versionNegotiation 2026-07-28), Gotchas section, Streamable HTTP moved to references/streamable-http.md; agent renamed TypeScript MCP Expert; instructions for registerTool/serveStdio/createMcpHandler; Node 22.12 minimum; risk scan 9 medium (npx/unpinned versions). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-30.html)
+- **Google's Cloud Operator skills explain the console's "URL not found", and its networking skill learns to troubleshoot load balancers** — google/skills 29 Nov: 99c3005 (4 files +45/-14) cloud-operator-setup 1.5.0->1.6.0, cloud-operator-admin-setup 1.0.0->1.1.0: 'URL not found' on agent creation = can't read org or Operator unavailable; check org ID + browser account match gcloud; not in gcloud organizations list -> ask admin for roles/resourcemanager.organizationViewer (agent grants only if user is admin and asks); admin skill bundles Org Viewer in one request. f2e883f (3 files +246/-13) google-cloud-networking-observability 1.0.8->1.0.9: new references/load-balancing-analysis.md (4xx/5xx, unhealthy backends, timeouts, latency, routing; control-plane discovery first, Logging quotas, BigQuery _AllLogs, read-only); stop after conclusive lookup, read-only policy (ephemeral Connectivity Tests ok), roles/run.viewer optional, relative windows -> explicit UTC. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-30.html)
+- **Qwen Code 0.29.1 fixes the skill menu on touch screens and adds a worktree.root setting** — Qwen Code 0.29.1 (npm 29 Nov 18:07 UTC, 35 PRs, no breaking): slash command/skill menu opens on touch when typing / (#18615); worktree.root setting default .qwen/worktrees (#18580); shared resident external Workspace across sessions (#17472); Web Shell session adapters (#18365); /autofix-pr built-in audits, real-env verification, --audit, fail-closed thread resolution (#18613) + Web Shell PR controls (#18607); Harness claim fixes (#18589, #18592, #18626). No hooks/MCP/extension changes. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-30.html)
+
+Note: Scanned about 100 candidate links from 6 web searches, npm registry timestamps for 12 agent CLIs and the skills CLI, and release/commit pages for OpenClaw, Qwen Code, Microsoft APM, google/skills, anthropics/skills, claude-plugins-official, awesome-copilot and superpowers. Firecrawl skipped as instructed. All five items from 29–30 Nov, inside 24h. Skipped 14 already-known candidates (Qwen Code 0.29.0, OpenClaw 2026.11.11 / 2026.12.1-beta.1, Hermes 0.23.5, APM 0.39.0/0.39.1, Copilot CLI 1.0.117 / 1.0.118-x, Claude Code 2.1.332, Codex 0.172.0, Gemini CLI 0.71.1, skills CLI 1.9.1, 27 Nov google/skills commits). Held back: Codex 0.174.0 alphas and Amp nightlies (no notes), azure-functions-hosted-skills 0.5.7 (bump only, awesome-copilot #6607), resurfaced older security reports (Snyk ToxicSkills, Unit 42). GitHub API blocked from run network; release pages read via web fetch. superpowers commit page did not render.
 
 ## 2026-Nov-29
 - **OpenClaw 2026.11.11 stops one oversized skill from breaking the Skill Workshop, and warns before Gemini 2.5 is rerouted on 1 Dec** — OpenClaw 2026.11.11 stable (npm 28 Nov 04:05 UTC; 90 changes, 100 PRs, 40 contributors): Skill Workshop skips+logs oversized learned skill with stray Markdown instead of failing pass (#204881); forked subagent heap fix (#203595), 60s subagent wait (#205476), subagent results keep inherited model (#204896); zsh -O/+O shell approval binding (#204554); secrets apply keeps other accounts' only key (#198880); Doctor warns Gemini 2.5 Pro/Flash before 1 Dec reroute (#205301); context-engine subagent hook transient failures no longer quarantine plugin (#204983); false incomplete-MCP warning fix (#205473). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-29.html)
