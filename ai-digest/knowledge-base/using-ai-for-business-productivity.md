@@ -2,10 +2,60 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-11-30
-run_count: 123
-digest_count: 123
+last_run: 2026-12-01
+run_count: 124
+digest_count: 124
 entries:
+  - fingerprint: aws-quick-docs-sheets-slides-ai-native-office-hp-ai-pcs-reinvent-2026
+    title: "AWS takes on Microsoft Office with AI-native Quick Docs, Sheets and Slides, built for people and agents to edit together"
+    first_seen: 2026-12-01
+    digest: using-ai-for-business-productivity-2026-Dec-01.html
+    urls:
+      - https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/
+      - https://www.digitaltrends.com/computing/amazon-is-the-latest-to-build-its-own-docs-sheets-and-slides-to-take-on-microsoft-and-google/
+      - https://aimagazine.com/news/aws-quick-brings-ai-agents-into-docs-sheets-slides
+      - https://mlq.ai/news/aws-adds-ai-native-docs-sheets-and-slides-to-quick-ahead-of-reinvent/
+      - https://theaieconomy.substack.com/p/aws-quick-docs-sheets-slides
+      - https://theaiinnovator.com/amazon-unveils-ai-native-rival-to-microsoft-365-google-workspace/
+  - fingerprint: amazon-workspaces-agentic-capabilities-preview-agent-every-desktop-reinvent-2026
+    title: "Amazon WorkSpaces previews an IT-governed AI agent inside every employee's cloud desktop"
+    first_seen: 2026-12-01
+    digest: using-ai-for-business-productivity-2026-Dec-01.html
+    urls:
+      - https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/
+      - https://www.beri.net/article/amazon-workspaces-agentic-capabilities-preview-claude-code-persona-policies-logging-gaps-immutable-configs-ohio-power-bundles-desktop-agent-governance
+      - https://dailyaibrief.com/news/aws-adds-ai-agents-amazon-workspaces-preview-PhYsVAja
+      - https://bytebrief.ai/article/935f37ebf271b09c2b356e8c52d6c55a3a2ab7db269b4e5d71e5f4792c0a8322
+  - fingerprint: amazon-connect-customer-predictive-insights-resolutions-agents-reinvent-2026
+    title: "Amazon Connect Customer adds agents that predict why a customer is calling and handle refunds end to end"
+    first_seen: 2026-12-01
+    digest: using-ai-for-business-productivity-2026-Dec-01.html
+    urls:
+      - https://www.forbes.com/sites/victordey/2026/11/30/aws-gives-connect-customer-a-bigger-role-in-its-enterprise-ai-strategy/
+      - https://ppc.land/aws-says-its-customer-service-ai-predicts-needs-with-over-90-accuracy/
+      - https://www.digitaltoday.co.kr/en/view/132765/aws-adds-ai-agents-to-amazon-connect-customer-overhaul
+      - https://wisevoter.com/world/2026/11/30/amazon-connect-customer-autonomous-ai-agents
+      - https://www.globenewswire.com/news-release/2026/11/30/3411796/0/en/egain-for-amazon-connect-customer-brings-trusted-ai-knowledge-to-both-sides-of-the-call.html
+  - fingerprint: anthropic-claude-projects-coordinator-parallel-threads-team-enterprise-beta-nov2026
+    title: "Claude Projects get a 'coordinator' that splits work into parallel threads, now in beta for Team and Enterprise"
+    first_seen: 2026-12-01
+    digest: using-ai-for-business-productivity-2026-Dec-01.html
+    urls:
+      - https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise
+      - https://devops.com/anthropic-adds-a-coordinator-to-claude-projects-for-running-ai-work-in-parallel
+      - https://www.unite.ai/anthropic-expands-claude-projects-beta-to-team-and-enterprise-plans/
+      - https://www.startuphub.ai/ai-news/artificial-intelligence/2026/anthropic-puts-claude-projects-to-work-in-parallel
+      - https://www.tokenpost.com/news/technology/65422
+  - fingerprint: aws-agentcore-payments-agentic-checkout-stripe-paypal-amazon-pay-nov2026
+    title: "AWS lets businesses' AI shopping agents take payment in the chat through Stripe, PayPal and Amazon Pay"
+    first_seen: 2026-12-01
+    digest: using-ai-for-business-productivity-2026-Dec-01.html
+    urls:
+      - https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/
+      - https://tbreak.com/aws-agentcore-payments-ai-shopping-agents/
+      - https://mlq.ai/news/aws-lets-shopping-agents-take-payment-via-stripe-paypal-and-amazon-pay/
+      - https://chipdispatch.com/articles/aws-opens-shopping-agent-checkout-with-stripe-paypal-and-amazon-pay
+      - https://letsdatascience.com/news/aws-adds-agentcore-payments-for-agentic-commerce-checkout-b170d72a
   - fingerprint: openai-agent-builder-evals-shutdown-nov30-2026
     title: "OpenAI's Agent Builder shuts down today, and teams have to rebuild their workflows in the Agents SDK or as ChatGPT workspace agents"
     first_seen: 2026-11-30
@@ -5154,6 +5204,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-01
+- **AWS takes on Microsoft Office with AI-native Quick Docs, Sheets and Slides, built for people and agents to edit together** — 30 Nov re:Invent: AWS Quick adds AI-native Quick Docs (preview Dec 2026), Sheets and Slides (Jan 2027); agents edit with own cursor, tracked changes, comment replies; Sheets in-memory columnar engine, 500+ functions, imports Office files; Quick on select HP AI PCs in 2027 with hybrid local/cloud processing; pricing for new apps unclear (outlets cite Quick $20/$40 per user/month); no benchmarks. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-01.html)
+- **Amazon WorkSpaces previews an IT-governed AI agent inside every employee's cloud desktop** — 29–30 Nov: Amazon WorkSpaces agentic capabilities preview: role-configured agent (Claude Code preinstalled per coverage) in each cloud desktop; admins pick Bedrock models per role, approve tools (GitHub, Asana), set internet/file/tool policies, sandboxed; chat/terminal/desktop access; US East (Ohio) only, new Power+ bundles, Windows Server 2025, DCV; no extra charge in preview; logging reportedly records token counts not agent actions. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-01.html)
+- **Amazon Connect Customer adds agents that predict why a customer is calling and handle refunds end to end** — 30 Nov: Amazon Connect Customer adds Predictive Insights (intent from sales/billing/support history + live web/app activity, AWS claims >90% accuracy), Resolutions (agents complete cases end to end, e.g. refunds across departments, manager approval above limits), Manager Assist (natural-language Q&A), per-agent evaluation of over-escalation; Connect split into four products Apr 2026; eGain integration same day. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-01.html)
+- **Claude Projects get a 'coordinator' that splits work into parallel threads, now in beta for Team and Enterprise** — 30 Nov: Claude Projects redesign (coordinator main chat splits work into parallel threads; cloud threads continue after logoff; inherit project instructions/memory) beta on Team and Enterprise; Team default-on 9 Dec unless Owner picks Keep disabled; Enterprise opt-in by Owner; no price change but consumes limits faster; excluded: HIPAA-ready, ZDR, CMEK, Bedrock access; old projects become classic projects. Distinct from Sep 2026 Claude Code projects entry. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-01.html)
+- **AWS lets businesses' AI shopping agents take payment in the chat through Stripe, PayPal and Amazon Pay** — 29 Nov: AgentCore payments: in-chat checkout for shopping agents via Stripe, PayPal, Amazon Pay; buyer approves items/total per charge, signed tamper-proof approval record; card data in provider form, not seen by agent; merchant spend limits via AgentCore policy, observability, delayed capture; USD/EUR only; reportedly no extra AWS fee; follows 19 Nov AWS Billing option for agent payments (x402 Marketplace purchasing). [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-01.html)
 
 ## 2026-Nov-30
 - **OpenAI's Agent Builder shuts down today, and teams have to rebuild their workflows in the Agents SDK or as ChatGPT workspace agents** — Agent Builder shutdown 30 Nov (notice 3 Jun; Evals read-only 31 Oct; Prompt Objects also end 30 Nov); routes = Agents SDK code export or ChatGPT workspace agent; ChatKit stays but Agent-Builder-hosted integrations need own backend; export doesn't convert workflow graph, determinism not guaranteed; fate of published workflows unstated. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Nov-30.html)
