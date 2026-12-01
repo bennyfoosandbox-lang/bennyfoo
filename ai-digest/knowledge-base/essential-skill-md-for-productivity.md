@@ -2,10 +2,48 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-11-30
-run_count: 117
-digest_count: 117
+last_run: 2026-12-01
+run_count: 118
+digest_count: 118
 entries:
+  - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
+    title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
+    first_seen: 2026-12-01
+    digest: essential-skill-md-for-productivity-2026-Dec-01.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code
+  - fingerprint: gemini-cli-0-73-nightly-extension-consent-covers-skills-hooks-mcp-oauth-origin-nov30
+    title: "Gemini CLI now shows every skill, hook and MCP server in an extension before you approve it"
+    first_seen: 2026-12-01
+    digest: essential-skill-md-for-productivity-2026-Dec-01.html
+    urls:
+      - https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1
+      - https://github.com/google-gemini/gemini-cli/pull/30441
+      - https://github.com/google-gemini/gemini-cli/pull/30454
+  - fingerprint: openclaw-2026-11-13-stable-remote-agent-skills-workshop-undo-12-1-beta-3-plugin-consent-dec1
+    title: "OpenClaw 2026.11.13 brings the beta's skill and MCP fixes to stable, as plugin config settings reach their removal date"
+    first_seen: 2026-12-01
+    digest: essential-skill-md-for-productivity-2026-Dec-01.html
+    urls:
+      - https://github.com/openclaw/openclaw/releases/tag/v2026.11.13
+      - https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3
+      - https://www.npmjs.com/package/openclaw
+  - fingerprint: google-skills-secops-logging-best-practices-cloud-operator-mcp-rename-nov30
+    title: "Google adds a security logging skill and points its Cloud Operator skills at a renamed MCP server"
+    first_seen: 2026-12-01
+    digest: essential-skill-md-for-productivity-2026-Dec-01.html
+    urls:
+      - https://github.com/google/skills/commit/a6ce299
+      - https://github.com/google/skills/commit/e25d04c
+      - https://github.com/google/skills/commits/main
+  - fingerprint: awesome-copilot-ingress-nginx-cve-backport-skill-flowstudio-power-apps-canvas-skills-nov30
+    title: "awesome-copilot adds a skill for patching old ingress-nginx releases and four Power Apps skills"
+    first_seen: 2026-12-01
+    digest: essential-skill-md-for-productivity-2026-Dec-01.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/6573
+      - https://github.com/github/awesome-copilot/pull/6550
   - fingerprint: openclaw-2026-11-12-plugin-reload-no-restart-mcp-webhook-id-subagent-crash-settle-12-1-beta-2-mcp-servers-live-skill-workshop-drafts-nov29
     title: "OpenClaw 2026.11.12 lets you reload plugins without restarting, and 2026.12.1-beta.2 picks up new MCP servers live and fixes Skill Workshop drafts"
     first_seen: 2026-11-30
@@ -3918,6 +3956,15 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-01
+- **Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it** — Claude Code 2.1.333 (npm 30 Nov 19:04 UTC, latest; stable still 2.1.330): /code-review follows root REVIEW.md on default branch; claude plugin validate Runs list; /plugin Built-in tab with org-locked state; fix CRLF skill/rule/command headers with unquoted colon/glob (#80890); fix concurrent marketplace download corruption; asyncRewake cap 8 (CLAUDE_CODE_STOP_HOOK_BLOCK_CAP); large batch of mod APIs. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-01.html)
+- **Gemini CLI now shows every skill, hook and MCP server in an extension before you approve it** — Gemini CLI v0.73.0-nightly.20261130 (30 Nov): first build with #30441 (merged 25 Nov, luisfelipe-alt): extension install/update consent covers hooks (event, matcher, command, masked env), context files+imports, skills (signature over skills/), subagents, commands, policies, MCP servers; re-prompts only when content changes; dialog defaults to No; staged local installs. #30454 MCP OAuth endpoint origin check. Latest stable still 0.71.1. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-01.html)
+- **OpenClaw 2026.11.13 brings the beta's skill and MCP fixes to stable, as plugin config settings reach their removal date** — OpenClaw 2026.11.13 stable (npm 1 Dec 01:20 UTC; 569 PRs since 11.12): remote agents' skills in CLI (#208251), Skill Workshop apply/undo uses intended draft (#205016 etc.), undo preserves same-name replacement (#206596), scribes verified save counts (#208353), promotes beta.2 skills-in-automations (#201747) + hot-added MCP to cron (#206730); plugin consent survives host API changes (#208080); api.pluginConfig deprecation review 2026-12-01. 2026.12.1-beta.3 (30 Nov 21:45): skills listed per remote Gateway agent, plugin timestamp-only changes no restart (#208359), excluded MCP tools not flagged. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-01.html)
+- **Google adds a security logging skill and points its Cloud Operator skills at a renamed MCP server** — google/skills 30 Nov (9 commits): a6ce299 new secops-logging-best-practices (9 files +666; WEF/Sysmon, AD SACL, auditd, k8s audit tiers, SaaS baselines, Bindplane, wef_sysmon_priority_collection.xml); e25d04c cloud-operator skills use google-cloud-operator MCP server (was autocloud), cloud-operator-setup 1.6.0->1.7.0, cloud-operator-admin-setup 1.1.0->1.2.0 with personal-vs-org disambiguation; CI/CD skill link fixes (d327a5c, 05831a6, 75349c9, b0eda4c); cloud-armor-crs-rule-upgrader 1.0.2 (3d16e11). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-01.html)
+- **awesome-copilot adds a skill for patching old ingress-nginx releases and four Power Apps skills** — github/awesome-copilot 30 Nov: #6573 (shay-berman) new skills/ingress-nginx-security-backport (SKILL.md + references/integration-tests.md): release+CVE inputs, fork branch, provenance, rebuild incl. chroot, kind CI test, per-check PASS/FAIL/NOT RUN/N/A, no publish/live-cluster without approval; #6550 (ninihen1, FlowStudio) flowstudio-power-automate 2.1.0 adds 4 Power Apps canvas skills (mcp/read/edit/ship) + 5 flow skill updates (get_task polling). Also Azure plugin sync batch #6679-6687 (30 Nov-1 Dec). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-01.html)
+
+Note: Scanned about 100 candidate links from 5 web searches, npm registry timestamps for 11 agent CLIs and the skills CLI, and the latest release, changelog and commit pages for Claude Code, OpenClaw, Gemini CLI, google/skills, anthropics/skills, anthropics/claude-plugins-official and github/awesome-copilot. Firecrawl was skipped as instructed (web search only). All five items are from 30 Nov–1 Dec, inside the 24-hour window; the Gemini CLI change was merged on 25 Nov but first shipped in the 30 Nov nightly. Skipped 13 candidates already in the knowledge base, including the awesome-copilot intent-drift skill (#6367), OpenClaw 2026.12.1-beta.2, Qwen Code 0.29.1 and Copilot CLI 1.0.118 pre-releases. Also seen but not featured: Anthropic's official plugin directory removed the Convex plugin (#7238, 1 Dec), and anthropics/skills had no commits since 16 Nov. Web news searches turned up no new SKILL.md stories in the last 24 hours.
 
 ## 2026-Nov-30
 - **OpenClaw 2026.11.12 lets you reload plugins without restarting, and 2026.12.1-beta.2 picks up new MCP servers live and fixes Skill Workshop drafts** — OpenClaw 2026.11.12 stable (npm 29 Nov 05:42 UTC; 89 PRs, 38 contributors; no skill entries): plugins reload after prep worker exits without Gateway restart (#206687), /readyz stays up during drain (#206299), MCP Events webhook-id != eventId accepted (#206614), restart settles crashed subagent runs + notifies parent (#206437), Always-allow automations survive upgrade (#206456), Signal /approve unblocked (#194034), IMAP sender match (#206758), SSRF IPv6 allowlist (#204027). 2026.12.1-beta.2 pre-release (29 Nov, ~270 PRs): Skill Workshop archived version restore / drafts applied once / inventory compat (#206182, #205913, #207038), workspace skills during automation recovery (#201747), new MCP servers without restart (#206730), idle stdio MCP released (#205117), plugin reload (#206687), subagent fixes (#206548, #206435, #206441), baseline setup no longer writes starter files or git init (#206517). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Nov-30.html)
