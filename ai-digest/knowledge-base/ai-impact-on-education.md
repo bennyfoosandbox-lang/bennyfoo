@@ -2,10 +2,58 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-11-30
-run_count: 112
-digest_count: 109
+last_run: 2026-12-01
+run_count: 113
+digest_count: 110
 entries:
+  - fingerprint: parents-class-action-google-gemini-classrooms-texas-federal-court-dec2026
+    title: "Parents take Google to federal court to get Gemini out of classrooms"
+    first_seen: 2026-12-01
+    digest: ai-impact-on-education-2026-Dec-01.html
+    urls:
+      - https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools
+      - https://www.investing.com/news/stock-market-news/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms-5059872
+      - https://www.yahoo.com/news/articles/parents-sue-google-bar-gemini-221615919.html
+      - https://kfgo.com/2026/12/01/parents-sue-google-to-bar-gemini-ai-tools-from-classrooms/
+      - https://qz.com/parents-sue-google-strip-ai-tools-schools-120126
+      - https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks
+      - https://chipdispatch.com/articles/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks
+      - https://www.k12dive.com/news/how-are-schools-responding-to-googles-ai-search-controversy/876061/
+  - fingerprint: turnitin-integrity-products-breach-oct1-nov23-names-emails-kroll-dec2026
+    title: "Turnitin, the AI-detection gatekeeper, confirms attackers sat inside its integrity systems for about eight weeks"
+    first_seen: 2026-12-01
+    digest: ai-impact-on-education-2026-Dec-01.html
+    urls:
+      - https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/
+      - https://www.scworld.com/brief/turnitin-confirms-data-breach-affecting-user-account-information
+      - https://www.yahoo.com/news/world/articles/university-investigating-impact-turnitin-cybersecurity-165549053.html
+      - https://windowsforum.com/news/turnitin-breach-names-and-emails-may-be-exposed-campus-it-awaits-december-14-findings.454690/
+      - https://cybersecuritynews.com/hackers-exploit-turnitin-flaws/
+      - https://www.gadgetreview.com/turnitin-confirms-data-breach-exposed-students-personal-information
+  - fingerprint: korea-tax-accountant-top-scorer-ai-cheating-arrest-warrant-prosecutors-nov30-2026
+    title: "Update: Korean prosecutors seek to jail the tax-exam top scorer who confessed to AI cheating"
+    first_seen: 2026-12-01
+    digest: ai-impact-on-education-2026-Dec-01.html
+    urls:
+      - https://www.upi.com/Top_News/World-News/2026/11/30/ai-cheating-tax-accountant-examination/4101796087908/
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008870651
+      - https://en.sedaily.com/society/2026/11/30/prosecutors-seek-arrest-warrant-for-top-scorer-in-ai
+      - https://www.koreaherald.com/article/10950986
+      - https://www.koreatimes.co.kr/southkorea/society/20261126/police-seek-arrest-warrant-for-top-scorer-of-tax-accountant-exam-accused-of-ai-assisted-cheating
+  - fingerprint: qatar-moehe-injaz-raspberry-pi-deepmind-ai-course-15000-students-300-teachers-dec2026
+    title: "Qatar takes a Raspberry Pi–DeepMind AI course to 15,000 government-school students"
+    first_seen: 2026-12-01
+    digest: ai-impact-on-education-2026-Dec-01.html
+    urls:
+      - https://thepeninsulaqatar.com/article/01/12/2026/qatar-expands-ai-training-in-govt-schools
+      - https://www.gulf-times.com/article/739302/qatar/moehe-injaz-qatar-expand-ai-programme-across-govt-schools
+      - https://dailyaibrief.com/news/qatar-schools-ai-online-safety-google-JJBOOxTn
+  - fingerprint: west-africa-six-universities-structured-ai-guidance-robotics-persistence-study-dailytrust-nov2026
+    title: "West African study: students taught how to use AI built better learning habits than those left to figure it out"
+    first_seen: 2026-12-01
+    digest: ai-impact-on-education-2026-Dec-01.html
+    urls:
+      - https://dailytrust.com/how-universities-can-help-students-learn-better-with-ai-study
   - fingerprint: china-moe-ai-literacy-framework-2026-edition-primary-secondary-quality-evaluation-nov2026
     title: "China issues a national AI-literacy framework for every primary and secondary pupil, and makes it part of how schools are judged"
     first_seen: 2026-11-30
@@ -4121,6 +4169,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-01 (5 items; item 2 from 7-day fallback window)
+- **Parents take Google to federal court to get Gemini out of classrooms** — 1 Dec suit in Texas federal court (reportedly E.D. Tex., 8 parents/11 children, proposed class vs Google, DeepMind, Alphabet; unconfirmed); alleges Gemini forced on students and harms critical thinking/enables cheating; no damages sought — remove Gemini from edu suite or give parents control; claims Gemini switched on in August without notice; Google (Castañeda) will review. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-01.html)
+- **Turnitin, the AI-detection gatekeeper, confirms attackers sat inside its integrity systems for about eight weeks** — access ~1 Oct–23 Nov (one source says 23 Oct) to Similarity, SimCheck, iThenticate, Feedback Studio; names/emails for subset of users; no indication submissions accessed; Kroll investigating; findings ~14 Dec, institutions decide notification by 8 Jan 2027; Ulster University paused access. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-01.html)
+- **Update: Korean prosecutors seek to jail the tax-exam top scorer who confessed to AI cheating** — Seoul Central District Prosecutors' Office sought arrest warrant 30 Nov (police request 26 Nov) for Han, 34, 63rd tax-accountant exam #1; obstruction of official duties by deception; flight/evidence risk; mini camera + smartphone + modified calculator + genAI in April/July rounds. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-01.html)
+- **Qatar takes a Raspberry Pi–DeepMind AI course to 15,000 government-school students** — MoEHE + Injaz Qatar expand Raspberry Pi Foundation/Google DeepMind AI curriculum under Life Skills Initiative to 300 teachers and 15,000+ students this year (piloted final semester last year). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-01.html)
+- **West African study: students taught how to use AI built better learning habits than those left to figure it out** — Daily Trust (30 Nov): six West African universities, robotics-programming course; structured AI guidance → greater gains in persistence and learning habits; recommend attempting tasks before AI; single-source. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-01.html)
 
 ## 2026-Nov-30 (short digest: 3 items; item 3 from 72h fallback window)
 - **China issues a national AI-literacy framework for every primary and secondary pupil, and makes it part of how schools are judged** — MoE AI literacy framework (2026 ed.): 4 dimensions (values/knowledge/skills/thinking), 12 indicators, staged primary→junior→senior high; notice ~26 Nov, bulletin 30 Nov; AI literacy folded into school-quality and student evaluation; Q&A warns against exam-ification/workload. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Nov-30.html)
