@@ -2,9 +2,9 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-01
-run_count: 118
-digest_count: 118
+last_run: 2026-12-02
+run_count: 119
+digest_count: 119
 entries:
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
@@ -3951,11 +3951,57 @@ entries:
     urls:
       - https://github.com/github/copilot-cli/releases
       - https://www.npmjs.com/package/@github/copilot
+  - fingerprint: claude-code-2-1-334-folder-review-md-plugin-sessionstart-fix-dec1
+    title: "Claude Code 2.1.334 reads REVIEW.md files in subfolders and fixes plugins that load late or fail to install"
+    first_seen: 2026-12-02
+    digest: essential-skill-md-for-productivity-2026-Dec-02.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.334
+  - fingerprint: qwen-code-0-29-2-session-skills-api-precompact-stop-hooks-concurrent-pretooluse-dec2
+    title: "Qwen Code 0.29.2 adds an API that lists a session's skills, and runs PreToolUse hooks in parallel for a 5× speed-up"
+    first_seen: 2026-12-02
+    digest: essential-skill-md-for-productivity-2026-Dec-02.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.2
+  - fingerprint: copilot-cli-1-0-118-stable-plugin-activation-skill-url-proxy-managed-mcp-deny-dec1
+    title: "Copilot CLI 1.0.118 reaches stable: plugins load correctly when settings change, and installing a skill from a URL now works through a proxy"
+    first_seen: 2026-12-02
+    digest: essential-skill-md-for-productivity-2026-Dec-02.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://github.com/github/copilot-cli/releases/tag/v1.0.118
+  - fingerprint: awesome-copilot-agent-owasp-compliance-asi-2026-ids-6451-dec1
+    title: "awesome-copilot's OWASP compliance skill now uses the official 2026 agentic risk IDs"
+    first_seen: 2026-12-02
+    digest: essential-skill-md-for-productivity-2026-Dec-02.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/6451
+      - https://github.com/github/awesome-copilot/commit/e18feba
+      - https://github.com/github/awesome-copilot/commits/main
+  - fingerprint: google-skills-gpt-setconfig-migration-vpn-router-guide-dec1
+    title: "Google adds an ad-tag migration skill, a VPN and Cloud Router troubleshooting guide, and drops a third-party MCP setup step"
+    first_seen: 2026-12-02
+    digest: essential-skill-md-for-productivity-2026-Dec-02.html
+    urls:
+      - https://github.com/google/skills/commit/5e628ab
+      - https://github.com/google/skills/commit/35474ca
+      - https://github.com/google/skills/commit/68ec117
 ---
 
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-02
+- **Claude Code 2.1.334 reads REVIEW.md files in subfolders and fixes plugins that load late or fail to install** — Claude Code 2.1.334 (npm 1 Dec 18:55 UTC, latest; stable 2.1.331): /code-review follows folder-level REVIEW.md above changed files; plugin SessionStart hook no longer skipped when plugin loads late; --settings/user-settings plugins load on 2nd start of new machine; install records not dropped on failed read; plugin update reports npm/bun package failures; prompt.attachment hooks re-asked on resume after plugin update; Code Mode no longer refuses hook-allowed MCP skill; plugin list options preserved. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-02.html)
+- **Qwen Code 0.29.2 adds an API that lists a session's skills, and runs PreToolUse hooks in parallel for a 5× speed-up** — Qwen Code 0.29.2 (npm 2 Dec 00:19 UTC): GET /v1/agents/sessions/{id}/skills read-only API (#18674); Web Shell session skill menus (#18116); PreCompact hooks block/steer (#18656); Stop/SubagentStop additionalContext continues turn w/ loop protection (#18657); exec-form command hooks (#18818); concurrent PreToolUse hooks 1,897->385 ms (#18727); extensions load AGENTS.md (#18530), single extension load (#18806); external Workers run extension skills/MCP/hooks (#18114); subagents on event-bus kernel by default (#18730). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-02.html)
+- **Copilot CLI 1.0.118 reaches stable: plugins load correctly when settings change, and installing a skill from a URL now works through a proxy** — Copilot CLI 1.0.118 stable (1 Dec; 1.0.119-0/-1 pre-releases same evening): plugins load correctly when settings change during activation; proxy honored for plugin install, marketplace browse, add skills from URLs; skill/MCP/settings failures explained; managed MCP deny patterns apply to long tool names; no false required-org-plugin warnings on /restart or resume; COPILOT_ALLOW_PROCESS_SPAWN=0; concise transcript by default; natural-language /after /every /loop. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-02.html)
+- **awesome-copilot's OWASP compliance skill now uses the official 2026 agentic risk IDs** — github/awesome-copilot PR #6451 (Johnbjoseph-cybersec, merged 1 Dec by aaronpowell, e18feba): agent-owasp-compliance SKILL.md switches from custom ASI-01..10 to published OWASP Top 10 for Agentic Applications 2026 IDs (ASI01 Goal Hijack..ASI10 Rogue Agents); checks remapped (allowlists->ASI02, audit/kill switch->ASI10); new ASI06/ASI09 search lists; ASI05 narrowed to non-sandboxed exec; ASI07 expiry+nonce replay checks; "10/10" claim removed. Also 2 Dec: 7 external plugins added (ship24, ai-team-orchestration, e2e, motherduck, preview-lab, searchplus, lemlist). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-02.html)
+- **Google adds an ad-tag migration skill, a VPN and Cloud Router troubleshooting guide, and drops a third-party MCP setup step** — google/skills 1 Dec (4 commits): 5e628ab new skills/ads/google-publisher-tag-migrate-to-setconfig (+450; deprecated GPT config -> googletag.setConfig/Slot.setConfig/getConfig/setPrivacySettings); 35474ca google-cloud-networking-observability 1.0.10->1.0.11 adds references/vpn-and-router-analysis.md (HA/Classic VPN, IKE/IPsec, BGP, route policies, MTU, drop metrics; SSH probes only with per-VM approval), +634/-39; 68ec117 bigquery-migration-sql-translator 1.0.3 removes third-party add-mcp setup; 91bc87d assuredworkloads-environment-assessor terminology. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-02.html)
+
+Note: Scanned about 100 candidate links from 4 web searches, npm registry timestamps for 12 agent CLIs and the skills CLI, and the latest changelogs, release pages and commit logs for Claude Code, Copilot CLI, Qwen Code, Gemini CLI, OpenClaw, google/skills, github/awesome-copilot and anthropics/claude-plugins-official. Firecrawl was skipped as instructed (web search only). All five items are from 1–2 Dec, inside the 24-hour window. Copilot CLI 1.0.118 pre-releases and the root-level REVIEW.md support in Claude Code 2.1.333 were covered earlier; their stable release and folder-level follow-up are new. Skipped 9 candidates already in the knowledge base, including OpenClaw 2026.11.13, Gemini CLI 0.73.0 nightlies, Codex 0.174.0 alphas and the 30 Nov google/skills commits. Also seen but not featured: Gemini CLI 0.72.0-preview.1 (one cherry-picked patch), OpenClaw 2026.12.1-beta.4 (no release notes), and version bumps in anthropics/claude-plugins-official (modern-web-guidance, aws-startup-advisor, a scan-plugins pin). Web news searches found no new SKILL.md stories in the last 24 hours, only older security reports.
 
 ## 2026-Dec-01
 - **Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it** — Claude Code 2.1.333 (npm 30 Nov 19:04 UTC, latest; stable still 2.1.330): /code-review follows root REVIEW.md on default branch; claude plugin validate Runs list; /plugin Built-in tab with org-locked state; fix CRLF skill/rule/command headers with unquoted colon/glob (#80890); fix concurrent marketplace download corruption; asyncRewake cap 8 (CLAUDE_CODE_STOP_HOOK_BLOCK_CAP); large batch of mod APIs. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-01.html)
