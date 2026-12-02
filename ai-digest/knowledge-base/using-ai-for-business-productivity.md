@@ -2,9 +2,9 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-01
-run_count: 124
-digest_count: 124
+last_run: 2026-12-02
+run_count: 125
+digest_count: 125
 entries:
   - fingerprint: aws-quick-docs-sheets-slides-ai-native-office-hp-ai-pcs-reinvent-2026
     title: "AWS takes on Microsoft Office with AI-native Quick Docs, Sheets and Slides, built for people and agents to edit together"
@@ -5199,11 +5199,66 @@ entries:
       - https://siliconangle.com/2026/10/02/ai-in-customer-experience-has-an-orchestration-problem-not-an-adoption-problem/
       - https://www.renascence.io/news/48504/genesys-ai-orchestration-not-adoption-is-the-cx-gap
       - https://thecuberesearch.com/ai-customer-experience-depends-on-orchestration-not-automation/
+  - fingerprint: aws-greenlight-iam-for-agents-servicenow-control-tower-reinvent-dec2026
+    title: "AWS gives every AI agent its own identity and a rulebook it cannot override"
+    first_seen: 2026-12-02
+    digest: using-ai-for-business-productivity-2026-Dec-02.html
+    urls:
+      - https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/
+      - https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/
+      - https://itwire.com/business-it-news/data/aws-re-invent-2026-matt-garmans-keynote-takes-on-trust-cost-and-security-to-get-ai-agents-out-of-the-pilot-phase
+      - https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx
+      - https://www.forbes.com/sites/johnkoetsier/2026/12/01/amazon-has-a-new-primary-customer-and-it-isnt-human/
+      - https://dataphoenix.info/news/aws-greenlight-preview
+  - fingerprint: claude-managed-agents-amazon-bedrock-beta-no-extra-charge-dec2026
+    title: "Claude Managed Agents arrive on Amazon Bedrock in beta, with AWS running the service and no extra fee"
+    first_seen: 2026-12-02
+    digest: using-ai-for-business-productivity-2026-Dec-02.html
+    urls:
+      - https://www.unite.ai/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/
+      - https://mlq.ai/news/claude-managed-agents-comes-to-amazon-bedrock-in-preview-at-no-extra-charge/
+      - https://www.ventureatlas.org/news/2026-12-01-claude-managed-agents-bedrock
+      - https://dev.to/damogallagher/claude-managed-agents-on-bedrock-preview-what-runs-where-whats-missing-ml4
+  - fingerprint: amazon-ergo-open-weight-1-1t-moe-coding-agent-model-reinvent-dec2026
+    title: "Amazon releases Ergo, an open-weight coding and agent model it says costs a tenth of top closed models"
+    first_seen: 2026-12-02
+    digest: using-ai-for-business-productivity-2026-Dec-02.html
+    urls:
+      - https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html
+      - https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips
+      - https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates
+      - https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+      - https://dev.classmethod.jp/en/articles/amazon-ergo-awsreinvent/
+  - fingerprint: oecd-employment-impact-of-ai-2026-surveys-9pct-cuts-ai-major-role-dec2026
+    title: "OECD survey of 8,000 employers finds AI is rarely behind job cuts, but early-career workers are most exposed"
+    first_seen: 2026-12-02
+    digest: using-ai-for-business-productivity-2026-Dec-02.html
+    urls:
+      - https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html
+      - https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html
+      - https://hrmasia.com/ai-a-major-factor-in-job-cuts-at-just-1-of-adopting-employers-oecd-finds/
+      - https://emergent.sh/news/oecd-only-9-ai-firms-cutting-staff-cite-ai
+  - fingerprint: uk-sme-technology-adoption-accelerator-17-firms-95pct-discounts-dec2026
+    title: "UK government and 17 tech and finance firms offer small businesses AI training and discounts of up to 95%"
+    first_seen: 2026-12-02
+    digest: using-ai-for-business-productivity-2026-Dec-02.html
+    urls:
+      - https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai
+      - https://www.smeweb.com/government-partners-with-large-tech-firms-to-offer-small-businesses-free-ai-training-and-discounts-on-digital-tools/
+      - https://www.asiantrader.biz/small-business-ai-tech-adoption
+      - https://ucadvanced.com/zoom-joins-uk-governments-sme-technology-adoption-accelerator/
 ---
 
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-02
+- **AWS gives every AI agent its own identity and a rulebook it cannot override** — 1 Dec re:Invent keynote: AWS Greenlight preview (plain-English business rules → tool-call policies, automated-reasoning checked, enforced outside agent via AgentCore Gateway/Strands Box, drafts & proposes rules; Delta, LoanLogics; no GA/pricing) + IAM for Agents preview (SPIFFE agent/workload identities, CloudTrail, Credential Broker); ServiceNow Control Tower/AI Passport integration, Entergy testing. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-02.html)
+- **Claude Managed Agents arrive on Amazon Bedrock in beta, with AWS running the service and no extra fee** — 1 Dec: Claude Managed Agents beta on Bedrock; AWS operates/bills, IAM; tools on AgentCore Runtime in customer account, MCP via AgentCore Gateway, EventBridge schedules; 14 regions; no extra charge beyond model + AWS resources; no HIPAA BAA; follows 12 Nov self-hosted launch. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-02.html)
+- **Amazon releases Ergo, an open-weight coding and agent model it says costs a tenth of top closed models** — 1 Dec: Amazon Ergo open-weight MoE 1.1T/55B active, 1M context, 128K output, HF weights + Bedrock/Kiro, 400+ tok/s on Trainium3 (VentureBeat up to 2,200); AWS claims 3.5x faster than Opus 5.5 at 1/10 cost; independent: trails newest closed models; Trainium3SR limited preview. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-02.html)
+- **OECD survey of 8,000 employers finds AI is rarely behind job cuts, but early-career workers are most exposed** — 1 Dec: OECD brief 'The employment impact of AI' — 8,000+ employers, 22,000+ workers, 13 countries; 11% of AI adopters cut headcount, ~9% of those cite AI as major role (~1 in 100); early-career/low-skilled/large-employer staff most exposed; worker job-security worry high. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-02.html)
+- **UK government and 17 tech and finance firms offer small businesses AI training and discounts of up to 95%** — 1 Dec: UK SME Technology Adoption Accelerator with 17 firms (Google, Microsoft, AWS, Intuit, Xero, BT, eBay, Visa, Barclays, Lloyds, Zoom…): eBay AI Activate +6 months free ChatGPT Enterprise, 5,000 Google certs, BT AI Receptionist 50% off, QuickBooks 75%, Xero 95%; Visa 157k micro/small biz programme; Enterprise Nation 3.5 weeks/yr claim. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-02.html)
 
 ## 2026-Dec-01
 - **AWS takes on Microsoft Office with AI-native Quick Docs, Sheets and Slides, built for people and agents to edit together** — 30 Nov re:Invent: AWS Quick adds AI-native Quick Docs (preview Dec 2026), Sheets and Slides (Jan 2027); agents edit with own cursor, tracked changes, comment replies; Sheets in-memory columnar engine, 500+ functions, imports Office files; Quick on select HP AI PCs in 2027 with hybrid local/cloud processing; pricing for new apps unclear (outlets cite Quick $20/$40 per user/month); no benchmarks. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-01.html)
