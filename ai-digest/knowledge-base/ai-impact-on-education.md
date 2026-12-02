@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-01
-run_count: 113
-digest_count: 110
+last_run: 2026-12-02
+run_count: 114
+digest_count: 111
 entries:
   - fingerprint: parents-class-action-google-gemini-classrooms-texas-federal-court-dec2026
     title: "Parents take Google to federal court to get Gemini out of classrooms"
@@ -4163,12 +4163,70 @@ entries:
       - https://radio7media.com/2026/11/20/lawrence-county-school-board-approves-policy-targeting-ai-enabled-wearables/
       - https://www.thegraphic.org/2026/11/24/clarksville-school-board-approves-ai-policy/
       - https://wisevoter.com/world/us/ca/san-luis-obispo/2026/11/27/san-luis-coastal-ai-classroom-plan-parent-pushback
+  - fingerprint: house-democrats-doj-ftc-probe-google-ai-schools-search-tying-dec2026
+    title: "House Democrats ask DOJ/FTC to probe Google’s school AI tie-in"
+    first_seen: 2026-12-02
+    digest: ai-impact-on-education-2026-Dec-02.html
+    urls:
+      - https://spectrumlocalnews.com/us/snplus/politics/2026/12/01/lawmakers-doj-google-ai-schools
+      - https://jayapal.house.gov/2026/12/01/casar-jayapal-balint-lead-demand-for-department-of-justice-investigation-into-google-ai-requirements-for-students/
+      - https://balint.house.gov/news/documentsingle.aspx?DocumentID=872
+      - https://www.mlex.com/mlex/artificial-intelligence/articles/2562070
+      - https://www.yahoo.com/news/politics/articles/democrats-urge-probe-google-ai-150000376.html
+      - https://cbsaustin.com/news/local/texas-parents-sue-google-over-ai-as-lawmakers-call-for-an-investigation
+      - https://fourweekmba.com/ai-39-democrats-ask-doj-ftc-to-probe-googles-ai-in-schools/
+  - fingerprint: ny-assembly-hearing-ai-k12-nysut-grade-bands-ag-warning-dec2026
+    title: "New York Assembly hearing on AI in schools; NYSUT proposes grade-band limits"
+    first_seen: 2026-12-02
+    digest: ai-impact-on-education-2026-Dec-02.html
+    urls:
+      - https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/01/ai-in-schools
+      - https://www.wshu.org/2026-12-02/state-lawmakers-weigh-testimony-on-use-of-artificial-intelligence-in-schools
+      - https://wxxinews.org/local-news/2026-12-02/state-lawmakers-weigh-testimony-on-use-of-artificial-intelligence-in-schools
+      - https://govtech.com/education/k-12/ny-lawmakers-debate-whether-to-set-statewide-ai-policy-for-schools
+      - https://bronx.news12.com/2026/12/01/the-future-of-ai-in-new-yorks-schools-at-the-center-of-assembly-hearing-today/4R08lwoV3vxQReMLueJS5H
+      - https://nysfocus.com/2026/12/01/new-york-teachers-ai-screens-survey
+  - fingerprint: korea-csat-10-year-ban-bill-passes-education-committee-plenary-dec9-tax-exam-warrant-hearing-dec2026
+    title: "Update: Korea CSAT 10-year AI-cheating ban passes Education Committee; tax-exam cheat warrant hearing set"
+    first_seen: 2026-12-02
+    digest: ai-impact-on-education-2026-Dec-02.html
+    urls:
+      - https://ajunews.com/view/20261202114833997
+      - https://www.news1.kr/politics/assembly/6373246
+      - https://m.news.nate.com/view/20261202n16313
+      - https://www.segye.com/newsView/20261130519225
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008872083
+  - fingerprint: aft-weingarten-calls-halt-frontier-ai-recursive-self-improvement-dec2026
+    title: "AFT’s Weingarten calls for halt to frontier AI development"
+    first_seen: 2026-12-02
+    digest: ai-impact-on-education-2026-Dec-02.html
+    urls:
+      - https://www.aft.org/press-release/afts-weingarten-demands-immediate-pause-frontier-ai-development-recursive-self
+      - https://randiweingarten.substack.com/p/we-must-keep-humans-in-control-aft
+      - https://njtoday.news/2026/12/02/teachers-union-leader-weingarten-calls-for-halt-to-frontier-ai-development/
+      - https://wisevoter.com/world/us/2026/12/02/aft-calls-halt-frontier-ai-development
+  - fingerprint: ai-ready-asean-phase2-launch-11m-reached-1-7m-students-singapore-dec2026
+    title: "AI Ready ASEAN phase 2 launches after reaching 11M people"
+    first_seen: 2026-12-02
+    digest: ai-impact-on-education-2026-Dec-02.html
+    urls:
+      - https://www.businesstoday.com.my/2026/12/02/ai-ready-asean-reaches-11-million-people-targets-1-7-million-students-in-next-phase/
+      - https://technode.global/2026/12/02/ai-ready-asean-reaches-11m-beneficiaries-targets-1-7m-students-in-next-phase/
+      - https://context.ph/2026/12/02/asean-foundation-launches-next-phase-of-ai-education-program-after-reaching-11-million-people/
+      - https://www.crowdfundinsider.com/2026/09/309794-asean-backs-ai-program-targeting-1-7-million-students-educators-by-2028/
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-02 (5 items; all within 24–48h)
+- **Nearly 40 House Democrats ask the Justice Department and FTC to investigate Google’s AI terms for schools** — Casar/Balint/Jayapal-led letter (1 Dec), ~39–40 House Democrats, asks DOJ+FTC to probe whether Google uses search monopoly to entrench AI by requiring schools to accept AI Overviews to keep Search; separate letter to Pichai (Search without AI, data disclosure, Gemini safeguards); 25 members-elect (Padilla Stout, Wiener, Rutinel) send a supporting letter; no agency response yet. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-02.html)
+- **New York’s Assembly takes testimony on AI in schools, as the teachers’ union asks for no AI before third grade** — 1 Dec joint hearing (Education; Libraries & Ed Tech; Science & Tech committees); no statewide K-12 AI policy, ~750 districts set own; NYSUT (Melinda Person): no AI pre-K–2, AI literacy 3–8, supervised HS; AG office warns vs 'experimenting' on kids; SED favours local control; NY Focus survey (105 educators) ~60% lack guidance; informs 2027 session. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-02.html)
+- **Update: Korea’s 10-year exam ban for AI cheating clears the full Education Committee, and the tax-exam cheat faces a detention hearing** — Update to Nov-30 subcommittee item: full Education Committee passes Higher Education Act amendment 2 Dec — serious cheating (AI answer help, photographing/transmitting questions, proxy, leaks) → result void + 10-yr ban from following year; device possession → 1 yr; minor → that exam void; L&J committee to review retroactivity to 19 Nov CSAT; plenary 9 Dec. Update to Dec-01 tax-exam item: Seoul Central District Court pre-detention hearing for Han 3 Dec 10:00. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-02.html)
+- **The AFT’s Randi Weingarten calls for an immediate halt to frontier AI development** — Weingarten Substack 1 Dec / AFT press release 2 Dec: immediate pause on developing/deploying frontier AI posing catastrophic/existential risk until enforceable, independently verified safety standards; bar recursive self-improvement; criticises govt regulatory lag; cites Amodei 'pace the frontier' slowdown backing; no enforcement mechanism named; extends AFT's K-6 no-student-AI 10-point plan. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-02.html)
+- **AI Ready ASEAN says it reached 11 million people and launches a second phase for 1.7 million students and teachers** — ASEAN Foundation 2 Dec, 4th Regional Convening Singapore: phase 1 reached 11.07M (10.08M basic literacy, ~993k in-depth) via 23 partners; Philippines 2.3M, shaped Project AGAP.AI; phase 2 to 2028 targets ~1.7M (K-12 teachers, tertiary students/faculty); AI Opportunity Fund: Asia-Pacific US$35M (AVPN, Google.org, ADB); endorsed at SOM-ED Sept 2026. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-02.html)
 
 ## 2026-Dec-01 (5 items; item 2 from 7-day fallback window)
 - **Parents take Google to federal court to get Gemini out of classrooms** — 1 Dec suit in Texas federal court (reportedly E.D. Tex., 8 parents/11 children, proposed class vs Google, DeepMind, Alphabet; unconfirmed); alleges Gemini forced on students and harms critical thinking/enables cheating; no damages sought — remove Gemini from edu suite or give parents control; claims Gemini switched on in August without notice; Google (Castañeda) will review. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-01.html)
