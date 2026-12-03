@@ -2,9 +2,9 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-02
-run_count: 119
-digest_count: 119
+last_run: 2026-12-03
+run_count: 120
+digest_count: 120
 entries:
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
@@ -3988,11 +3988,60 @@ entries:
       - https://github.com/google/skills/commit/5e628ab
       - https://github.com/google/skills/commit/35474ca
       - https://github.com/google/skills/commit/68ec117
+  - fingerprint: claude-code-2-1-335-cloud-sessions-load-repo-claude-skills-interrupt-hook-mcp-add-web-harness-audit-dec2
+    title: "Claude Code 2.1.335 lets cloud sessions load the plugins and mods in a repo's .claude/skills, and adds an Interrupt hook"
+    first_seen: 2026-12-03
+    digest: essential-skill-md-for-productivity-2026-Dec-03.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.335
+  - fingerprint: openclaw-2026-12-1-stable-compact-skill-catalog-skill-creator-version-frontmatter-skills-install-dot-create-template-dec2
+    title: "OpenClaw 2026.12.1 goes stable with a smaller skills catalog in every prompt and a create-template skill that drafts agents from a description"
+    first_seen: 2026-12-03
+    digest: essential-skill-md-for-productivity-2026-Dec-03.html
+    urls:
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.1.md
+      - https://docs.openclaw.ai/releases/2026.12.1
+      - https://www.npmjs.com/package/openclaw/v/2026.12.1
+  - fingerprint: skills-cli-1-10-0-hold-flagged-updates-glob-selectors-prune-deleted-install-sync-graduate-dec2
+    title: "The skills CLI 1.10.0 holds back updates that security audits flag, and adds glob selectors for choosing skills"
+    first_seen: 2026-12-03
+    digest: essential-skill-md-for-productivity-2026-Dec-03.html
+    urls:
+      - https://github.com/vercel-labs/skills/releases
+      - https://www.npmjs.com/package/skills/v/1.10.0
+  - fingerprint: copilot-cli-1-0-119-stable-plugin-update-report-workspace-mcp-after-trust-entra-tenant-hooks-settings-dec2
+    title: "Copilot CLI 1.0.119 reaches stable: plugin updates say what changed, and workspace MCP servers load after you trust a folder"
+    first_seen: 2026-12-03
+    digest: essential-skill-md-for-productivity-2026-Dec-03.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://github.com/github/copilot-cli/releases/tag/v1.0.119
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.119
+  - fingerprint: google-skills-gke-compute-classes-1-1-0-gvisor-microvm-compute-vm-creation-axion-arm64-gke-upgrades-fix-publisher-metadata-dec2-3
+    title: "Google's GKE compute-classes skill learns gVisor and microVM sandboxes, and its VM-creation skill adds Axion Arm64"
+    first_seen: 2026-12-03
+    digest: essential-skill-md-for-productivity-2026-Dec-03.html
+    urls:
+      - https://github.com/google/skills/commit/603dd17
+      - https://github.com/google/skills/commit/1b54569
+      - https://github.com/google/skills/commit/7d5565a
+      - https://github.com/google/skills/commit/27a608c
+      - https://github.com/google/skills/commits/main
 ---
 
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-03
+- **Claude Code 2.1.335 lets cloud sessions load the plugins and mods in a repo's .claude/skills, and adds an Interrupt hook** — Claude Code 2.1.335 (npm 2 Dec 21:54 UTC, latest; stable 2.1.332): cloud sessions load plugins/mods in repo .claude/skills (hooks reaching out with ../ fail there); Interrupt hook event (who stopped the turn); claude mcp add --web (remote MCP as claude.ai connector); /claude-api harness-audit; mods can call on() inside session.start; session.stop source/via; requiredByOrganization in plugin list --json; fixes /rewind context:fork skill row, /code-review REVIEW.md false warning, plugin list on/off state under managed settings, MCP 5-min OAuth token refresh. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-03.html)
+- **OpenClaw 2026.12.1 goes stable with a smaller skills catalog in every prompt and a create-template skill that drafts agents from a description** — OpenClaw 2026.12.1 stable (npm 2 Dec 04:50 UTC; 3,184 PRs, 180 contributors): skills catalog in system prompt compacted to names when skills_read/skills_search available (also Codex runtime) -> big per-turn context cut; skill-creator validator/packager accept version frontmatter; openclaw skills install . / ..; create-template skill drafts Template from plain description; templates add ./dir live; Skill Workshop fixes (concurrent Apply dup history, archive Undo pins version, remote --agent names); Customize hub merges Plugins/Skills/Workshop/Templates. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-03.html)
+- **The skills CLI 1.10.0 holds back updates that security audits flag, and adds glob selectors for choosing skills** — skills CLI 1.10.0 (npm 2 Dec 05:07 UTC, ~40 changes): update holds security-flagged updates until user agrees (#2904), warns on flagged updates (#2869), optional install of newly discovered skills (#2897) and prune of verified-deleted skills (#2896), filter by source (#2913); unified audit/consent/--bypass-audit across add/update/use (#2919); glob skill selectors (#2891); upstream-update notice (#2882); quiet mode (#2895); install & sync graduate from experimental (#2714); git clone/submodule hardening (#2925), GH_HOST validation (#2924), bounded downloads (#2922); API exposes skill search (#2916). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-03.html)
+- **Copilot CLI 1.0.119 reaches stable: plugin updates say what changed, and workspace MCP servers load after you trust a folder** — Copilot CLI 1.0.119 stable (npm 2 Dec 12:49 UTC; 1.0.120-0..-2 pre-releases 2-3 Dec): plugin updates report changed vs up-to-date, no reinstall of unchanged; workspace MCP loads after folder trust in /cd; MCP sign-in in another Entra tenant prompts for account; /settings hook save preserves other hooks; custom agent create retry after disk failure; registry MCP reinstall keeps renamed credentials; Change session directory tool; OSC 7577 auto-resume; non-UTF-8 edit corruption fix. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-03.html)
+- **Google's GKE compute-classes skill learns gVisor and microVM sandboxes, and its VM-creation skill adds Axion Arm64** — google/skills 2-3 Dec (7 commits): 603dd17 gke-compute-classes v1.1.0 gVisor/microVM sandboxed workloads; 1b54569/12fd947 compute-vm-creation v1.1.0 Google Axion Arm64 provisioning, multi-arch fallback template, evals; 7d5565a gke-upgrades fixes invalid gcloud/kubectl commands and scopes maintenance-window guidance; 27a608c publisher: google metadata + patch bumps across ads/analytics skills; 06c18f1 litert-google-tensor remote Pixel benchmarking via developer-device-platform-basics; 57803b3 bigquery-optimization doc update. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-03.html)
+
+Note: Scanned about 100 candidate links from 3 web searches, npm registry timestamps for 12 agent CLIs and the skills CLI, and the latest changelogs, release pages and commit logs for Claude Code, Copilot CLI, OpenClaw, Gemini CLI, the skills CLI, google/skills and github/awesome-copilot. Firecrawl was skipped as instructed (web search only). All five items are from 2–3 Dec, inside the 24-hour window. Skipped 11 candidates already in the knowledge base, including Qwen Code 0.29.2, Copilot CLI 1.0.118, the 1 Dec google/skills commits and the 2 Dec awesome-copilot external-plugin batch. Also seen but not featured: Gemini CLI 0.72.0 stable (no skill, extension or hook changes), Gemini CLI 0.73.0-preview.2, Hermes Agent 0.23.6, Codex 0.173.0 and 0.175.0 alphas, and plugin version bumps in awesome-copilot (azure 1.2.139, microsoft-foundry 1.0.21, azure-app-platform 0.5.9). Web news searches found no new SKILL.md stories in the last 24 hours.
 
 ## 2026-Dec-02
 - **Claude Code 2.1.334 reads REVIEW.md files in subfolders and fixes plugins that load late or fail to install** — Claude Code 2.1.334 (npm 1 Dec 18:55 UTC, latest; stable 2.1.331): /code-review follows folder-level REVIEW.md above changed files; plugin SessionStart hook no longer skipped when plugin loads late; --settings/user-settings plugins load on 2nd start of new machine; install records not dropped on failed read; plugin update reports npm/bun package failures; prompt.attachment hooks re-asked on resume after plugin update; Code Mode no longer refuses hook-allowed MCP skill; plugin list options preserved. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-02.html)
