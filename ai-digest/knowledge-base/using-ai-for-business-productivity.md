@@ -2,10 +2,61 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-02
-run_count: 125
-digest_count: 125
+last_run: 2026-12-03
+run_count: 126
+digest_count: 126
 entries:
+  - fingerprint: salesforce-openai-chatgptforce-crm-plugin-dots-agents-chatgpt-enterprise-codex-dec2026
+    title: "Salesforce and OpenAI launch ChatGPTforce, putting CRM actions and always-on agents inside ChatGPT"
+    first_seen: 2026-12-03
+    digest: using-ai-for-business-productivity-2026-Dec-03.html
+    urls:
+      - https://www.businesswire.com/news/home/20261202502330/en/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-AI-CRM-into-ChatGPT
+      - https://www.cio.com/article/4255862/exclusive-openai-salesforce-partner-to-deliver-chatgptforce.html
+      - https://www.unite.ai/salesforce-puts-crm-actions-and-proactive-agents-in-chatgpt/
+      - https://www.investing.com/news/company-news/salesforce-and-openai-expand-crm-and-chatgpt-partnership-93CH-5062549
+      - https://mlq.ai/news/openai-and-salesforce-launch-chatgptforce-with-crm-workflows-and-dots/
+  - fingerprint: aws-anthropic-claude-on-premises-ai-factories-regulated-sovereign-dec2026
+    title: "Claude can now run inside a company's own data centre, installed and operated by AWS"
+    first_seen: 2026-12-03
+    digest: using-ai-for-business-productivity-2026-Dec-03.html
+    urls:
+      - https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
+      - https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws
+      - https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic
+      - https://www.unite.ai/aws-to-offer-claude-in-customer-data-centers-through-ai-factories/
+      - https://www.datastudios.org/post/claude-on-premises-aws-ai-factories-managed-agents-bedrock
+      - https://tbreak.com/aws-ai-factories-claude-on-premises-anthropic/
+  - fingerprint: aws-context-ga-free-context-graphs-bbva-54-89pct-agent-accuracy-dec2026
+    title: "AWS Context goes live, giving every company agent the same map of business terms, with BBVA reporting much better answers"
+    first_seen: 2026-12-03
+    digest: using-ai-for-business-productivity-2026-Dec-03.html
+    urls:
+      - https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation
+      - https://www.infoq.com/news/2026/12/aws-context-ga/
+      - https://cxtoday.com/in-brief/aws-context-is-generally-available-giving-agents-a-shared-business-graph
+      - https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
+      - https://dev.to/damogallagher/aws-context-is-ga-shared-business-knowledge-for-your-agents-setup-and-cost-2h5b
+      - https://dailyaibrief.com/news/aws-context-generally-available-bbva-LdDOVkeK
+  - fingerprint: microsoft-aiei-beyond-adoption-faster-tasks-review-rework-junior-expertise-nov2026
+    title: "Microsoft's AI Economy Institute: finishing tasks faster does not mean a company gets more done"
+    first_seen: 2026-12-03
+    digest: using-ai-for-business-productivity-2026-Dec-03.html
+    urls:
+      - https://blogs.microsoft.com/on-the-issues/2026/11/30/beyond-adoption-how-organizations-shape-ais-effects-on-work/
+      - https://www.eweek.com/news/microsoft-ai-productivity-task-speed-workflows/
+      - https://www.newslocker.com/en-us/profession/research-and-development/microsoft-warns-faster-ai-tasks-dont-guarantee-productivity-gains/
+  - fingerprint: salesforce-q3-fy27-earnings-ai-bookings-180pct-agentforce-coworker-200k-shares-fall-dec2026
+    title: "Salesforce's AI bookings jump 180%, but shares fall as investors question the outlook"
+    first_seen: 2026-12-03
+    digest: using-ai-for-business-productivity-2026-Dec-03.html
+    urls:
+      - https://www.gurufocus.com/news/9236404/salesforce-inc-crm-q3-2027-earnings-call-highlights-record-116-billion-quarter-ai-bookings-surge-180-and-raised-fullyear-guidance
+      - https://www.gurufocus.com/news/9235936/salesforce-crm-q3-fy2027-earnings-revenue-of-116b-beats-estimates-gaap-eps-of-247-tops-185-forecast
+      - https://www.investing.com/news/transcripts/earnings-call-transcript-salesforce-beats-q3-2026-estimates-shares-tumble-after-hours-93CH-5062889
+      - https://in.investing.com/news/stock-market-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-5736511
+      - https://www.stocktitan.net/news/CRM/salesforce-delivers-record-third-quarter-fiscal-2027-onlmfzw9fjex.html
+      - https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-said-q3-earnings-011257027.html
   - fingerprint: aws-quick-docs-sheets-slides-ai-native-office-hp-ai-pcs-reinvent-2026
     title: "AWS takes on Microsoft Office with AI-native Quick Docs, Sheets and Slides, built for people and agents to edit together"
     first_seen: 2026-12-01
@@ -5252,6 +5303,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-03
+- **Salesforce and OpenAI launch ChatGPTforce, putting CRM actions and always-on agents inside ChatGPT** — 2 Dec: ChatGPTforce — Salesforce plugin for ChatGPT (beta, Business/Enterprise) via Salesforce MCP server, sales/marketing/RevOps skills; OpenAI Dots always-on agents monitor accounts/deals/briefings on live Salesforce data; admin controls incl. write actions; Salesforce deploys ChatGPT Enterprise + Codex to all devs/knowledge workers, joins Daybreak; Marketing Cloud/Data 360 for OpenAI ads live; Slackbot voice early 2027; follows Aug Claudeforce. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-03.html)
+- **Claude can now run inside a company's own data centre, installed and operated by AWS** — 2 Dec: Claude on-premises for first time via AWS AI Factories (AWS installs/operates hardware in customer facility, Bedrock interface, Trainium or Nvidia); inference in customer perimeter, data not shared with Anthropic, AWS operators can't see session data; Opus/Sonnet/Haiku, Fable geo-dependent; Akbank, Forlex, Petrobras; announced not GA, custom-quote pricing. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-03.html)
+- **AWS Context goes live, giving every company agent the same map of business terms, with BBVA reporting much better answers** — 1–2 Dec re:Invent: AWS Context GA — shared business-knowledge graph for agents (terms, rules, data relationships), free graph creation/storage for Aurora/RDS/DynamoDB/Athena/Redshift/S3 Tables, retrieval metered (~$0.04/agent unit), 3 regions, IAM-inherited, source-traced; BBVA loan-risk agents 54%→89%→97% correct; 3M top sales-order accuracy doubled (vendor-reported); ontologies, Snowflake/Databricks, lineage in preview; context for code early 2027. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-03.html)
+- **Microsoft's AI Economy Institute: finishing tasks faster does not mean a company gets more done** — 30 Nov Microsoft On the Issues post + 1 Dec eWeek: AI Economy Institute 'Beyond adoption' — effects depend on reorganising workflows/expertise/data/accountability; task speed gains may not raise org output once review/rework counted (errors land on other teams later); explains task-vs-firm productivity gap; automating junior routine work erodes path to expertise, entry-level roles reshaped not gone; not evidence AI fails; based on discussions with researchers from 15 institutions; book early 2027. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-03.html)
+- **Salesforce's AI bookings jump 180%, but shares fall as investors question the outlook** — 2 Dec: Salesforce Q3 FY27 revenue ~$11.6B (+13%, beat ~$11.47B); AI product bookings +180% YoY; Agentforce Coworker ~200k users in first two months; FY guide raised to $46.25–46.4B; shares -10%+ after hours on forward bookings/cRPO slowdown (FX, renewal timing); Agentforce ARR definition changed, not comparable. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-03.html)
 
 ## 2026-Dec-02
 - **AWS gives every AI agent its own identity and a rulebook it cannot override** — 1 Dec re:Invent keynote: AWS Greenlight preview (plain-English business rules → tool-call policies, automated-reasoning checked, enforced outside agent via AgentCore Gateway/Strands Box, drafts & proposes rules; Delta, LoanLogics; no GA/pricing) + IAM for Agents preview (SPIFFE agent/workload identities, CloudTrail, Credential Broker); ServiceNow Control Tower/AI Passport integration, Entergy testing. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-02.html)
