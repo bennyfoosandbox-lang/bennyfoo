@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-02
-run_count: 114
-digest_count: 111
+last_run: 2026-12-03
+run_count: 115
+digest_count: 112
 entries:
   - fingerprint: parents-class-action-google-gemini-classrooms-texas-federal-court-dec2026
     title: "Parents take Google to federal court to get Gemini out of classrooms"
@@ -4214,12 +4214,64 @@ entries:
       - https://technode.global/2026/12/02/ai-ready-asean-reaches-11m-beneficiaries-targets-1-7m-students-in-next-phase/
       - https://context.ph/2026/12/02/asean-foundation-launches-next-phase-of-ai-education-program-after-reaching-11-million-people/
       - https://www.crowdfundinsider.com/2026/09/309794-asean-backs-ai-program-targeting-1-7-million-students-educators-by-2028/
+  - fingerprint: korea-tax-exam-ai-cheat-warrant-rejected-hanyang-essay-exam-chatgpt-cheat-jailed-dec2026
+    title: "Update: Korean court rejects detention for AI-cheating tax-exam top scorer; Hanyang essay-exam ChatGPT cheat jailed"
+    first_seen: 2026-12-03
+    digest: ai-impact-on-education-2026-Dec-03.html
+    urls:
+      - https://www.khan.co.kr/article/202612032034001/
+      - https://www.fnnews.com/news/202612032005004759
+      - https://www.fnnews.com/news/202612032015511656
+      - https://www.kukinews.com/article/view/kuk202612030296
+      - https://m.sedaily.com/article/20122588
+      - https://www.inews24.com/view/2033164
+      - https://www.fnnews.com/news/202612021427499689
+      - https://m.sedaily.com/article/20122190
+      - https://www.fnnews.com/news/202612040721062134
+  - fingerprint: aaup-state-of-ai-higher-education-report-austerity-faculty-governance-dec2026
+    title: "AAUP report: campus AI a 'tool of austerity'; faculty urged to govern AI procurement"
+    first_seen: 2026-12-03
+    digest: ai-impact-on-education-2026-Dec-03.html
+    urls:
+      - https://www.aaup.org/news/new-report-state-ai-higher-education
+      - https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education
+      - https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use
+      - https://casrai.org/news/aaup-report-artificial-intelligence-higher-education-faculty-labor-2026
+      - https://wisevoter.com/world/us/2026/12/03/aaup-report-ai-higher-education-staffing
+      - https://technewsreel.com/artificial-intelligence/aaup-ai-deployments-in-higher-ed-bypass-faculty-governance
+  - fingerprint: act-assembly-emerson-motion-ban-genai-primary-schools-screen-limits-june-2027-dec2026
+    title: "ACT Assembly backs genAI ban for primary students and screen limits"
+    first_seen: 2026-12-03
+    digest: ai-impact-on-education-2026-Dec-03.html
+    urls:
+      - https://www.abc.net.au/news/2026-12-02/motion-to-limit-screen-time-schools-early-learning-centres/107450580
+      - https://canberradaily.com.au/act-set-to-restrict-screen-time-in-schools-and-childcare/
+      - https://citynews.com.au/2026/push-to-restrict-screen-use-in-canberra-schools/
+      - https://futurepositive.org/canberra-assembly-votes-to-restrict-screen-time-and-ai-use-in-schools
+      - https://ozarab.media/act-assembly-backs-screen-and-ai-restrictions/
+      - https://wisevoter.com/world/au/act/2026/12/01/kurrajong-mla-motion-restrict-school-screen-use
+  - fingerprint: karnataka-cabinet-clears-ai-university-bill-200-crore-hub-spoke-dec2026
+    title: "Update: Karnataka cabinet clears AI University Bill with ₹200 crore"
+    first_seen: 2026-12-03
+    digest: ai-impact-on-education-2026-Dec-03.html
+    urls:
+      - https://casrai.org/news/karnataka-cabinet-clears-ai-university-bill-200-crore-2026
+      - https://particle.news/story/karnataka-cabinet-approves-kannada-protection-laws-and-clears-state-ai-university-bill
+      - https://the420.in/karnataka-ai-university-bill-cabinet-approval/
+      - https://constructionmirror.com/karnataka-cabinet-approves-%E2%82%B9200-crore-for-dedicated-artificial-intelligence-university/
+      - https://english.dainikjagranmpcg.com/education/education-news-ai-university-jarawa-schools-iti-upgrade/article-48446
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-03 (short digest: 4 items; all within 24–48h)
+- **Update: A Korean court lets the AI-cheating tax-exam top scorer stay free, while another court jails a university applicant who used ChatGPT in essay exams** — Seoul Central District Court (Judge Lee Jong-rok) rejects arrest warrant for Han, 34, 63rd tax-accountant exam #1 who confessed to genAI cheating — low flight/evidence risk, cooperated; probed without detention. Seoul Eastern District Court (Judge Yang Hwan-seung) jails 20s man 2 Dec for Hanyang University essay exam cheat (micro-camera → phone hidden in toilet → ChatGPT → memorised answers); confessed to SKKU and Gachon pharmacy essay exams too; reportedly wanted to build an essay-prep platform. CSAT 10-yr ban bill plenary 9 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-03.html)
+- **The AAUP says campus AI has become a “tool of austerity” and asks faculty to take control of AI purchasing** — AAUP Committee on Technology and Higher Education report (2 Dec), spring-2026 survey of 200+ faculty: AI used to cope with cuts (TAs, graders, instructional designers, clerical staff) — "tool of austerity" (IHE 3 Dec); top-down deals intensify workloads, erode learning, expand surveillance, bypass governance; cites CU ~$2M/yr ChatGPT Edu; urges binding faculty governance over AI procurement, courseware IP, oversight tools; webinar 10 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-03.html)
+- **Canberra’s parliament backs a ban on generative AI for primary-school students** — Independent MLA Thomas Emerson (Kurrajong) motion passed (reported unanimous) ~2–3 Dec: ACT govt to develop policy package by June 2027 — ban student genAI use in primary schools, evidence-based classroom screen limits, end primary BYOD, remove child-facing devices from early learning/OSHC; health campaign; cites ACT 2nd-lowest developmentally-on-track share; consultation pending; follows Nov national digital-detox deal. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-03.html)
+- **Update: Karnataka’s cabinet clears a bill for a state AI university and sets aside ₹200 crore** — Update to Oct-2026 Karnataka AI-university item: cabinet clears Karnataka AI University Bill 2026 (2 Dec); ₹200 crore excl. land; UG/PG/PhD in AI & emerging tech; indigenous-AI research centres; hub-and-spoke; phased funding (govt, industry, CSR, philanthropy, sponsorship); legislature passage pending. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-03.html)
 
 ## 2026-Dec-02 (5 items; all within 24–48h)
 - **Nearly 40 House Democrats ask the Justice Department and FTC to investigate Google’s AI terms for schools** — Casar/Balint/Jayapal-led letter (1 Dec), ~39–40 House Democrats, asks DOJ+FTC to probe whether Google uses search monopoly to entrench AI by requiring schools to accept AI Overviews to keep Search; separate letter to Pichai (Search without AI, data disclosure, Gemini safeguards); 25 members-elect (Padilla Stout, Wiener, Rutinel) send a supporting letter; no agency response yet. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-02.html)
