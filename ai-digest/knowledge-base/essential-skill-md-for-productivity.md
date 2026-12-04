@@ -2,9 +2,9 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-03
-run_count: 120
-digest_count: 120
+last_run: 2026-12-04
+run_count: 121
+digest_count: 121
 entries:
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
@@ -4028,11 +4028,62 @@ entries:
       - https://github.com/google/skills/commit/7d5565a
       - https://github.com/google/skills/commit/27a608c
       - https://github.com/google/skills/commits/main
+  - fingerprint: claude-code-2-1-336-plugin-validate-bin-warning-admin-console-hooks-statusline-plugin-mcp-errors-update-https-fallback-dec3
+    title: "Claude Code 2.1.336 warns about plugins that claude.ai will refuse, and lets admins push hooks and a status line from the console"
+    first_seen: 2026-12-04
+    digest: essential-skill-md-for-productivity-2026-Dec-04.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.336
+  - fingerprint: copilot-cli-1-0-120-stable-extension-preload-extension-approval-scope-plugin-update-keeps-disabled-hook-blocked-prompts-visible-dec3
+    title: "Copilot CLI 1.0.120 lets you approve an extension once for every folder, and plugin updates no longer re-enable what you turned off"
+    first_seen: 2026-12-04
+    digest: essential-skill-md-for-productivity-2026-Dec-04.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://github.com/github/copilot-cli/releases/tag/v1.0.120
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.120
+  - fingerprint: awesome-copilot-plugin-review-skill-6764-legacy-mcp-json-spec-compliance-6770-review-guidance-6776-dec4
+    title: "awesome-copilot now judges plugin submissions with a shared review skill, and rejects plugins that still ship a legacy .mcp.json"
+    first_seen: 2026-12-04
+    digest: essential-skill-md-for-productivity-2026-Dec-04.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/6764
+      - https://github.com/github/awesome-copilot/pull/6770
+      - https://github.com/github/awesome-copilot/pull/6776
+      - https://github.com/github/awesome-copilot/commits/main
+  - fingerprint: google-skills-gke-cluster-autoscaler-1-1-0-capacityquota-cloud-operator-rename-1-3-0-gke-capacity-triage-500-lines-network-insights-dec3
+    title: "Google's GKE autoscaler skill learns CapacityQuota limits, and its Cloud Operator skills rename the agent to “Google Cloud operator”"
+    first_seen: 2026-12-04
+    digest: essential-skill-md-for-productivity-2026-Dec-04.html
+    urls:
+      - https://github.com/google/skills/commit/9a26e90
+      - https://github.com/google/skills/commit/070438e
+      - https://github.com/google/skills/commit/35333fd
+      - https://github.com/google/skills/commit/5f494a5
+      - https://github.com/google/skills/commits/main
+  - fingerprint: qwen-code-0-29-3-0-29-4-hooks-onfailure-block-unanchored-matchers-verify-pr-skill-db-recipe-mcp-truncated-dec3-4
+    title: "Qwen Code 0.29.4 lets a failing hook block the action, and 0.29.3 adds a database check to its /verify-pr skill"
+    first_seen: 2026-12-04
+    digest: essential-skill-md-for-productivity-2026-Dec-04.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.4
 ---
 
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-04
+- **Claude Code 2.1.336 warns about plugins that claude.ai will refuse, and lets admins push hooks and a status line from the console** — Claude Code 2.1.336 (npm 3 Dec 18:09 UTC, latest; stable 2.1.332): plugin validate warns on bin/ files (claude.ai refuses), --strict fails; Enterprise Admin Console pushes hooks + status line; /plugin shows MCP servers file load errors (BOM); plugin update HTTPS fallback (#103638); plugin eval loads managed-required plugins; Stop during built-in skill loading; forked subagent after claude-api skill web access fix; allowedAdminConsoleOrgUUIDs; BASH_DEFAULT_BACKGROUND_TIMEOUT_MS. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-04.html)
+- **Copilot CLI 1.0.120 lets you approve an extension once for every folder, and plugin updates no longer re-enable what you turned off** — Copilot CLI 1.0.120 stable (3 Dec; 1.0.121-0..-2 pre-releases 3-4 Dec): approve user extension once for all repos or under parent; --extension-preload; plugin update from dir/repo/URL keeps disabled + reports up to date; hook-blocked prompts stay visible; plugin/MCP commands name unreadable repo settings files; failed workspace MCP not launched twice after trust; -p honors MCP sampling approvals; --blind. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-04.html)
+- **awesome-copilot now judges plugin submissions with a shared review skill, and rejects plugins that still ship a legacy .mcp.json** — github/awesome-copilot 4 Dec: #6764 (ayangupt, merged by aaronpowell, a820981) .github/skills/awesome-copilot-plugin-review SKILL.md + references/calibration.md (7 cases); rubric uplift/exposed capabilities/commercial deps/execution+data boundaries/resubmission evidence; loaded by external submission, open PR, 6-month re-review canvases; untrusted evidence block; undetermined uplift neutral hold. #6770 (cb7ea6a) spec compliance fails on root .mcp.json or invalid mcp.json (37 of 128 external listings affected). #6776/#6777/#6775/#6771 review guidance. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-04.html)
+- **Google's GKE autoscaler skill learns CapacityQuota limits, and its Cloud Operator skills rename the agent to “Google Cloud operator”** — google/skills 3 Dec: 9a26e90 gke-cluster-autoscaler v1.1.0 (11 files +913/-95) CapacityQuota (autoscaling.x-k8s.io/v1beta1 Preview, GKE 1.36.2+), capacity buffers minimumCapacity.targetNodeCount, code index, reservation binding; 070438e cloud-operator skills rename to Google Cloud operator, admin-setup 1.2.1->1.3.0; 35333fd gke-capacity-triage <500 lines; 220c899 12 gke-ai-troubleshooting category Containers; 5f494a5 cloud-network-insights many projects; e96bf84 publisher metadata. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-04.html)
+- **Qwen Code 0.29.4 lets a failing hook block the action, and 0.29.3 adds a database check to its /verify-pr skill** — Qwen Code 0.29.4 (npm 4 Dec 01:31 UTC): hooks onFailure block for PreToolUse/UserPromptSubmit/PermissionRequest (#18975); MCP truncated:true (#19046). 0.29.3 (3 Dec 04:28 UTC): hook matchers unanchored regex (#18971), async hooks settle on session delete (#18926), /verify-pr db recipe (#18681), 260-min budget (#18719), /review bwrap fallback (#18866), managed extension packages via object storage (#18930). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-04.html)
+
+Note: Scanned about 100 candidate links from 4 web searches, npm registry timestamps for 12 agent CLIs and the skills CLI, and the latest changelogs, release pages and commit logs for Claude Code, Copilot CLI, OpenClaw, Qwen Code, google/skills and github/awesome-copilot. Firecrawl was skipped as instructed (web search only). All five items are from 3–4 Dec, inside the 24-hour window; the google/skills commits follow the 603dd17 GKE compute-classes change covered yesterday. Skipped 10 candidates already in the knowledge base, including Claude Code 2.1.335, Copilot CLI 1.0.119, OpenClaw 2026.12.1, skills CLI 1.10.0, Hermes Agent 0.23.6 and the 2 Dec google/skills and awesome-copilot commits. Also seen but not featured: OpenClaw 2026.12.2 (Gateway, update and provider fixes, no skill changes), Gemini CLI 0.73.0 nightly for 4 Dec, Codex 0.175.0-alpha.28, Kilo Code CLI 7.8.43 release candidate, Amp builds without notes, and awesome-copilot plugin bumps (radius 0.7.1, external frontier-tuning). Web news searches found no new SKILL.md stories in the last 24 hours.
 
 ## 2026-Dec-03
 - **Claude Code 2.1.335 lets cloud sessions load the plugins and mods in a repo's .claude/skills, and adds an Interrupt hook** — Claude Code 2.1.335 (npm 2 Dec 21:54 UTC, latest; stable 2.1.332): cloud sessions load plugins/mods in repo .claude/skills (hooks reaching out with ../ fail there); Interrupt hook event (who stopped the turn); claude mcp add --web (remote MCP as claude.ai connector); /claude-api harness-audit; mods can call on() inside session.start; session.stop source/via; requiredByOrganization in plugin list --json; fixes /rewind context:fork skill row, /code-review REVIEW.md false warning, plugin list on/off state under managed settings, MCP 5-min OAuth token refresh. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-03.html)
