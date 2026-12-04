@@ -2,10 +2,51 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-03
-run_count: 115
-digest_count: 112
+last_run: 2026-12-04
+run_count: 116
+digest_count: 113
 entries:
+  - fingerprint: us-ed-rescinds-2024-ocr-ai-bias-guidance-118-documents-dec2026
+    title: "Washington withdraws its guidance on AI bias in schools"
+    first_seen: 2026-12-04
+    digest: ai-impact-on-education-2026-Dec-04.html
+    urls:
+      - https://www.edweek.org/technology/trump-administration-scraps-biden-era-guidance-on-ai-bias-in-schools/2026/12
+      - https://www.k12dive.com/news/education-department-rescinded-118-guidance-documents-for-districts/876502/
+      - https://www.highereddive.com/news/education-department-rescinds-118-guidance-documents/876505/
+      - https://nwlc.org/press-release/nwlc-dept-of-educations-guidance-rollback-creates-confusion-does-not-change-students-rights/
+  - fingerprint: council-of-europe-podgorica-resolution-teachers-right-opt-out-ai-dec2026
+    title: "Council of Europe ministers give teachers a right to opt out of AI tools"
+    first_seen: 2026-12-04
+    digest: ai-impact-on-education-2026-Dec-04.html
+    urls:
+      - https://www.coe.int/it/web/portal/-/new-council-of-europe-ministerial-resolution-sets-forth-europe-s-vision-for-educators-building-democracy-in-digital-age
+      - https://dailyaibrief.com/news/council-of-europe-resolution-teachers-right-to-opt-out-of-ai-tools-AzrpZQkX
+  - fingerprint: england-dfe-early-years-guidance-no-child-photos-in-ai-avoid-ai-toys-dec2026
+    title: "England tells nurseries to keep children's photos out of AI tools and to steer clear of AI toys"
+    first_seen: 2026-12-04
+    digest: ai-impact-on-education-2026-Dec-04.html
+    urls:
+      - https://www.gov.uk/government/news/new-cctv-pilot-and-guidance-to-keep-children-safe-in-nurseries
+      - https://help-for-early-years-providers.education.gov.uk/health-and-wellbeing/screen-use
+      - https://www.techtimes.co.uk/england-nurseries-children-photos-ai-guidance-1810748
+      - https://www.cambridgeindependent.co.uk/business/keeping-children-safe-in-the-age-of-ai-updated-department-f-9481476/
+  - fingerprint: google-four-business-schools-ai-in-education-observatory-dec2026
+    title: "Google funds four business schools to test whether AI actually helps students learn"
+    first_seen: 2026-12-04
+    digest: ai-impact-on-education-2026-Dec-04.html
+    urls:
+      - https://www.elon.edu/u/news/2026/12/03/google-and-four-leading-business-schools-launch-the-ai-in-education-observatory-to-rethink-learning-in-the-age-of-ai/
+      - https://newsroom.haas.berkeley.edu/google-and-four-leading-business-schools-launch-the-ai-in-education-observatory-to-rethink-learning-in-the-age-of-ai/
+      - https://www.wfdd.org/education/2026-12-03/elons-business-school-partners-with-others-to-study-ais-impact-on-education
+  - fingerprint: uzbekistan-ai-from-grade-1-teacher-50pct-bonus-snu-institute-dec2026
+    title: "Uzbekistan will teach AI from first grade and pay certified computer-science teachers 50% more"
+    first_seen: 2026-12-04
+    digest: ai-impact-on-education-2026-Dec-04.html
+    urls:
+      - https://zamon.uz/en/2026/12/03/a-new-stage-in-school-education-artificial-intelligence-will-be-taught-in-all-grades
+      - https://anewz.tv/world/world-news/27736/uzbekistan-to-teach-artificial-intelligence-from-first-grade/news
+      - https://tafs.uz/en/2026/12/03/from-the-new-academic-year-schoolchildren-will-be-systematically-taught-artificial-intelligence-starting-from-grade-1
   - fingerprint: parents-class-action-google-gemini-classrooms-texas-federal-court-dec2026
     title: "Parents take Google to federal court to get Gemini out of classrooms"
     first_seen: 2026-12-01
@@ -4266,6 +4307,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-04
+- **Washington withdraws its guidance on AI bias in schools** — Education Department rescinds 118 guidance docs incl. 2024 OCR guidance on AI discrimination in schools; calls scenarios 'highly speculative'. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-04.html)
+- **Council of Europe ministers give teachers a right to opt out of AI tools** — Podgorica resolution (2027–30 priorities): teachers may decline AI tools without penalty, right to disconnect, pre-deployment evaluation and human oversight. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-04.html)
+- **England tells nurseries to keep children's photos out of AI tools and to steer clear of AI toys** — DfE early-years safeguarding guidance: no identifiable child photos in AI tools, avoid AI toys for under-5s; statutory consultation planned for 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-04.html)
+- **Google funds four business schools to test whether AI actually helps students learn** — Kogod, W. P. Carey, Haas and Elon's Love School launch a Google-funded AI in Education Observatory running shared learning-outcome studies. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-04.html)
+- **Uzbekistan will teach AI from first grade and pay certified computer-science teachers 50% more** — AI modules in all grades from next year, 50% bonus for certified CS teachers, AI Teacher pilot in 100 remote schools, $10M SNU-backed institute. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-04.html)
 
 ## 2026-Dec-03 (short digest: 4 items; all within 24–48h)
 - **Update: A Korean court lets the AI-cheating tax-exam top scorer stay free, while another court jails a university applicant who used ChatGPT in essay exams** — Seoul Central District Court (Judge Lee Jong-rok) rejects arrest warrant for Han, 34, 63rd tax-accountant exam #1 who confessed to genAI cheating — low flight/evidence risk, cooperated; probed without detention. Seoul Eastern District Court (Judge Yang Hwan-seung) jails 20s man 2 Dec for Hanyang University essay exam cheat (micro-camera → phone hidden in toilet → ChatGPT → memorised answers); confessed to SKKU and Gachon pharmacy essay exams too; reportedly wanted to build an essay-prep platform. CSAT 10-yr ban bill plenary 9 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-03.html)
