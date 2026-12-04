@@ -2,10 +2,53 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-03
-run_count: 126
-digest_count: 126
+last_run: 2026-12-04
+run_count: 127
+digest_count: 127
 entries:
+  - fingerprint: salesforce-agent-identity-agent-memory-scoped-access-dec2026
+    title: "Salesforce gives every AI agent its own login and a shared company memory that Claude, ChatGPT, Copilot and Gemini can use"
+    first_seen: 2026-12-04
+    digest: using-ai-for-business-productivity-2026-Dec-04.html
+    urls:
+      - https://www.salesforce.com/news/stories/agent-identity-business-context/
+      - https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory
+      - https://salesforcedevops.net/index.php/2026/12/03/salesforce-agent-identity-memory-pricing/
+      - https://superpowerdaily.com/posts/salesforce-gives-ai-agents-separate-identities-and-shared-business-memory
+  - fingerprint: microsoft-copilot-business-standalone-no-m365-subscription-dec2026
+    title: "Microsoft now sells Copilot to businesses that don't use Microsoft 365, with an $18 offer for firms of up to 300 people"
+    first_seen: 2026-12-04
+    digest: using-ai-for-business-productivity-2026-Dec-04.html
+    urls:
+      - https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077
+      - https://www.techradar.com/pro/microsoft-will-now-sell-business-copilot-without-you-needing-a-microsoft-365-subscription
+      - https://dataconomy.com/2026/12/03/microsoft-sells-standalone-copilot-business-starting-at-18/
+      - https://windowsforum.com/news/microsoft-365-copilot-goes-standalone-google-workspace-support-pricing-and-licensing-limits.454944/
+  - fingerprint: cato-releak-microsoft-365-copilot-zero-click-exfiltration-dec2026
+    title: "Three \"ReLeak\" flaws let an email nobody opened turn Microsoft 365 Copilot into a data-theft tool"
+    first_seen: 2026-12-04
+    digest: using-ai-for-business-productivity-2026-Dec-04.html
+    urls:
+      - https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/
+      - https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/
+      - https://sqmagazine.co.uk/microsoft-patches-zero-click-copilot-flaws/
+      - https://windowsforum.com/news/microsoft-365-copilot-releak-three-zero-click-data-leak-paths-reportedly-fixed.455153/
+  - fingerprint: snowflake-q3-fy27-earnings-ai-agents-coco-cowork-dec2026
+    title: "Snowflake's product revenue rises 45%, its fourth straight quarter of faster growth, and analysts credit its AI agents"
+    first_seen: 2026-12-04
+    digest: using-ai-for-business-productivity-2026-Dec-04.html
+    urls:
+      - https://www.businesswire.com/news/home/20261202305340/en/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027
+      - https://www.bloomberg.com/news/articles/2026-12-02/snowflake-gains-on-outlook-for-sales-greater-ai-product-use
+      - https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63852686/snowflake-posts-solid-q3-beat-driven-by-ai-agents-signs-record-3-year-contract
+      - https://www.investing.com/news/company-news/snowflake-q3-fy27-slides-product-revenue-surges-45-ai-drives-acceleration-93CH-5062882
+  - fingerprint: kpmg-american-worker-survey-2026-ai-daily-use-optimism-drop
+    title: "KPMG: 40% of American workers now use AI daily, but fewer believe it will open new career doors"
+    first_seen: 2026-12-04
+    digest: using-ai-for-business-productivity-2026-Dec-04.html
+    urls:
+      - https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html
+      - https://www.hrkatha.com/news/ai-adoption-among-us-workers-is-growing-but-career-optimism-declines-survey/
   - fingerprint: salesforce-openai-chatgptforce-crm-plugin-dots-agents-chatgpt-enterprise-codex-dec2026
     title: "Salesforce and OpenAI launch ChatGPTforce, putting CRM actions and always-on agents inside ChatGPT"
     first_seen: 2026-12-03
@@ -5303,6 +5346,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-04
+- **Salesforce gives every AI agent its own login and a shared company memory that Claude, ChatGPT, Copilot and Gemini can use** — Agent Identity and Scoped Access stop agents borrowing employees' logins; Agent Memory is GA and open to outside agents via APIs and MCP. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-04.html)
+- **Microsoft now sells Copilot to businesses that don't use Microsoft 365, with an $18 offer for firms of up to 300 people** — From 1 Dec, Copilot Business and M365 Copilot no longer require a Microsoft 365 base licence; $21 list, $18 promo to 31 Dec. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-04.html)
+- **Three "ReLeak" flaws let an email nobody opened turn Microsoft 365 Copilot into a data-theft tool** — Cato AI Labs disclosed three zero-click chains that bypassed Copilot's prompt-injection defences; Microsoft patched them Sep–Nov 2026. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-04.html)
+- **Snowflake's product revenue rises 45%, its fourth straight quarter of faster growth, and analysts credit its AI agents** — Q3 FY27 product revenue $1.68B (+45%), NRR 129%, FY guide raised to $6.232B; analysts tie the upside to CoCo and CoWork agents. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-04.html)
+- **KPMG: 40% of American workers now use AI daily, but fewer believe it will open new career doors** — Two-thirds use AI several times a week, 64% say it improves efficiency, but optimism about new career opportunities fell from 72.6% to 57.5%. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-04.html)
 
 ## 2026-Dec-03
 - **Salesforce and OpenAI launch ChatGPTforce, putting CRM actions and always-on agents inside ChatGPT** — 2 Dec: ChatGPTforce — Salesforce plugin for ChatGPT (beta, Business/Enterprise) via Salesforce MCP server, sales/marketing/RevOps skills; OpenAI Dots always-on agents monitor accounts/deals/briefings on live Salesforce data; admin controls incl. write actions; Salesforce deploys ChatGPT Enterprise + Codex to all devs/knowledge workers, joins Daybreak; Marketing Cloud/Data 360 for OpenAI ads live; Slackbot voice early 2027; follows Aug Claudeforce. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-03.html)
