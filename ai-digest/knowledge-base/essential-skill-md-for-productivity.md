@@ -2,9 +2,9 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-04
-run_count: 121
-digest_count: 121
+last_run: 2026-12-05
+run_count: 122
+digest_count: 122
 entries:
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
@@ -4070,11 +4070,59 @@ entries:
       - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4
       - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3
       - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.4
+  - fingerprint: claude-code-2-1-337-run-skill-in-background-plugin-install-git-address-hook-built-in-mcp-flag-dec4
+    title: "Claude Code 2.1.337 lets a long skill run in the background, and installs a plugin straight from a git address"
+    first_seen: 2026-12-05
+    digest: essential-skill-md-for-productivity-2026-Dec-05.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.337
+  - fingerprint: copilot-cli-1-0-121-stable-plugin-zip-sha256-skill-remove-claude-agents-skills-branch-commands-approval-dec4
+    title: "Copilot CLI 1.0.121 installs plugins from ZIP archives with checksum checks, and can finally remove skills that live in .claude/skills"
+    first_seen: 2026-12-05
+    digest: essential-skill-md-for-productivity-2026-Dec-05.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://github.com/github/copilot-cli/releases/tag/v1.0.121
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.121
+  - fingerprint: google-skills-graph-ml-compute-log-troubleshooting-secops-siem-telco-dtwin-cloud-run-basics-fixes-dec4-5
+    title: "Google adds four new cloud skills, from Graph ML pipelines to VM log troubleshooting and public-sector SIEM design"
+    first_seen: 2026-12-05
+    digest: essential-skill-md-for-productivity-2026-Dec-05.html
+    urls:
+      - https://github.com/google/skills/commit/65da4bf
+      - https://github.com/google/skills/commit/ac08f6e
+      - https://github.com/google/skills/commit/8556cc8
+      - https://github.com/google/skills/commit/d16c587
+      - https://github.com/google/skills/commits/main
+  - fingerprint: codex-0-174-0-signed-plugin-archive-verification-explicit-skill-mention-skills-loader-namespace-hook-fixes-dec4
+    title: "Codex 0.174.0 verifies signed plugin archives before unpacking them, and honours the skill you name explicitly"
+    first_seen: 2026-12-05
+    digest: essential-skill-md-for-productivity-2026-Dec-05.html
+    urls:
+      - https://github.com/openai/codex/releases/tag/rust-v0.174.0
+      - https://www.npmjs.com/package/@openai/codex/v/0.174.0
+  - fingerprint: skills-cli-1-10-1-sync-confirm-stale-removal-prune-discover-tips-well-known-url-fragment-symlinks-dec4
+    title: "The skills CLI 1.10.1 asks before sync deletes stale skills, and nudges you toward --prune and --discover"
+    first_seen: 2026-12-05
+    digest: essential-skill-md-for-productivity-2026-Dec-05.html
+    urls:
+      - https://github.com/vercel-labs/skills/releases
+      - https://www.npmjs.com/package/skills/v/1.10.1
 ---
 
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-05
+- **Claude Code 2.1.337 lets a long skill run in the background, and installs a plugin straight from a git address** — Claude Code 2.1.337 (npm 4 Dec 17:10 UTC, latest; stable 2.1.332): Run in background for a running skill (Desktop/cloud/Remote Control; background: false frontmatter opts out); /plugin install <git address|owner/repo>; /plugin usage page lists plugin skills + context cost; built_in flag on MCP server details for hooks; mod pane overflowY scroll, picture-card Buttons; fixes /code-review REVIEW.md >150KB / bracket folders, MCP skills (beta) vanishing on rate limit, /loop double-run after fork. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-05.html)
+- **Copilot CLI 1.0.121 installs plugins from ZIP archives with checksum checks, and can finally remove skills that live in .claude/skills** — Copilot CLI 1.0.121 stable (npm 4 Dec 17:19 UTC; 1.0.122-0/-1 pre-releases 4 Dec): marketplace plugins from HTTPS ZIP with optional SHA-256; copilot skill remove deletes project skills in .agents/skills, .claude/skills, .github/skills; auto-updating marketplace plugins update on folder trust; unchanged plugins stop reinstalling; hook progress colours; git branch/tag commands need normal approval; saved MCP tool approvals no longer count for sampling; transparentBackground setting. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-05.html)
+- **Google adds four new cloud skills, from Graph ML pipelines to VM log troubleshooting and public-sector SIEM design** — google/skills 4-5 Dec: 65da4bf google-cloud-solution-graph-ml (16 files +3,264; staged gates, 5-pillar graph readiness audit SQL, dgf pipeline, Colab builder); ac08f6e compute-log-troubleshooting (622 lines; boot/SSH/firewall, disk full resize, IAM/OAuth/Ops Agent, OOM; approval before changes); 8556cc8 secops-siem-data-architecture (+1,801; Bindplane OTel dual export, validate_ottl.py, CISA LRA / OMB M-26-14); d16c587 telco-dtwin-readiness; a3e28a8/ad0b97f cloud-run-basics fixes; acd8a23 Interactions API skill for Gemini 4; 033136f/3c09867 Cloud operator skills; 751b947 solution-architecture refs (5 Dec). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-05.html)
+- **Codex 0.174.0 verifies signed plugin archives before unpacking them, and honours the skill you name explicitly** — Codex CLI 0.174.0 (4 Dec 02:05 UTC, npm latest): signed remote plugin archive verification before extraction (#63487/#63489), scoped eval signing keys (#63528), marketplace SSH host checks (#63806); explicit skill mention honours named installation (#64805), batched skill discovery (#63266), plugin skill namespaces in skills loader (#63897), MCP runtime context for skill dependency OAuth (#64899), shadow skill ranking removed (#63993); hook fixes linked worktrees (#63088), PowerShell exit codes (#64013), hosted subagent lifecycle (#64310); Agent Command Center. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-05.html)
+- **The skills CLI 1.10.1 asks before sync deletes stale skills, and nudges you toward --prune and --discover** — skills CLI 1.10.1 (npm 4 Dec 03:29 UTC, 16 changes): sync confirms stale-skill removal (#2943); update tips for --prune/--discover (#2928); add selects skill from well-known URL fragment (#2921); bare domains -> well-known discovery (#1432); URL filters preserved + nested git skills restored (#2435); installer follows symlinks (#2936), real copy destination (#2487), ~/.agents/skills overwrite warning (#2788), skips missing agent dirs (#2759), Windows relative paths (#2786); check GitHub compare links for SSH (#2941). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-05.html)
+
+Note: Scanned about 100 candidate links from 4 web searches, npm registry timestamps for 14 agent CLIs and the skills CLI, and changelogs, release pages and commit logs for Claude Code, Copilot CLI, Codex, OpenClaw, the skills CLI, google/skills and github/awesome-copilot. Firecrawl was skipped as instructed (web search only). All five items are from 4 Dec. Skipped 6 already-known candidates: Claude Code 2.1.336, Copilot CLI 1.0.120, Qwen Code 0.29.4, 4 Dec awesome-copilot plugin-review commits, skills CLI 1.10.0, AAIF donation. Also seen but not featured: OpenClaw 2026.12.6-beta.1 (no notes yet) and 2026.12.2, Copilot CLI 1.0.122 pre-releases, Gemini CLI 0.73.0 nightly 5 Dec, Codex 0.176.0-alpha.13, Claude Agent SDK 0.3.337, Crush 0.105.0, Amp builds, awesome-copilot radius 0.7.1 bump + IntelliJ workshop. No new SKILL.md web news stories in the last 24 hours.
 
 ## 2026-Dec-04
 - **Claude Code 2.1.336 warns about plugins that claude.ai will refuse, and lets admins push hooks and a status line from the console** — Claude Code 2.1.336 (npm 3 Dec 18:09 UTC, latest; stable 2.1.332): plugin validate warns on bin/ files (claude.ai refuses), --strict fails; Enterprise Admin Console pushes hooks + status line; /plugin shows MCP servers file load errors (BOM); plugin update HTTPS fallback (#103638); plugin eval loads managed-required plugins; Stop during built-in skill loading; forked subagent after claude-api skill web access fix; allowedAdminConsoleOrgUUIDs; BASH_DEFAULT_BACKGROUND_TIMEOUT_MS. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-04.html)
