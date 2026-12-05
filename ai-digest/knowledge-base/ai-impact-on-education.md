@@ -2,10 +2,52 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-04
-run_count: 116
-digest_count: 113
+last_run: 2026-12-05
+run_count: 117
+digest_count: 114
 entries:
+  - fingerprint: korea-chungcheong-high-school-ai-cheating-camera-in-hair-post-police-ip-trace-dec2026
+    title: "Korean police chase an anonymous claim of AI cheating with a camera hidden in a student's hair"
+    first_seen: 2026-12-05
+    digest: ai-impact-on-education-2026-Dec-05.html
+    urls:
+      - https://www.koreajoongangdaily.com/korea/police-investigate-alleged-ai-cheating-through-tiny-camera-hidden-in-students-hair/13007683
+      - https://en.edaily.co.kr/news/eda202612055073/
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008878917
+      - https://en.sedaily.com/society/2026/12/05/police-probe-ai-cheating-claim-at-south-chungcheong-high
+  - fingerprint: cambridge-ennion-human-tutor-beats-khanmigo-lite-search-sixth-form-maths-149-students-nov2026
+    title: "Cambridge trial: on very hard maths, sixth-formers did better and felt calmer with a human tutor than with an AI tutor"
+    first_seen: 2026-12-05
+    digest: ai-impact-on-education-2026-Dec-05.html
+    urls:
+      - https://www.resultsense.com/news/2026-11-30-cambridge-study-human-tutors-beat-ai-maths/
+      - https://digitaltrends.com/computing/human-teachers-beat-ai-tutors
+      - https://explainx.ai/blog/cambridge-study-human-tutors-beat-khanmigo-ai-hard-maths-november-2026
+      - https://science.ai.cam.ac.uk/2025/08/05/how-can-we-examine-the-impact-of-interactions-with-llm-chatbot-tutors-on-students-learning-psychology-and-behaviours
+  - fingerprint: texas-hb441-bhojani-ai-literacy-through-grade-8-high-school-ai-elective-dec2026
+    title: "Texas bill would require AI literacy through eighth grade and an AI elective in every high school"
+    first_seen: 2026-12-05
+    digest: ai-impact-on-education-2026-Dec-05.html
+    urls:
+      - https://cbsaustin.com/news/local/texas-lawmaker-proposes-ai-literacy-curriculum-in-schools
+      - https://capitol.texas.gov/tlodocs/90R/billtext/html/HB00441I.htm
+      - https://wisevoter.com/world/us/tx/2026/12/03/texas-bill-ai-curriculum-public-schools
+  - fingerprint: stanford-chatgpt-edu-gemini-claude-pilot-deals-faculty-criticism-stanford-daily-dec2026
+    title: "Stanford locks in campus-wide ChatGPT, Gemini and Claude deals, and faculty push back"
+    first_seen: 2026-12-05
+    digest: ai-impact-on-education-2026-Dec-05.html
+    urls:
+      - https://stanforddaily.com/2026/12/03/stanford-ai-partnerships
+      - https://uit.stanford.edu/news/stanford-ai-tools-november-2026-platform-updates
+      - https://uit.stanford.edu/news/new-ai-tools-stanford-arrive-june-30
+  - fingerprint: missouri-prefiled-bill-bar-minors-ai-companion-chatbots-2027-session-dec2026
+    title: "Missouri lawmakers pre-file a bill to keep minors away from AI companion chatbots"
+    first_seen: 2026-12-05
+    digest: ai-impact-on-education-2026-Dec-05.html
+    urls:
+      - https://ky3.com/2026/12/04/missouri-bill-would-bar-minors-ai-companion-chatbots
+      - https://www.missourinet.com/2025/12/01/missouri-bill-to-terminate-companion-chatbot-use-among-minors-make-clear-ai-is-not-a-person/
+      - https://missouriindependent.com/2026/03/24/missouri-lawmakers-eye-age-verification-measures-for-minors-using-social-media-chatbots/
   - fingerprint: us-ed-rescinds-2024-ocr-ai-bias-guidance-118-documents-dec2026
     title: "Washington withdraws its guidance on AI bias in schools"
     first_seen: 2026-12-04
@@ -4307,6 +4349,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-05 (5 items; item 2 from 7-day fallback window)
+- **Korean police chase an anonymous claim of AI cheating with a camera hidden in a student's hair** — A deleted online post claimed a South Chungcheong high-schooler topped every subject but maths using AI and a hairspray-fixed camera; police are tracing the IP as schools prepare finals under new CSAT-level proctoring. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-05.html)
+- **Cambridge trial: on very hard maths, sixth-formers did better and felt calmer with a human tutor than with an AI tutor** — 149 students aged 16–18 were randomly given a human teacher, Khanmigo Lite or plain search for above-A-level problems; the human group solved more and reported far less stress, while the AI group reported more effort. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-05.html)
+- **Texas bill would require AI literacy through eighth grade and an AI elective in every high school** — Rep. Salman Bhojani's HB 441, filed for the January 2027 session, directs the State Board of Education to add AI literacy through grade 8 and requires high schools to offer a state-approved AI elective. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-05.html)
+- **Stanford locks in campus-wide ChatGPT, Gemini and Claude deals, and faculty push back** — Stanford is giving free access to all three tools through its pilot ending August 2027 (about 1,800 faculty and 15,000 students have signed in), while some faculty criticize the arrangement. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-05.html)
+- **Missouri lawmakers pre-file a bill to keep minors away from AI companion chatbots** — With Missouri's pre-filing window open since 1 December, a House bill would prohibit minors from accessing AI companion chatbots; it follows 2026 bills that stalled. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-05.html)
 
 ## 2026-Dec-04
 - **Washington withdraws its guidance on AI bias in schools** — Education Department rescinds 118 guidance docs incl. 2024 OCR guidance on AI discrimination in schools; calls scenarios 'highly speculative'. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-04.html)
