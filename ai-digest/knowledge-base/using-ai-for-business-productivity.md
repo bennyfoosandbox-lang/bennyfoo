@@ -2,10 +2,56 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-04
-run_count: 127
-digest_count: 127
+last_run: 2026-12-05
+run_count: 128
+digest_count: 128
 entries:
+  - fingerprint: ey-trust-in-agentic-ai-survey-99pct-agent-incidents-6pct-chain-of-control-dec2026
+    title: "EY: 99% of companies using AI agents have had an incident or near miss, and only 6% can fully track and recover"
+    first_seen: 2026-12-05
+    digest: using-ai-for-business-productivity-2026-Dec-05.html
+    urls:
+      - https://www.prnewswire.com/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957185.html
+      - https://www.axios.com/2026/12/03/ey-ai-agents-governance-failures-survey
+      - https://finance.yahoo.com/technology/ai/articles/corporate-america-deploying-autonomous-workers-110008380.html
+      - https://www.ibtimes.com/ey-survey-ai-agent-incidents-shutdown-capabilities-3810479
+  - fingerprint: openai-economic-research-demand-for-frontier-intelligence-3-5x-business-users-dec2026
+    title: "OpenAI: business users are sending 3.5 times as many requests to its most powerful models as they were in April"
+    first_seen: 2026-12-05
+    digest: using-ai-for-business-productivity-2026-Dec-05.html
+    urls:
+      - https://emergent.sh/news/openai-research-business-demand-frontier
+      - https://www.antm.ai/articles/openai-frontier-demand-3-5x-gdpval-correlation-how-to-read-it
+      - https://www.startuphub.ai/ai-news/market-research/2026/frontier-model-requests-tripled-in-seven-months
+      - https://mlq.ai/news/openai-says-business-frontier-reasoning-requests-jumped-35x-in-7-months/
+  - fingerprint: f5-acquires-zenity-700m-ai-agent-security-governance-dec2026
+    title: "F5 agrees to buy AI-agent security firm Zenity for about $700 million"
+    first_seen: 2026-12-05
+    digest: using-ai-for-business-productivity-2026-Dec-05.html
+    urls:
+      - https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent
+      - https://www.investing.com/news/company-news/f5-to-acquire-ai-agent-security-firm-zenity-for-700m-93CH-5065769
+      - https://www.calcalistech.com/ctechnews/article/hyu3iwf8i
+      - https://www.unite.ai/f5-plans-zenity-acquisition-to-add-ai-agent-intent-controls/
+      - https://mugglehead.com/f5-zenity-acquisition-ai-agent-security-guidance/
+  - fingerprint: openai-california-statewide-chatgpt-enterprise-no-seat-fee-50pct-usage-discount-dec2026
+    title: "California agencies can now get ChatGPT Enterprise with no per-seat fee and half-price usage"
+    first_seen: 2026-12-05
+    digest: using-ai-for-business-productivity-2026-Dec-05.html
+    urls:
+      - https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement
+      - https://www.unite.ai/openai-announces-chatgpt-enterprise-discounts-for-california-agencies/
+      - https://mlq.ai/news/california-agencies-get-half-price-chatgpt-enterprise-usage/
+      - https://www.archyde.com/california-agencies-get-chatgpt-enterprise-with-no-per-user-fee-50-usage-discount-under-statewide-deal/
+  - fingerprint: tech-mahindra-google-cloud-gemini-enterprise-50000-employees-client-zero-dec2026
+    title: "Tech Mahindra rolls out Gemini Enterprise to 50,000 staff, starting with helpdesk and order-to-cash"
+    first_seen: 2026-12-05
+    digest: using-ai-for-business-productivity-2026-Dec-05.html
+    urls:
+      - https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees
+      - https://www.aninews.in/news/business/tech-mahindra-google-cloud-expand-strategic-partnership-to-scale-enterprise-gemini-adoption20261203164221/
+      - https://india.entrepreneur.com/business-news/tech-mahindra-and-google-cloud-expand-partnership-gemini-enterprise-to-reach-50000-employees
+      - https://www.bwpeople.in/article/tech-mahindra-deploys-gemini-enterprise-across-50-000-employees-636773
   - fingerprint: salesforce-agent-identity-agent-memory-scoped-access-dec2026
     title: "Salesforce gives every AI agent its own login and a shared company memory that Claude, ChatGPT, Copilot and Gemini can use"
     first_seen: 2026-12-04
@@ -5346,6 +5392,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-05
+- **EY: 99% of companies using AI agents have had an incident or near miss, and only 6% can fully track and recover** — EY/Oxford Economics survey of 1,754 leaders (fielded Jul–Aug 2026): 99% had an agent issue or near miss in 12 months; 41% let agents make material decisions, 21% start financial transactions; fewer than half of CEOs can stop an agent immediately; 6% have a full chain of control; 64% vs 39% report savings with vs without safeguards (association, self-reported). [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-05.html)
+- **OpenAI: business users are sending 3.5 times as many requests to its most powerful models as they were in April** — OpenAI Economic Research 'The demand for frontier intelligence' (2 Dec): weekly frontier-model requests per active ChatGPT Business/Enterprise user up 3.5x Apr 20–Nov 22 vs 1.4x for all requests; engineering, IT and research lead (research 1.18x avg share); GDPval gains correlate only 0.34 with usage growth across 19 departments. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-05.html)
+- **F5 agrees to buy AI-agent security firm Zenity for about $700 million** — 3 Dec: F5 to acquire Zenity (agent security/governance; raised ~$125M Series C Aug 2026) for ~$700M cash plus retention equity (Calcalist: >$900M total); combines Zenity agent-behaviour monitoring with F5 app/API/model security; close expected F5 fiscal Q2 2027; F5 raised FY27 revenue growth guide to 9–10%, ~100bp margin hit. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-05.html)
+- **California agencies can now get ChatGPT Enterprise with no per-seat fee and half-price usage** — 4 Dec: OpenAI statewide agreement (CDT finalised 1 Dec, contractor OpenAI Public Sector LLC) lets eligible California state and local agencies buy ChatGPT Enterprise with no per-user platform fee, 50% off metered usage at SITeS rates, no minimum seats or spend; commercial and FedRAMP versions; optional; part of OneGov 2.0; follows Anthropic's discounted Claude deal with California. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-05.html)
+- **Tech Mahindra rolls out Gemini Enterprise to 50,000 staff, starting with helpdesk and order-to-cash** — 3 Dec: Tech Mahindra and Google Cloud expand partnership; Gemini Enterprise to 50,000 employees across engineering, corporate and operations as 'Client Zero'; first use cases helpdesk/employee self-service, voice assistance, order-to-cash automation; Pune and Hyderabad experience centres; 12,500+ Google Cloud skill badges. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-05.html)
 
 ## 2026-Dec-04
 - **Salesforce gives every AI agent its own login and a shared company memory that Claude, ChatGPT, Copilot and Gemini can use** — Agent Identity and Scoped Access stop agents borrowing employees' logins; Agent Memory is GA and open to outside agents via APIs and MCP. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-04.html)
