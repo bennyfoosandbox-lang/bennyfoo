@@ -2,9 +2,9 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-05
-run_count: 122
-digest_count: 122
+last_run: 2026-12-06
+run_count: 123
+digest_count: 123
 entries:
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
@@ -4109,11 +4109,60 @@ entries:
     urls:
       - https://github.com/vercel-labs/skills/releases
       - https://www.npmjs.com/package/skills/v/1.10.1
+  - fingerprint: claude-plugins-official-security-guidance-2-0-23-crypto-warnings-weak-hash-hardcoded-keys-rsa-tls-review-via-session-provider-dec4-5
+    title: "Claude's security-guidance plugin 2.0.23 now flags weak password hashes, hardcoded keys and old TLS while you edit"
+    first_seen: 2026-12-06
+    digest: essential-skill-md-for-productivity-2026-Dec-06.html
+    urls:
+      - https://github.com/anthropics/claude-plugins-official/pull/7295
+      - https://github.com/anthropics/claude-plugins-official/pull/7290
+      - https://github.com/anthropics/claude-plugins-official/pull/7298
+      - https://github.com/anthropics/claude-plugins-official/commits/main
+  - fingerprint: anthropics-skills-claude-api-harness-audit-prompt-audit-vision-coordinates-8-language-sdk-guides-managed-agents-refs-dec4
+    title: "Anthropic's claude-api skill adds a harness audit, vision guides and full SDK examples in eight languages"
+    first_seen: 2026-12-06
+    digest: essential-skill-md-for-productivity-2026-Dec-06.html
+    urls:
+      - https://github.com/anthropics/skills/commit/c82f95b
+      - https://github.com/anthropics/skills/pull/2335
+      - https://github.com/anthropics/skills/commits/main
+  - fingerprint: openclaw-2026-12-3-stable-interrupted-plugin-install-needs-capability-approval-sandbox-skills-prompt-limit-mcp-allow-once-dec5
+    title: "OpenClaw 2026.12.3 blocks half-installed plugins until you approve them, and enforces skill prompt limits in sandboxes"
+    first_seen: 2026-12-06
+    digest: essential-skill-md-for-productivity-2026-Dec-06.html
+    urls:
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.3.md
+      - https://www.npmjs.com/package/openclaw/v/2026.12.3
+  - fingerprint: letta-code-0-34-90-subagents-wait-for-github-clones-scope-repository-skills-claude-skills-dec5
+    title: "Letta Code subagents now wait for repo clones and only load that repo's skills, including .claude/skills"
+    first_seen: 2026-12-06
+    digest: essential-skill-md-for-productivity-2026-Dec-06.html
+    urls:
+      - https://github.com/letta-ai/letta-code/pull/5840
+      - https://github.com/letta-ai/letta-code/releases
+      - https://www.npmjs.com/package/@letta-ai/letta-code/v/0.34.91
+  - fingerprint: deepagents-0-7-45-single-skill-source-loads-skill-md-at-root-dec6
+    title: "LangChain Deep Agents 0.7.45 loads a single skill folder instead of silently ignoring it"
+    first_seen: 2026-12-06
+    digest: essential-skill-md-for-productivity-2026-Dec-06.html
+    urls:
+      - https://github.com/langchain-ai/deepagents/pull/8188
+      - https://github.com/langchain-ai/deepagents/releases
+      - https://pypi.org/project/deepagents/0.7.45/
 ---
 
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-06
+- **Claude's security-guidance plugin 2.0.23 now flags weak password hashes, hardcoded keys and old TLS while you edit** — security-guidance 2.0.23 (PR #7295 merged 5 Dec, 0222014) bundling 4 Dec fixes: #7290 crypto warnings (fast password hash, hardcoded key, RSA <2048, TLS <=1.1; Python token compare, predictable RNG, unverified JWT/SSH host keys; 22 extra warnings over ~48k package files); #7298 reviews routed through the session's gateway/provider incl. Claude Platform on Google Cloud; second look sees the whole diff; slow Python start not counted against custom regexes. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-06.html)
+- **Anthropic's claude-api skill adds a harness audit, vision guides and full SDK examples in eight languages** — anthropics/skills c82f95b (PR #2335, 4 Dec): 63 files, +2,403/-503; shared/harness-audit.md, prompt-audit.md, vision-coordinates.md, live-sources.md; per-language streaming/tool-use/files-api/batches guides for C#, Go, Java, PHP, Python, Ruby, TS, cURL; managed-agents-* refs; Agent Skills and user profiles off beta endpoints; CodeExecutionTool20260521, WebSearchTool20260318. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-06.html)
+- **OpenClaw 2026.12.3 blocks half-installed plugins until you approve them, and enforces skill prompt limits in sandboxes** — OpenClaw 2026.12.3 stable (npm 5 Dec 02:24 UTC; also 2026.12.6-beta.1 and extended-stable 2026.10.35): interrupted plugin install can't load until capabilities approved (#211376); sandboxed sessions honour skills prompt limit (#209749/#209711); MCP tools kept in spawned runs; allow-once covers one MCP call; revoked MCP relay grants stop authorising; stable plugin IDs. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-06.html)
+- **Letta Code subagents now wait for repo clones and only load that repo's skills, including .claude/skills** — Letta Code 0.34.90 (5 Dec) / 0.34.91 (6 Dec): #5840 cloud subagent sandboxes wait for GitHub clones; skill discovery scoped to configured repos incl. .claude/skills for Claude Code workers; Claude Code picks up late skills next session only; 0.34.88 external worker skill dir (#6052); 0.34.91 reasoning effort for ephemeral subagents (#6159). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-06.html)
+- **LangChain Deep Agents 0.7.45 loads a single skill folder instead of silently ignoring it** — deepagents 0.7.45 (PyPI 6 Dec 01:34 UTC): #8188 (merged 5 Dec) a skills source with SKILL.md at its root loads as one skill instead of silently loading none; parent folders unchanged; matches deepagentsjs #242; GPT-6.1 Sol / Kimi K3.1 Pro delegation profiles (#8165); async subagent thread checks no longer download state (#8096). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-06.html)
+
+Note: Quiet weekend window; ~100 candidates from 7 web searches, npm/PyPI timestamps for 35 packages and repo changelogs/commit logs. Firecrawl skipped (web only). Item 2 (4 Dec) is ~48h old, missed by the prior run. Skipped 5 already-known (Claude Code 2.1.337, Copilot CLI 1.0.121/1.0.122 pre, Codex 0.174.0, google/skills 751b947, 21,850-run detonation study). Seen, not featured: Codex 0.176.0-alpha.22, Gemini CLI 0.73.0 nightly 6 Dec, OpenClaw unreleased baseline-setup change, agentforce-adlc moved to forcedotcom/sf-skills, adversa.ai December skill-security roundup (host unreachable from session).
 
 ## 2026-Dec-05
 - **Claude Code 2.1.337 lets a long skill run in the background, and installs a plugin straight from a git address** — Claude Code 2.1.337 (npm 4 Dec 17:10 UTC, latest; stable 2.1.332): Run in background for a running skill (Desktop/cloud/Remote Control; background: false frontmatter opts out); /plugin install <git address|owner/repo>; /plugin usage page lists plugin skills + context cost; built_in flag on MCP server details for hooks; mod pane overflowY scroll, picture-card Buttons; fixes /code-review REVIEW.md >150KB / bracket folders, MCP skills (beta) vanishing on rate limit, /loop double-run after fork. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-05.html)
