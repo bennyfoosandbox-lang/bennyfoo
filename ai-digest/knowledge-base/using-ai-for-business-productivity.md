@@ -2,10 +2,60 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-05
-run_count: 128
-digest_count: 128
+last_run: 2026-12-06
+run_count: 129
+digest_count: 129
 entries:
+  - fingerprint: openai-q4-2026-internal-revenue-target-miss-20pct-50b-annualized-wsj-dec2026
+    title: "OpenAI is reportedly running about 20% short of its own revenue target, as businesses spend less than it expected"
+    first_seen: 2026-12-06
+    digest: using-ai-for-business-productivity-2026-Dec-06.html
+    urls:
+      - https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
+      - https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall
+      - https://seekingalpha.com/news/4679421-openai-falls-short-of-internal-revenue-targets-as-year-end-push-intensifies-wsj-reports
+      - https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/12/04/plus-reported-openai-slowdown-fuels-fresh-selloff/
+      - https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957
+  - fingerprint: hbr-friedman-ai-makes-individuals-faster-teams-slower-1021-workers-superteams-dec2026
+    title: "HBR: AI makes individuals faster but teams slower, and the best teams treat that as something to manage"
+    first_seen: 2026-12-06
+    digest: using-ai-for-business-productivity-2026-Dec-06.html
+    urls:
+      - https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower
+      - https://x.com/HarvardBiz/status/2128121004878630931
+      - https://beanmachine.be/ai-makes-you-faster-does-it-make-your-team-better/
+      - https://www.emarketer.com/content/ai-speeds-output-expands-workload-pressure
+  - fingerprint: software-earnings-dec2026-docusign-10x-agent-accounts-uipath-guide-miss-samsara-slowdown
+    title: "Software earnings: DocuSign's agent use jumps tenfold, but UiPath and Samsara disappoint on outlook"
+    first_seen: 2026-12-06
+    digest: using-ai-for-business-productivity-2026-Dec-06.html
+    urls:
+      - https://www.fool.com/earnings/call-transcripts/2026/12/04/docusign-docu-q3-2027-earnings-call-transcript/
+      - https://247wallst.com/cards/docusign-q3-2027-earnings-docu-01m8yvsawe7rcqd5ffgw53pqqk
+      - https://blockonomi.com/docusigns-ai-agent-push-lifts-iam-share-as-q3-earnings-beat-estimates/
+      - https://www.panabee.com/news/uipath-earnings-q3-2027
+      - https://www.quiverquant.com/news/UiPath+Revenue+Rises+12%25+to+%24461+Million+in+Fiscal+Third+Quarter
+      - https://kalkine.com/news/technology/why-this-weeks-software-earnings-show-investors-pay-for-next-quarter-not-last-quarter
+      - https://perspecta.news/story/samsara-and-docusign-stocks-rise-after-beating-earnings-c355c8d3-70fa-49ad-ae40-45795145ead6
+  - fingerprint: cognition-3b-78b-valuation-baseten-3b-30b-series-g-dec2026
+    title: "Update: Cognition is valued at $78 billion and Baseten raises $3 billion, as investors keep backing AI that does the work"
+    first_seen: 2026-12-06
+    digest: using-ai-for-business-productivity-2026-Dec-06.html
+    urls:
+      - https://cognition.com/blog/cognition-at-78b
+      - https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin
+      - https://dealroom.co/news/178675-cognition-raises-3b-at-a-78b-valuation-tripling-its-price-in-seven-month/
+      - https://news.bloombergtax.com/payroll/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai
+      - https://dealroom.co/news/178617-baseten-raises-3b-at-30b-valuation-as-ai-inference-booms/
+      - https://www.generalatlantic.com/?p=12696
+  - fingerprint: hatz-ai-six-ai-trends-small-business-48pct-autonomous-tasks-msp-dec2026
+    title: "Hatz AI: about half of small-business AI tasks now run on their own, without a person prompting each step"
+    first_seen: 2026-12-06
+    digest: using-ai-for-business-productivity-2026-Dec-06.html
+    urls:
+      - https://www.channelinsider.com/ai/building-channel-revenue/hatz-ai-report-smb-automation-msp-monetization/
+      - https://www.channeldive.com/news/smbs-are-moving-from-chatbots-to-automation-hatz-ai/876204/
+      - https://www.morningstar.com/news/pr-newswire/20261203ny11310/new-report-reveals-about-half-of-small-business-ai-tasks-are-now-autonomous-highlighting-both-opportunity-and-risks-for-managed-service-providers
   - fingerprint: ey-trust-in-agentic-ai-survey-99pct-agent-incidents-6pct-chain-of-control-dec2026
     title: "EY: 99% of companies using AI agents have had an incident or near miss, and only 6% can fully track and recover"
     first_seen: 2026-12-05
@@ -5392,6 +5442,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-06
+- **OpenAI is reportedly running about 20% short of its own revenue target, as businesses spend less than it expected** — WSJ (3 Dec): OpenAI ~$50B annualised revenue at end-Nov, ~20% below internal Q4 target and flat vs two months earlier; consumer and enterprise spend below plan; weak GPT-6.2 reception, Anthropic competition; funding round reportedly cut from $30B to $20B; Nvidia ~-8% on 4 Dec; internal run-rate metric, not GAAP. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-06.html)
+- **HBR: AI makes individuals faster but teams slower, and the best teams treat that as something to manage** — HBR (2 Dec), Ron Friedman: survey of 1,021 US knowledge workers; AI shifts work onto colleagues (more to read/review/revise); "superteams" ~2x as likely to say AI shrank workloads without using AI less; norms: improve not just accelerate, discuss whether AI use creates work for others; self-reported associations. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-06.html)
+- **Software earnings: DocuSign's agent use jumps tenfold, but UiPath and Samsara disappoint on outlook** — 3-4 Dec earnings: DocuSign FQ3 rev ~$897M, adj EPS $1.25, raised FY guide, IAM 17.4% of ARR, >10x MAAs on Iris/agents/Agent Studio Jul-Oct, no agent revenue disclosed, stock +15%; UiPath FQ3 rev $461M +12%, ARR ~$2.0B, Q4 guide $502-507M vs ~$521M consensus; Samsara rev +30%, Q4 guide 23-24%. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-06.html)
+- **Update: Cognition is valued at $78 billion and Baseten raises $3 billion, as investors keep backing AI that does the work** — 3 Dec: Cognition raised >$3B at $78B (Founders Fund, General Catalyst, Lightspeed, Khosla, Avenir), up from $48B Sep / $26B May, run-rate >$1.4B (company-stated); Baseten $3B Series G at $26B/$30B tranches (Sands, Altimeter, Nvidia), up from $13B Jun, ARR tripled since. Update on cognition-ai-2b-series-e-48b-valuation-sep2026. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-06.html)
+- **Hatz AI: about half of small-business AI tasks now run on their own, without a person prompting each step** — 3 Dec: Hatz AI "Six AI Trends Reshaping Small Business" — 18,000 active users; autonomous task share 24% (Jan) to ~48% (Oct); calls, appointments, order entry; 55% of FTEs use unapproved AI; 87% of MSPs not yet earning meaningful AI revenue; vendor data. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-06.html)
 
 ## 2026-Dec-05
 - **EY: 99% of companies using AI agents have had an incident or near miss, and only 6% can fully track and recover** — EY/Oxford Economics survey of 1,754 leaders (fielded Jul–Aug 2026): 99% had an agent issue or near miss in 12 months; 41% let agents make material decisions, 21% start financial transactions; fewer than half of CEOs can stop an agent immediately; 6% have a full chain of control; 64% vs 39% report savings with vs without safeguards (association, self-reported). [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-05.html)
