@@ -2,10 +2,57 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-05
-run_count: 117
-digest_count: 114
+last_run: 2026-12-06
+run_count: 118
+digest_count: 115
 entries:
+  - fingerprint: korea-moe-free-paid-ai-subscriptions-university-students-20bn-won-167-schools-dec2026
+    title: "South Korea will pay for university students' premium AI subscriptions from March 2027"
+    first_seen: 2026-12-06
+    digest: ai-impact-on-education-2026-Dec-06.html
+    urls:
+      - https://www.ajupress.com/view/20261206092936049
+      - https://casrai.org/news/south-korea-free-paid-generative-ai-university-students-2026
+      - https://i10x.ai/news/south-korea-ai-subscriptions-university-students-20-billion-won
+      - https://mlq.ai/news/south-korea-will-pay-for-university-students-ai-subscriptions-from-march/
+      - https://dailyaibrief.com/news/south-korea-free-generative-ai-subscriptions-college-students-twSKNzEj
+  - fingerprint: korea-times-reporter-rebuilds-ai-exam-cheating-rig-four-hours-chatgpt-dec2026
+    title: "A Korea Times reporter with no coding skills built a working AI exam-cheating rig in about four hours"
+    first_seen: 2026-12-06
+    digest: ai-impact-on-education-2026-Dec-06.html
+    urls:
+      - https://www.koreatimes.co.kr/southkorea/20261206/recreating-ai-assisted-cheating-reporter-with-zero-coding-skills-finds-it-alarmingly-easy
+      - https://world-today-journal.com/ai-assisted-exam-cheating-experiment-shows-zero-coding-skills-enough-to-build-system-using-chatgpt/
+      - https://briev.ai/story/ai-powered-cheating-scheme-proved-easy-by-reporter-with-d10d21c7
+      - https://en.sedaily.com/society/2026/12/06/school-calls-ai-cheating-post-false-police-press-on-with
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008875773
+  - fingerprint: hong-kong-secondary-schools-ai-uniform-checks-writing-feedback-edb-blueprint-scmp-dec2026
+    title: "Hong Kong secondary schools now use AI for uniform checks, writing feedback and exam analysis"
+    first_seen: 2026-12-06
+    digest: ai-impact-on-education-2026-Dec-06.html
+    urls:
+      - https://www.scmp.com/news/hong-kong/education/article/3376930/should-ai-critique-writing-and-check-uniforms-hong-kong-schools
+      - https://www.successstories.news/2026/12/05/should-ai-critique-writing-and-check-uniforms-in-hong-kong-schools/
+      - https://happeningnow.news/s/should-ai-critique-writing-and-check-uniforms-in-h-2f775aa7
+  - fingerprint: gate-forum-2026-seoul-moe-teachers-role-ai-indonesia-mu-ti-dec2026
+    title: "At Seoul's GATE Forum, education ministers agree that AI-era classrooms still depend on teachers"
+    first_seen: 2026-12-06
+    digest: ai-impact-on-education-2026-Dec-06.html
+    urls:
+      - https://www.kemendikdasmen.go.id/en/press-release/16616-the-minister-of-primary-and-secondary-education-emphasized-the-irreplaceable-role-of-teachers-in-ai-at-the-gate-forum-2026-in-seoul
+      - https://en.fnnews.com/news/202612021134526990
+      - https://www.antaranews.com/berita/5899179/mendikdasmen-tegaskan-peran-guru-tak-tergantikan-ai-di-gate-forum-2026
+      - https://www.kalderanews.com/2026/12/indonesia-and-south-korea-strengthen-ai-talent-and-vocational-ties/
+      - https://www.kemendikdasmen.go.id/en/press-release/16619-indonesia-and-south-korea-strengthen-educational-cooperation-in-ai-and-vocational-studies
+  - fingerprint: ged-testing-service-ai-tutor-math-retake-pass-43-vs-29-percent-dec2026
+    title: "GED data: adults who used its AI tutor passed maths retakes at 43%, against 29% for those who didn't"
+    first_seen: 2026-12-06
+    digest: ai-impact-on-education-2026-Dec-06.html
+    urls:
+      - https://www.unite.ai/?p=544102
+      - https://www.morningstar.com/news/pr-newswire/20261201dc09887/new-data-shows-ai-tutor-is-helping-adult-learners-improve-ged-outcomes
+      - https://briefglance.com/articles/ai-tutors-boost-ged-pass-rates-tackling-adult-educations-biggest-hurdles
+      - https://www.ged.com/how-ged-testing-service-uses-ai-to-build-confidence-and-equity-in-learning/
   - fingerprint: korea-chungcheong-high-school-ai-cheating-camera-in-hair-post-police-ip-trace-dec2026
     title: "Korean police chase an anonymous claim of AI cheating with a camera hidden in a student's hair"
     first_seen: 2026-12-05
@@ -4349,6 +4396,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-06 (5 items; item 4 from 72h window, item 5 from 7-day fallback window)
+- **South Korea will pay for university students' premium AI subscriptions from March 2027** — [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-06.html)
+- **A Korea Times reporter with no coding skills built a working AI exam-cheating rig in about four hours** — [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-06.html)
+- **Hong Kong secondary schools now use AI for uniform checks, writing feedback and exam analysis** — [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-06.html)
+- **At Seoul's GATE Forum, education ministers agree that AI-era classrooms still depend on teachers** — [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-06.html)
+- **GED data: adults who used its AI tutor passed maths retakes at 43%, against 29% for those who didn't** — [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-06.html)
 
 ## 2026-Dec-05 (5 items; item 2 from 7-day fallback window)
 - **Korean police chase an anonymous claim of AI cheating with a camera hidden in a student's hair** — A deleted online post claimed a South Chungcheong high-schooler topped every subject but maths using AI and a hairspray-fixed camera; police are tracing the IP as schools prepare finals under new CSAT-level proctoring. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-05.html)
