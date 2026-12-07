@@ -2,10 +2,58 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-06
-run_count: 129
-digest_count: 129
+last_run: 2026-12-07
+run_count: 130
+digest_count: 130
 entries:
+  - fingerprint: oecd-economic-outlook-2026-issue2-genai-daily-work-use-below-10pct-dec2026
+    title: "OECD: most adults have tried generative AI, but fewer than 1 in 10 use it daily for work"
+    first_seen: 2026-12-07
+    digest: using-ai-for-business-productivity-2026-Dec-07.html
+    urls:
+      - https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html
+      - https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf
+      - https://nairametrics.com/2026/12/05/ai-use-at-work-remains-below-10-despite-global-adoption-surge-oecd/
+      - https://www.commondreams.org/news/ai-stock-market-crash
+      - https://turkishpost.com.tr/en/2026/12/04/oecd-economic-outlook-global-growth/
+  - fingerprint: challenger-nov-2026-ai-cited-20992-cuts-28pct-gates-congress-letter-dec2026
+    title: "Employers cite AI for 28% of November US job cuts, as Bill Gates asks Congress to tax-favour hiring over automation"
+    first_seen: 2026-12-07
+    digest: using-ai-for-business-productivity-2026-Dec-07.html
+    urls:
+      - https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf
+      - https://www.newsnationnow.com/business/tech/ai/ai-top-reason-job-layoffs-november/
+      - https://tradingeconomics.com/united-states/challenger-job-cuts/news/507425
+      - https://www.fastcompany.com/91653221/bill-gates-wants-congress-to-give-employers-a-reason-to-keep-hiring-people
+      - https://thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days
+      - https://www.thestreet.com/economy/bill-gates-gave-congress-100-day-deadline-plan-to-save-workers-from-ai-starts-with-tax-code
+  - fingerprint: akkodis-capability-curve-2026-66pct-daily-genai-training-guidance-decline-dec2026
+    title: "Akkodis: two-thirds of workers now use generative AI daily, but fewer say their employer trains them"
+    first_seen: 2026-12-07
+    digest: using-ai-for-business-productivity-2026-Dec-07.html
+    urls:
+      - https://finance.yahoo.com/technology/ai/articles/enterprises-not-engineered-next-wave-054500476.html
+      - https://www.jcnnewswire.com/pressrelease/112015/2/Enterprises-are-not-Engineered-for-the-Next-Wave-of-AI,-Akkodis-Report-Finds
+      - https://menafn.com/1112059570/Enterprises-Are-Not-Engineered-For-The-Next-Wave-Of-AI-Akkodis-Report-Finds
+      - https://wisevoter.com/world/2026/12/03/workers-adopt-ai-faster-than-employers-guide
+  - fingerprint: accenture-jio-480m-50-50-autonomous-enterprise-ai-jv-dec2026
+    title: "Accenture and Reliance Jio commit $480 million to a joint company that will sell autonomous AI to enterprises"
+    first_seen: 2026-12-07
+    digest: using-ai-for-business-productivity-2026-Dec-07.html
+    urls:
+      - https://aimagazine.com/news/why-accenture-and-jio-built-a-us-480m-autonomous-ai-firm
+      - https://finance.yahoo.com/technology/ai/articles/does-accenture-acn-mean-480-171413319.html
+      - https://www.analyticsinsight.net/news/jio-and-accenture-to-build-a-usd-480-million-ai-company
+      - https://mlq.ai/news/accenture-and-jio-commit-480m-to-enterprise-ai-joint-venture/
+      - https://www.billionaires.africa/2026/12/06/indian-billionaire-mukesh-ambanis-jio-forms-480-million-ai-venture-with-accenture/
+  - fingerprint: lyft-ceo-risher-six-engineers-ai-no-firing-launch-pulled-forward-dec2026
+    title: "Lyft's CEO cut a 30–40 person launch plan to six engineers using AI, and promised no one would be fired"
+    first_seen: 2026-12-07
+    digest: using-ai-for-business-productivity-2026-Dec-07.html
+    urls:
+      - https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/
+      - https://www.inkl.com/news/you-get-6-engineers-lyfts-ceo-sent-back-a-plan-with-up-to-40-people-told-his-team-to-use-ai-and-promised-nobody-would-be-fired
+      - https://pulseaugur.com/cluster/386240-lyft-ceo-mandates-ai-use-with-six-engineers-to-accelerate-product-launch
   - fingerprint: openai-q4-2026-internal-revenue-target-miss-20pct-50b-annualized-wsj-dec2026
     title: "OpenAI is reportedly running about 20% short of its own revenue target, as businesses spend less than it expected"
     first_seen: 2026-12-06
@@ -5442,6 +5490,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-07
+- **OECD: most adults have tried generative AI, but fewer than 1 in 10 use it daily for work** — OECD Economic Outlook: daily generative AI use at work is still below 10%. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-07.html)
+- **Employers cite AI for 28% of November US job cuts, as Bill Gates asks Congress to tax-favour hiring over automation** — Challenger November report: 20,992 AI-cited US job cuts (28%); Gates letter urges tax incentives for hiring. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-07.html)
+- **Akkodis: two-thirds of workers now use generative AI daily, but fewer say their employer trains them** — Akkodis Capability Curve report: 66% daily generative AI use, employer guidance and training both fall to 67%. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-07.html)
+- **Accenture and Reliance Jio commit $480 million to a joint company that will sell autonomous AI to enterprises** — Accenture and Jio form $480M 50:50 joint venture for autonomous enterprise AI products. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-07.html)
+- **Lyft's CEO cut a 30–40 person launch plan to six engineers using AI, and promised no one would be fired** — Lyft CEO cuts launch team from 30–40 to six AI-assisted engineers and promises no firings. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-07.html)
 
 ## 2026-Dec-06
 - **OpenAI is reportedly running about 20% short of its own revenue target, as businesses spend less than it expected** — WSJ (3 Dec): OpenAI ~$50B annualised revenue at end-Nov, ~20% below internal Q4 target and flat vs two months earlier; consumer and enterprise spend below plan; weak GPT-6.2 reception, Anthropic competition; funding round reportedly cut from $30B to $20B; Nvidia ~-8% on 4 Dec; internal run-rate metric, not GAAP. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-06.html)
