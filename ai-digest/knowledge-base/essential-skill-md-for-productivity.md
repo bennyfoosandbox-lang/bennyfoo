@@ -2,9 +2,9 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-06
-run_count: 123
-digest_count: 123
+last_run: 2026-12-07
+run_count: 124
+digest_count: 124
 entries:
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
@@ -4149,11 +4149,62 @@ entries:
       - https://github.com/langchain-ai/deepagents/pull/8188
       - https://github.com/langchain-ai/deepagents/releases
       - https://pypi.org/project/deepagents/0.7.45/
+  - fingerprint: qwen-code-0-29-5-extension-skill-allowlists-policy-subagent-approvalmode-frontmatter-per-server-mcp-trust-dec6
+    title: "Qwen Code 0.29.5 lets extensions grant skills under a policy, and lets subagents declare their own approval mode"
+    first_seen: 2026-12-07
+    digest: essential-skill-md-for-productivity-2026-Dec-07.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5
+      - https://github.com/QwenLM/qwen-code/pull/19169
+      - https://github.com/QwenLM/qwen-code/pull/19176
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.5
+  - fingerprint: google-skills-networking-observability-1-0-13-to-1-0-18-nat-ncc-vpc-psc-armor-ngfw-swp-untrusted-log-data-ssh-approval-dec6
+    title: "Google's networking skill ships six versions in a day and learns to treat log data as untrusted"
+    first_seen: 2026-12-07
+    digest: essential-skill-md-for-productivity-2026-Dec-07.html
+    urls:
+      - https://github.com/google/skills/commit/7507b18
+      - https://github.com/google/skills/commit/a213dd0
+      - https://github.com/google/skills/commit/72b1894
+      - https://github.com/google/skills/commit/fe5f213
+      - https://github.com/google/skills/commit/71c4348
+      - https://github.com/google/skills/commit/668e699
+  - fingerprint: claude-plugins-official-claude-code-setup-1-0-1-recommender-atlassian-mcp-jira-confluence-bitbucket-7279-dec6
+    title: "Claude's setup recommender now suggests the Atlassian plugin for Jira, Confluence and Bitbucket repos"
+    first_seen: 2026-12-07
+    digest: essential-skill-md-for-productivity-2026-Dec-07.html
+    urls:
+      - https://github.com/anthropics/claude-plugins-official/pull/7279
+      - https://github.com/anthropics/claude-plugins-official/commits/main
+  - fingerprint: awesome-copilot-plugin-validation-accepts-dot-mcp-json-beside-mcp-json-6820-canvas-extension-json-6802-dec7
+    title: "awesome-copilot stops rejecting plugins that ship a .mcp.json next to a valid mcp.json"
+    first_seen: 2026-12-07
+    digest: essential-skill-md-for-productivity-2026-Dec-07.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/6820
+      - https://github.com/github/awesome-copilot/issues/6819
+      - https://github.com/github/awesome-copilot/pull/6802
+  - fingerprint: openclaw-2026-12-4-stable-plugin-install-explicit-source-relative-git-local-codex-subagent-spawn-hooks-dec7
+    title: "OpenClaw 2026.12.4 installs plugins from the source you name and runs spawn hooks on Codex subagents"
+    first_seen: 2026-12-07
+    digest: essential-skill-md-for-productivity-2026-Dec-07.html
+    urls:
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.4.md
+      - https://www.npmjs.com/package/openclaw/v/2026.12.4
 ---
 
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-07
+- **Qwen Code 0.29.5 lets extensions grant skills under a policy, and lets subagents declare their own approval mode** — Qwen Code 0.29.5 (npm 6 Dec 15:34 UTC, 65 PRs): extension-published Skill tool allowlists in Managed Agent via control-plane permission policy + durable session-scoped activation records (#19169); skill grants in writable transaction fixes HTTP 500 (#19242); extension subagent approvalMode frontmatter validated at compile (#19176); per-server MCP trust in extension packages, fail-closed operator policy (#19173); MCP description/discoveryTimeoutMs (#19178); bundled new-app skill removed (#19190). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-07.html)
+- **Google's networking skill ships six versions in a day and learns to treat log data as untrusted** — google/skills 6 Dec: google-cloud-networking-observability 1.0.13->1.0.18: 668e699 Cloud NAT public/private (1.0.13), 71c4348 NCC (1.0.14), fe5f213 VPC routing/peering/firewall w/ SSH approval gating (1.0.15), 72b1894 PSC (1.0.16), a213dd0 Cloud Armor/NGFW/SWP (1.0.17), 7507b18 untrusted log/telemetry data rule (requestUrl, userAgent, WAF matchedFieldName, threat description/details) + per-VM SSH approval and side-effect disclosure (1.0.18). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-07.html)
+- **Claude's setup recommender now suggests the Atlassian plugin for Jira, Confluence and Bitbucket repos** — claude-plugins-official PR #7279 (merged 6 Dec, 6690391): claude-code-setup 1.0.1 recommender adds Atlassian MCP (Jira/Confluence/Bitbucket Cloud) alongside Linear; trackers detected by links not issue keys; Jira in project-artifact examples; Monitoring heading fix. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-07.html)
+- **awesome-copilot stops rejecting plugins that ship a .mcp.json next to a valid mcp.json** — github/awesome-copilot PR #6820 (merged 7 Dec by aaronpowell, 19ad6c7; fixes #6819, follows #6770): validateMcpConfig only errors on .mcp.json when mcp.json absent; 22/129 external entries had both, 19 now pass; CONTRIBUTING + calibration updated; 4 tests. Also #6802/#6803 canvas extension.json manifests. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-07.html)
+- **OpenClaw 2026.12.4 installs plugins from the source you name and runs spawn hooks on Codex subagents** — OpenClaw 2026.12.4 stable (npm 7 Dec 00:16 UTC; also 2026.12.6-beta.2): plugin installs honour explicit source, relative Git checkout = local (#212242, #212455); plugin cleanup no longer breaks Claude/Codex ACP launches (#211964); Codex spawn hooks on native subagents (#212328, #212461, #212202); notifications don't inherit owner tool access; read-only automations; model permissions for Talk/transcription/media; bundles Codex app-server 0.174.0. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-07.html)
+
+Note: ~100 candidates from 6 web searches, npm/PyPI timestamps for 9 packages, release pages and commit logs (GitHub API unreachable; pages read directly). Firecrawl skipped (web only). All items 6-7 Dec. Skipped 7 already-known (Letta Code 0.34.91, Deep Agents 0.7.45, OpenClaw 2026.12.3, Codex 0.174.0, Copilot CLI 1.0.121, google 751b947, security-guidance 2.0.23 #7295). Seen not featured: Letta Code 0.34.92/0.34.93 (no skill changes), Deep Agents 0.7.46 (subagent middleware fixes), Codex 0.176.0-alpha.28, Copilot CLI 1.0.122 unstable, Gemini CLI 0.73.0 nightly, OpenClaw 2026.12.6-beta.2. No new anthropics/skills commits or Claude Code release. No new SKILL.md web news.
 
 ## 2026-Dec-06
 - **Claude's security-guidance plugin 2.0.23 now flags weak password hashes, hardcoded keys and old TLS while you edit** — security-guidance 2.0.23 (PR #7295 merged 5 Dec, 0222014) bundling 4 Dec fixes: #7290 crypto warnings (fast password hash, hardcoded key, RSA <2048, TLS <=1.1; Python token compare, predictable RNG, unverified JWT/SSH host keys; 22 extra warnings over ~48k package files); #7298 reviews routed through the session's gateway/provider incl. Claude Platform on Google Cloud; second look sees the whole diff; slow Python start not counted against custom regexes. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-06.html)
