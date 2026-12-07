@@ -2,10 +2,53 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-06
-run_count: 118
-digest_count: 115
+last_run: 2026-12-07
+run_count: 119
+digest_count: 116
 entries:
+  - fingerprint: openai-motion-dismiss-41-tumbler-ridge-suits-chat-logs-unsealed-grok-dec2026
+    title: "Update: OpenAI asks a judge to dismiss 41 Tumbler Ridge school-shooting suits as the shooter's ChatGPT logs are ordered public"
+    first_seen: 2026-12-07
+    digest: ai-impact-on-education-2026-Dec-07.html
+    urls:
+      - https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+      - https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots
+      - https://www.thebrief.news/en/standard/article/51063/openai-asks-court-to-dismiss-tumbler-ridge-suits-as-shooters-chatgpt-logs-become-public
+      - https://theoutpost.ai/news-story/openai-says-it-had-no-duty-to-warn-police-before-the-tumbler-ridge-school-shooting-34718
+  - fingerprint: texas-sports-academy-alpha-timeback-biggest-voucher-recipient-6-5m-dec2026
+    title: "An AI-taught sports academy linked to Alpha School is Texas's biggest voucher recipient"
+    first_seen: 2026-12-07
+    digest: ai-impact-on-education-2026-Dec-07.html
+    urls:
+      - https://www.click2houston.com/enough/2026/12/06/inside-the-ai-based-sports-academy-network-earning-6m-in-texas-voucher-funds/
+      - https://www.kvue.com/article/news/education/schools/texas-sports-academy-alpha-school-i-biggest-voucher-recipient/269-372e751a-808b-4051-a8a7-838ca1615595
+      - https://www.kwtx.com/2026/11/23/texas-sports-academy-tied-ai-driven-alpha-school-is-texas-biggest-voucher-recipient-so-far/
+      - https://www.kera.org/2026/11/23/comptroller-dashboard-north-texas-private-schools-voucher-funding/
+      - https://abc13.com/post/ai-powered-school-model-sparks-debate-2-hour-classroom-day-bennett/18854102/
+  - fingerprint: university-kentucky-ai-academic-offenses-36-21pct-policy-review-dec2026
+    title: "University of Kentucky: AI cases now make up one in five academic offenses, prompting a policy review"
+    first_seen: 2026-12-07
+    digest: ai-impact-on-education-2026-Dec-07.html
+    urls:
+      - https://www.govtech.com/education/higher-ed/academic-offenses-prompt-university-of-kentucky-to-review-ai-policy
+      - https://www.yahoo.com/news/us/articles/students-using-ai-more-often-114738685.html
+      - https://wisevoter.com/world/us/ky/lexington/2026/12/04/university-kentucky-ai-academic-offenses-rise
+  - fingerprint: anne-arundel-board-delays-ai-policy-vote-jan13-missed-oct22-deadline-dec2026
+    title: "Update: Anne Arundel's school board delays its AI policy past Maryland's legal deadline"
+    first_seen: 2026-12-07
+    digest: ai-impact-on-education-2026-Dec-07.html
+    urls:
+      - https://www.baltimoresun.com/2026/12/03/ai-policy-delayed-anne-arundel-schools/
+      - https://patch.com/maryland/annearundel/aacps-board-pumps-breaks-ai-policy-delays-calendar-vote
+      - https://www.baltimoresun.com/2026/11/19/anne-arundel-teachers-suggest-ai-ban/
+  - fingerprint: virginia-board-education-2m-ai-pilot-statewide-guidance-winter-2027-dec2026
+    title: "Virginia outlines a $2 million AI-in-schools pilot and promises statewide guidance by winter 2027"
+    first_seen: 2026-12-07
+    digest: ai-impact-on-education-2026-Dec-07.html
+    urls:
+      - https://citizenportal.ai/articles/12656970/virginia/executive/boards-and-commissions/virginia-board-of-education/virginia-education-officials-outline-2-million-ai-pilot-and-school-guidance
+      - https://budget.lis.virginia.gov/amendment/2026/2/HB30/Introduced/CR/124/5c/
+      - https://www.williamsmullen.com/insights/news/legal-news/virginia-establish-guidance-artificial-intelligence-schools
   - fingerprint: korea-moe-free-paid-ai-subscriptions-university-students-20bn-won-167-schools-dec2026
     title: "South Korea will pay for university students' premium AI subscriptions from March 2027"
     first_seen: 2026-12-06
@@ -4396,6 +4439,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-07 (5 items; items 4–5 from 7-day fallback window)
+- **Update: OpenAI asks a judge to dismiss 41 Tumbler Ridge school-shooting suits as the shooter's ChatGPT logs are ordered public** — OpenAI's 7 December motion argues it had no duty to warn police, says the shooter also used Grok; Judge Corley denies sealing the chat logs. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-07.html)
+- **An AI-taught sports academy linked to Alpha School is Texas's biggest voucher recipient** — Texas Sports Academy drew $6.5M+ in Education Freedom Account funds through 30 Oct, more than double the No. 2 recipient, after Alpha was denied a charter 10–3. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-07.html)
+- **University of Kentucky: AI cases now make up one in five academic offenses, prompting a policy review** — Ombud data: AI offenses rose 19 (2024) → 24 (2025) → 36 (2026), 21% of all offenses; no campus-wide rule; review underway. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-07.html)
+- **Update: Anne Arundel's school board delays its AI policy past Maryland's legal deadline** — Unanimous 2 Dec vote to postpone; earliest vote 13 Jan after an 11 Jan workshop; district already past Maryland's 22 Oct AI-policy deadline. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-07.html)
+- **Virginia outlines a $2 million AI-in-schools pilot and promises statewide guidance by winter 2027** — 2 Dec work session on the HB 1186/SB 394 AI Innovation in Education Pilot ($2.0M year one, priority to high-poverty/rural divisions); guidance expected winter 2027; no vote. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-07.html)
 
 ## 2026-Dec-06 (5 items; item 4 from 72h window, item 5 from 7-day fallback window)
 - **South Korea will pay for university students' premium AI subscriptions from March 2027** — [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-06.html)
