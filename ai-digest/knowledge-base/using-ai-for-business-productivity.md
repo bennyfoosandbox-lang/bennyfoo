@@ -2,10 +2,56 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-07
-run_count: 130
-digest_count: 130
+last_run: 2026-12-08
+run_count: 131
+digest_count: 131
 entries:
+  - fingerprint: techequity-tech-workers-speak-out-78pct-ai-stress-59pct-heavier-workload-dec2026
+    title: "TechEquity: 78% of tech workers say AI has added to their stress, and most say it brought more work, not less"
+    first_seen: 2026-12-08
+    digest: using-ai-for-business-productivity-2026-Dec-08.html
+    urls:
+      - https://techequity.us/2026/12/07/tech-workers-speak-out/
+      - https://theoutpost.ai/news-story/tech-workers-say-ai-is-giving-them-more-work-not-less-34725/
+      - https://magica.com/news/techequity-ai-survey-tech-worker-workloads-stress
+      - https://web.matrixnews.in/news/5j3p3z4fpfiqg/survey-finds-ai-is-increasing-stress-and-workloads-for-tech-workers
+  - fingerprint: viktor-100m-series-b-2b-valuation-dst-ai-coworker-slack-teams-dec2026
+    title: "Viktor, an AI coworker that works inside Slack and Teams, raises $100 million at a $2 billion valuation"
+    first_seen: 2026-12-08
+    digest: using-ai-for-business-productivity-2026-Dec-08.html
+    urls:
+      - https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation
+      - https://dealroom.co/news/179659-viktor-raises-100m-series-b-at-2b-valuation-seven-months-after-series-a/
+      - https://en.wowtale.net/2026/12/08/236320/
+      - https://mlq.ai/news/polish-ai-coworker-startup-viktor-raises-100m-from-dst-at-a-2b-valuation/
+      - https://i10x.ai/news/viktor-series-b-100-million-2-billion-ai-employee-slack-pricing
+  - fingerprint: fortune-brainstorm-ai-2026-agents-under-1pct-holiday-buys-accenture-song-twilio-brex-dec2026
+    title: "Fortune Brainstorm AI: AI agents made under 1% of holiday purchases, and Brex's CEO wants agents managed like employees"
+    first_seen: 2026-12-08
+    digest: using-ai-for-business-productivity-2026-Dec-08.html
+    urls:
+      - https://fortune.com/2026/12/07/ai-shopping-agents-black-friday-accenture-song-oteh-arm-badani-brainstorm-ai/
+      - https://fortune.com/2026/12/07/ai-shopping-agents-next-holiday-season-brex-twilio-capital-one-brainstorm-ai/
+      - https://cryptobriefing.com/ai-agents-black-friday-purchases-accenture/
+      - https://www.tokenpost.com/news/technology/70808
+  - fingerprint: ecb-vujcic-adopt-ai-summit-euro-productivity-0-3-0-4pp-half-workers-ai-3h-week-dec2026
+    title: "ECB: fast AI adoption could add 0.3–0.4 points a year to euro area productivity growth, and half of workers already use it"
+    first_seen: 2026-12-08
+    digest: using-ai-for-business-productivity-2026-Dec-08.html
+    urls:
+      - https://thenextweb.com/news/cb-vujcic-ai-productivity-euro-area
+      - https://i10x.ai/news/ecb-ai-productivity-euro-area-vujcic-speech
+      - https://dailyaibrief.com/news/ecb-vujcic-generative-ai-euro-area-banks-axvFiGut
+      - https://econotimes.com/ECB-s-Vuj-i-says-AI-could-lift-euro-area-productivity-growth-1783279
+  - fingerprint: cornerstone-false-confidence-report-ai-skills-56pct-mistakes-caught-38pct-skip-fact-check-dec2026
+    title: "Cornerstone: workers feel more capable with AI, but 56% have had an AI mistake caught by someone else"
+    first_seen: 2026-12-08
+    digest: using-ai-for-business-productivity-2026-Dec-08.html
+    urls:
+      - https://www.financialcontent.com/article/bizwire-2026-12-3-ai-is-making-workers-feel-more-capable-new-cornerstone-research-raises-questions-about-whether-their-skills-are-keeping-pace
+      - https://www.securitymagazine.com/articles/102762-workplace-ai-confidence-rises-despite-frequent-mistakes
+      - https://uctoday.com/in-brief/cornerstone-finds-ai-is-making-workers-more-confident-than-careful
+      - https://vmblog.com/news/ai-is-making-workers-feel-more-capable-new-cornerstone-research-raises-questions-about-whether-their-skills-are-keeping-pace/
   - fingerprint: oecd-economic-outlook-2026-issue2-genai-daily-work-use-below-10pct-dec2026
     title: "OECD: most adults have tried generative AI, but fewer than 1 in 10 use it daily for work"
     first_seen: 2026-12-07
@@ -5490,6 +5536,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-08
+- **TechEquity: 78% of tech workers say AI has added to their stress, and most say it brought more work, not less** — TechEquity survey of 373 US tech workers: 78% report more stress from AI, 59% heavier workloads, 71% shorter deadlines; 47% of laid-off respondents think AI hopes played a part. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-08.html)
+- **Viktor, an AI coworker that works inside Slack and Teams, raises $100 million at a $2 billion valuation** — Warsaw-based Viktor raises $100M Series B at $2B+ led by DST Global, seven months after a $450M-valuation Series A; reports 80,000+ businesses using its Slack/Teams agent. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-08.html)
+- **Fortune Brainstorm AI: AI agents made under 1% of holiday purchases, and Brex's CEO wants agents managed like employees** — At Fortune Brainstorm AI (7 Dec), Accenture Song CEO Ndidi Oteh said agents made <1% of BFCM purchases (expects ~10% next Cyber Monday); Twilio CEO predicts mainstream agent shopping in a year, Brex CEO urges agents report into a management chain. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-08.html)
+- **ECB: fast AI adoption could add 0.3–0.4 points a year to euro area productivity growth, and half of workers already use it** — ECB VP Boris Vujčić (Adopt AI Summit, Paris, 4 Dec): fast adoption could add 0.3–0.4pp/yr to euro-area productivity growth (about half with slow adoption); >50% of workers use AI, saving ~3h/week; ~9 in 10 big supervised banks use gen AI; Europe has <5% of high-performance AI compute vs ~75% in the US. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-08.html)
+- **Cornerstone: workers feel more capable with AI, but 56% have had an AI mistake caught by someone else** — Cornerstone OnDemand False Confidence Report (~2,000 US/UK AI users, fielded 23–26 Oct): ~3 in 4 say AI sharpened critical thinking/research; yet 56% had an AI error caught by others, 38% more likely to skip fact-checking, 65% received AI slop from colleagues, only 42% deliberately maintain skills. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-08.html)
 
 ## 2026-Dec-07
 - **OECD: most adults have tried generative AI, but fewer than 1 in 10 use it daily for work** — OECD Economic Outlook: daily generative AI use at work is still below 10%. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-07.html)
