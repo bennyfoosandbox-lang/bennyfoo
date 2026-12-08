@@ -2,9 +2,9 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-07
-run_count: 124
-digest_count: 124
+last_run: 2026-12-08
+run_count: 125
+digest_count: 125
 entries:
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
@@ -4191,11 +4191,59 @@ entries:
     urls:
       - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.4.md
       - https://www.npmjs.com/package/openclaw/v/2026.12.4
+  - fingerprint: claude-code-2-1-339-plugin-install-immediate-user-scope-open-sessions-autoload-plugins-local-marketplace-edits-ask-claude-md-import-fix-dec7
+    title: "Claude Code 2.1.339 installs plugins the moment you type the command, and open sessions pick them up without a reload"
+    first_seen: 2026-12-08
+    digest: essential-skill-md-for-productivity-2026-Dec-08.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.339
+  - fingerprint: claude-plugins-official-security-guidance-keep-edits-when-git-fails-7328-review-sign-in-7325-other-repos-7324-dec7
+    title: "Anthropic's security-guidance plugin stops losing a turn's edits when git fails"
+    first_seen: 2026-12-08
+    digest: essential-skill-md-for-productivity-2026-Dec-08.html
+    urls:
+      - https://github.com/anthropics/claude-plugins-official/pull/7328
+      - https://github.com/anthropics/claude-plugins-official/pull/7325
+      - https://github.com/anthropics/claude-plugins-official/pull/7324
+  - fingerprint: copilot-cli-1-0-122-stable-plugin-provider-names-plain-text-allow-all-requires-sandbox-workspace-independent-mcp-false-skills-warning-dec7
+    title: "Copilot CLI 1.0.122 keeps plugin manifests from restyling the model picker, and lets orgs require a sandbox for allow-all"
+    first_seen: 2026-12-08
+    digest: essential-skill-md-for-productivity-2026-Dec-08.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.122
+  - fingerprint: google-skills-sre-plugin-0-1-25-mldiagnostics-skills-0-1-0-genkit-skills-resync-redshift-bigquery-migration-1-1-0-secops-logging-1-1-0-dec7
+    title: "google/skills adds an SRE plugin for incident work, new ML diagnostics skills and refreshed Genkit skills"
+    first_seen: 2026-12-08
+    digest: essential-skill-md-for-productivity-2026-Dec-08.html
+    urls:
+      - https://github.com/google/skills/commit/5df536c
+      - https://github.com/google/skills/commit/68e4ebe
+      - https://github.com/google/skills/commit/ee0e130
+      - https://github.com/google/skills/commit/5088d16
+      - https://github.com/google/skills/commit/5de478f
+  - fingerprint: qwen-code-0-29-6-extension-subagent-maxturns-mcp-trust-auto-mode-classifier-plan-mode-approval-policy-dec7
+    title: "Qwen Code 0.29.6 caps extension subagents' turns and stops trusted MCP servers from skipping the Auto Mode check"
+    first_seen: 2026-12-08
+    digest: essential-skill-md-for-productivity-2026-Dec-08.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6
+      - https://github.com/QwenLM/qwen-code/pull/19280
+      - https://github.com/QwenLM/qwen-code/pull/19379
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.6
 ---
 
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-08
+- **Claude Code 2.1.339 installs plugins the moment you type the command, and open sessions pick them up without a reload** — Claude Code 2.1.339 (npm 7 Dec 19:41 UTC): /plugin install name@marketplace installs at user scope immediately; open sessions load newly installed plugins without /reload-plugins; edits to local-marketplace plugins ask first; CLAUDE.md import punctuation fix; Stop hook last_assistant_message fix; HTTP hooks via proxy need sandbox.network.allowedDomains. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-08.html)
+- **Anthropic's security-guidance plugin stops losing a turn's edits when git fails** — claude-plugins-official PRs merged 7 Dec: #7328 (47b2221) carries edited files over up to 3 turns when git fails at Stop, retries diff without unreadable files, 9/10 -> 10/10 reviewed; #7325 stricter sign-in choice, reviews off on Claude Platform on Google Cloud; #7324 skip other repos with symlinked .git or git errors. Draft #7304 bumps to 2.0.24. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-08.html)
+- **Copilot CLI 1.0.122 keeps plugin manifests from restyling the model picker, and lets orgs require a sandbox for allow-all** — Copilot CLI 1.0.122 (7 Dec): plugin model provider names rendered as plain text (no escape-sequence restyling); org policy: allow-all only with mandatory sandbox; MCP workspaceIndependent: true; Sessions-tab attach restores slash commands and drops false skills-loading warning; policy-restricted actions stay blocked when managed-settings refresh fails. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-08.html)
+- **google/skills adds an SRE plugin for incident work, new ML diagnostics skills and refreshed Genkit skills** — google/skills 7 Dec: SRE plugin (GoogleCloudPlatform/sre-plugin 0.1.25; SLOs, Monitoring graphs, log audits, postmortems) in .agents and .claude-plugin marketplaces (5df536c, PR #269/#271); mldiagnostics-infra-setup and mldiagnostics-mlrun-discovery v0.1.0; Genkit Dart/Go/JS/Python skills re-synced (A2UI v1.0, genkit start:flutter); BigQuery migration exporter/extractor 1.1.0 with Redshift; secops-logging-best-practices 1.1.0. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-08.html)
+- **Qwen Code 0.29.6 caps extension subagents' turns and stops trusted MCP servers from skipping the Auto Mode check** — Qwen Code 0.29.6 (npm 7 Dec 16:23 UTC): extension subagents declare compile-time-validated maxTurns (#19280); trust:true MCP servers go through Auto Mode classifier (#19379); plan mode keeps Shell/Monitor approval policy (#19052); shorter system prompt and tool descriptions (#19388). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-08.html)
 
 ## 2026-Dec-07
 - **Qwen Code 0.29.5 lets extensions grant skills under a policy, and lets subagents declare their own approval mode** — Qwen Code 0.29.5 (npm 6 Dec 15:34 UTC, 65 PRs): extension-published Skill tool allowlists in Managed Agent via control-plane permission policy + durable session-scoped activation records (#19169); skill grants in writable transaction fixes HTTP 500 (#19242); extension subagent approvalMode frontmatter validated at compile (#19176); per-server MCP trust in extension packages, fail-closed operator policy (#19173); MCP description/discoveryTimeoutMs (#19178); bundled new-app skill removed (#19190). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-07.html)
