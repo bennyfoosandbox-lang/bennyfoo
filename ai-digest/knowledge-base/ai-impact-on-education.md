@@ -2,10 +2,53 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-07
-run_count: 119
-digest_count: 116
+last_run: 2026-12-08
+run_count: 120
+digest_count: 117
 entries:
+  - fingerprint: mta-massachusetts-one-year-student-ai-moratorium-69pct-poll-conference-committee-dec2026
+    title: "Massachusetts' biggest teachers' union asks for a one-year pause on student-facing AI"
+    first_seen: 2026-12-08
+    digest: ai-impact-on-education-2026-Dec-08.html
+    urls:
+      - https://www.boston.com/news/local-news/2026/12/08/mass-teachers-association-calls-for-ai-moratorium-in-schools/
+      - https://www.govtech.com/education/k-12/massachusetts-teachers-union-calls-for-temporary-ai-ban
+      - https://www.eagletribune.com/news/boston/teachers-union-pushes-for-ai-ban-in-schools/article_b5640225-a87f-4962-809a-1cf9eae1af21.html
+      - https://wisevoter.com/world/us/ma/2026/12/08/massachusetts-teachers-ai-school-moratorium-poll
+      - https://www.massteacher.org/sites/mta/files/2026-10/ai_one-pager.pdf
+  - fingerprint: securly-45pct-of-5700-districts-block-google-ai-overviews-goguardian-dec2026
+    title: "Update: Securly says about 45% of its 5,700 client districts now block Google's AI Overviews"
+    first_seen: 2026-12-08
+    digest: ai-impact-on-education-2026-Dec-08.html
+    urls:
+      - https://www.chalkbeat.org/2026/12/08/google-ai-overviews-spark-fierce-school-debate-over-learning-and-tech/
+      - https://k12dive.com/news/week-in-review-december-7-2026/876497
+      - https://www.baltimoresun.com/2026/12/04/will-other-school-districts-follow-decision-by-los-angeles-to-restrict-ai/
+  - fingerprint: dream-charter-schools-15m-bronx-bright-futures-ai-coaching-nyc-moratorium-dec2026
+    title: "A Bronx charter network gets $15 million to expand classroom AI while New York City's district schools pause it"
+    first_seen: 2026-12-08
+    digest: ai-impact-on-education-2026-Dec-08.html
+    urls:
+      - https://www.chalkbeat.org/newyork/2026/12/08/bronx-charter-network-gets-15-million-to-expand-ai/
+      - https://www.efinstitute.org/2026/12/nyc-restricts-ai-while-charter-network-gets-15m-to-expand-it/
+  - fingerprint: petaling-jaya-ai-nude-schoolgirls-probe-gragnano-naples-class-chat-deepfake-dec2026
+    title: "AI nude images of schoolgirls trigger police investigations in Malaysia and Italy in the same weekend"
+    first_seen: 2026-12-08
+    digest: ai-impact-on-education-2026-Dec-08.html
+    urls:
+      - https://www.thestar.com.my/news/nation/2026/12/06/investigation-paper-opened-over-alleged-spread-of-fake-ai-generated-obscene-images-of-teenage-girls
+      - https://www.freemalaysiatoday.com/category/nation/2026/12/06/police-investigate-post-on-ai-nude-images-of-pj-schoolgirls
+      - https://www.newsistruzione.it/2026/12/06/foto-studentesse-alterate-ia-gragnano
+      - https://www.ladige.it/attualita/foto-di-studentesse-alterate-con-lia-nella-chat-di-classe-procura-indaga-d0glztlu
+      - https://world-today-journal.com/ai-generated-nude-images-of-students-shared-on-whatsapp-at-gragnano-school-sparking-investigation
+  - fingerprint: bihar-mandatory-teacher-ai-course-igot-karmayogi-dec31-deadline-dec2026
+    title: "Bihar orders every government-school teacher to complete an AI course by 31 December"
+    first_seen: 2026-12-08
+    digest: ai-impact-on-education-2026-Dec-08.html
+    urls:
+      - https://www.gktoday.in/bihar-makes-ai-training-mandatory-for-government-school-teachers/
+      - https://news.kollegeapply.com/news/bihar-teachers-ai-training-2026-registration-deadline
+      - https://globaleducationnews.org/ai-enters-government-classrooms-bihar-sets-training-deadline-for-5-24-lakh-teachers/
   - fingerprint: openai-motion-dismiss-41-tumbler-ridge-suits-chat-logs-unsealed-grok-dec2026
     title: "Update: OpenAI asks a judge to dismiss 41 Tumbler Ridge school-shooting suits as the shooter's ChatGPT logs are ordered public"
     first_seen: 2026-12-07
@@ -4439,6 +4482,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-08 (5 items; items 4–5 from 48–96h fallback window)
+- **Massachusetts' biggest teachers' union asks for a one-year pause on student-facing AI** — MTA (~117k educators) asks for a one-year statewide moratorium on student-facing AI; union-commissioned poll (7 Dec, likely 2028 voters) shows 69% support; push timed to the conference committee reconciling AI bills before the session ends 5 Jan. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-08.html)
+- **Update: Securly says about 45% of its 5,700 client districts now block Google's AI Overviews** — Securly spokesperson to Chalkbeat (8 Dec): ~45% of its 5,700 client districts block AI Overviews/AI Mode; GoGuardian added the same capability; vendor-reported figure; Google maintains no Search without AI from January. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-08.html)
+- **A Bronx charter network gets $15 million to expand classroom AI while New York City's district schools pause it** — Anonymous donor via the Bronx Bright Futures Fund gives DREAM $15M over 3 years: weekly full-day AI coaching plus AI platforms for DREAM's 7 schools and ~8 other Bronx charters; district schools excluded because of the NYC moratorium (co-CEO Richard Berlin). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-08.html)
+- **AI nude images of schoolgirls trigger police investigations in Malaysia and Italy in the same weekend** — Petaling Jaya police opened an investigation paper (6 Dec) after a Threads post alleged five teen boys made AI nude images of underage girls; Gragnano (Naples) AI-undressed classmates' photos in a class chat, under investigation by the juvenile prosecutor and postal police; Italy Law 132/2025 art. 612-quater carries 1–5 years. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-08.html)
+- **Bihar orders every government-school teacher to complete an AI course by 31 December** — Bihar Education Dept (4 Dec): government-school teachers must register on iGOT Karmayogi by 10 Dec and complete at least one AI course (~10 on offer) by 31 Dec; headmasters accountable; ~5.24 lakh figure reported by one outlet, unconfirmed. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-08.html)
 
 ## 2026-Dec-07 (5 items; items 4–5 from 7-day fallback window)
 - **Update: OpenAI asks a judge to dismiss 41 Tumbler Ridge school-shooting suits as the shooter's ChatGPT logs are ordered public** — OpenAI's 7 December motion argues it had no duty to warn police, says the shooter also used Grok; Judge Corley denies sealing the chat logs. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-07.html)
