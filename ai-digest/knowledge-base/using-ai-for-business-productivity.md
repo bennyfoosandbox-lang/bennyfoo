@@ -2,10 +2,58 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-08
-run_count: 131
-digest_count: 131
+last_run: 2026-12-09
+run_count: 132
+digest_count: 132
 entries:
+  - fingerprint: ey-us-ai-pulse-wave6-data-control-over-speed-47pct-open-weight-first-dec2026
+    title: "EY: senior leaders now put data control ahead of speed, and almost half run mainly on open-weight models"
+    first_seen: 2026-12-09
+    digest: using-ai-for-business-productivity-2026-Dec-09.html
+    urls:
+      - https://www.prnewswire.com/news-releases/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed-302959661.html
+      - https://news.apps.myallies.com/article/644297/ey-survey-reveals-c-suite-shift-toward-ai-governance-and-data-control-over
+      - https://uk.advfn.com/stock-market/share-news/EY-Survey-C-suites-Prioritize-AI-Trust-and-Data-C/99861524
+      - https://lifestyle.capitolhilltimes.com/story/1055874/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed/
+  - fingerprint: equinix-multicloud-ai-study-76pct-ai-initiatives-paused-scaled-back-17pct-infra-ready-dec2026
+    title: "Equinix: three in four companies paused, cut back or cancelled an AI project in the past year"
+    first_seen: 2026-12-09
+    digest: using-ai-for-business-productivity-2026-Dec-09.html
+    urls:
+      - https://blog.equinix.com/blog/2026/12/08/multicloud-ai-study-what-enterprises-that-scale-ai-do-differently/
+      - https://www.stocktitan.net/news/EQIX/u-p-d-a-t-e-equinix-sfcw67341hua.html
+      - https://mediarelease.co/us/mr03617-equinix-87-percent-enterprises-ai-network-architectures-08122026.html
+      - https://finscans.com/news/2026/12/08/equinix-study-finds-87-of-enterprises-plan-ai-network
+      - https://econotimes.com/Equinix-Says-87-of-Enterprises-Expect-AI-to-Alter-Network-Architecture-1784562
+  - fingerprint: newcore-ai-agent-governance-study-92pct-can-shut-down-35pct-single-action-66pct-unapproved-agents-dec2026
+    title: "NewCore: 92% of security leaders say they can shut down a rogue AI agent, but only 35% can do it in one step"
+    first_seen: 2026-12-09
+    digest: using-ai-for-business-productivity-2026-Dec-09.html
+    urls:
+      - https://www.prnewswire.com/news-releases/newcore-study-enterprise-confidence-in-ai-agent-control-is-outrunning-reality-302959897.html
+      - https://en.prnasia.com/releases/apac/newcore-study-enterprise-confidence-in-ai-agent-control-is-outrunning-reality-559738.shtml
+      - https://wisevoter.com/world/us/2026/12/08/newcore-ai-agent-governance-study-2026
+      - https://businessintelligence.mo/2026/12/08/newcore-study-enterprise-confidence-in-ai-agent-control-is-outrunning-reality/
+  - fingerprint: fortune-brainstorm-ai-atlassian-cannon-brookes-box-levie-ai-accountability-my-ai-wrote-that-dec2026
+    title: "Atlassian's and Box's CEOs agree you can't blame your AI, but disagree on who answers for it"
+    first_seen: 2026-12-09
+    digest: using-ai-for-business-productivity-2026-Dec-09.html
+    urls:
+      - https://fortune.com/2026/12/08/atlassian-mike-cannon-brookes-box-aaron-levie-ai-accountability-saaspocalypse/
+      - https://www.tokenpost.com/news/technology/71420
+      - https://econotimes.com/Atlassian-and-Box-CEOs-Differ-Over-Accountability-for-AI-Agents-1784748
+      - https://wisevoter.com/world/us/ca/san-francisco/2026/12/09/atlassian-box-ceos-ai-accountability-panel
+      - https://www.inkl.com/news/the-accountability-is-with-mike-atlassian-ceos-ai-agent-rule
+  - fingerprint: canva-cora-unified-ai-assistant-90pct-inference-cost-cut-after-22pct-layoffs-dec2026
+    title: "Canva replaces a dozen AI agents with one assistant, Cora, and says it cuts AI running costs by over 90%"
+    first_seen: 2026-12-09
+    digest: using-ai-for-business-productivity-2026-Dec-09.html
+    urls:
+      - https://cryptobriefing.com/canva-launches-cora-ai-assistant-layoffs/
+      - https://dailyaibrief.com/news/canva-launches-cora-ai-assistant-BqdyXRS1
+      - https://newscord.org/article/canva-launches-cora-ai-assistant-after-costly-ai-rollout-pause--Story_20261208_CanvalaunchesCoraane02200b89
+      - https://web.matrixnews.in/news/kpuju7dwqbvso/canva-launches-cora-ai-assistant-after-layoffs-and-slower-growth
+      - https://ukpulse.co.uk/news/canva-launches-cora-ai-assistant-following-staff-layoffs
   - fingerprint: techequity-tech-workers-speak-out-78pct-ai-stress-59pct-heavier-workload-dec2026
     title: "TechEquity: 78% of tech workers say AI has added to their stress, and most say it brought more work, not less"
     first_seen: 2026-12-08
@@ -5536,6 +5584,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-09
+- **EY: senior leaders now put data control ahead of speed, and almost half run mainly on open-weight models** — EY US AI Pulse wave 6 (504 SVP+ leaders, 8 Dec): 64% pick data control over deployment speed (36%); 47% are open-weight-first (31% two years ago); 49% plan a mixed open/closed portfolio in two years (23% today); 26% of open-weight-first firms report budget overruns vs 20% closed-first. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-09.html)
+- **Equinix: three in four companies paused, cut back or cancelled an AI project in the past year** — Equinix multicloud AI study (805 tech leaders, Aug 2026, published 8 Dec): 76% paused/delayed/scaled back/cancelled an AI initiative in the past year, mostly over security, control and data-sovereignty concerns; only 17% say infrastructure fully supports AI plans; 87% expect AI to reshape network architecture within 3 years. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-09.html)
+- **NewCore: 92% of security leaders say they can shut down a rogue AI agent, but only 35% can do it in one step** — NewCore 2026 AI Agent Governance Study (214 NA security/identity/AI leaders, 8 Dec): 92% say they can shut down an agent but only 35% in a single action; 66% found an unapproved agent in the past year (49% in 3 months), incl. 60% of those confident in their inventory; named owners per agent → 59% vs 22% single-action revocation. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-09.html)
+- **Atlassian's and Box's CEOs agree you can't blame your AI, but disagree on who answers for it** — Fortune Brainstorm AI (8 Dec): Atlassian's Mike Cannon-Brookes says senders own AI-written work ('there's the door' for 'my AI wrote that'); Box's Aaron Levie agrees a human must answer but says AI may move accountability higher up the hierarchy. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-09.html)
+- **Canva replaces a dozen AI agents with one assistant, Cora, and says it cuts AI running costs by over 90%** — Canva launched Cora (8 Dec), one assistant replacing 12+ specialised agents, built on its own models and claimed to cut inference costs >90%; follows ~22% layoffs in November, a lowered growth forecast and a paused, costly April AI rollout. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-09.html)
 
 ## 2026-Dec-08
 - **TechEquity: 78% of tech workers say AI has added to their stress, and most say it brought more work, not less** — TechEquity survey of 373 US tech workers: 78% report more stress from AI, 59% heavier workloads, 71% shorter deadlines; 47% of laid-off respondents think AI hopes played a part. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-08.html)
