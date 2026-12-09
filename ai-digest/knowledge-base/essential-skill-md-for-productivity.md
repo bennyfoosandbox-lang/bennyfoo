@@ -2,9 +2,9 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-08
-run_count: 125
-digest_count: 125
+last_run: 2026-12-09
+run_count: 126
+digest_count: 126
 entries:
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
@@ -4232,11 +4232,59 @@ entries:
       - https://github.com/QwenLM/qwen-code/pull/19280
       - https://github.com/QwenLM/qwen-code/pull/19379
       - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.6
+  - fingerprint: claude-code-2-1-340-skill-frontmatter-64kb-cap-marketplace-listing-edits-need-version-insteadof-plugin-downloads-windows-backslash-dec8
+    title: "Claude Code 2.1.340 refuses skills with oversized frontmatter and stops marketplace listings changing under you"
+    first_seen: 2026-12-09
+    digest: essential-skill-md-for-productivity-2026-Dec-09.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.340
+  - fingerprint: copilot-cli-1-0-123-stable-skill-char-budget-warning-programmatic-tool-calling-opt-in-session-file-permission-checks-dec8
+    title: "Copilot CLI 1.0.123 tells you when your skills are being cut off, and how to raise the limit"
+    first_seen: 2026-12-09
+    digest: essential-skill-md-for-productivity-2026-Dec-09.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.123
+  - fingerprint: qwen-code-0-29-7-extension-mcp-includetools-verified-zip-replace-pretooluse-ask-prompt-skill-bodies-omitted-commands-update-dec8
+    title: "Qwen Code 0.29.7 lets extensions expose only the MCP tools they need and swap in from a verified ZIP"
+    first_seen: 2026-12-09
+    digest: essential-skill-md-for-productivity-2026-Dec-09.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7
+      - https://github.com/QwenLM/qwen-code/pull/19496
+      - https://github.com/QwenLM/qwen-code/pull/19504
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.7
+  - fingerprint: google-skills-ios-app-growth-developer-1-0-0-bigtable-basics-1-1-0-access-patterns-integration-connectors-troubleshooting-dec8
+    title: "google/skills adds an iOS deep-linking and Firebase Analytics skill, and teaches its Bigtable skill to triage slow queries"
+    first_seen: 2026-12-09
+    digest: essential-skill-md-for-productivity-2026-Dec-09.html
+    urls:
+      - https://github.com/google/skills/commit/60ed12f
+      - https://github.com/google/skills/commit/a7d165b
+      - https://github.com/google/skills/commits/main
+  - fingerprint: claude-plugins-official-security-guidance-approvals-policy-owning-team-7333-dec8
+    title: "Anthropic puts its security-guidance plugin behind an owning-team approvals policy"
+    first_seen: 2026-12-09
+    digest: essential-skill-md-for-productivity-2026-Dec-09.html
+    urls:
+      - https://github.com/anthropics/claude-plugins-official/pull/7333
+      - https://github.com/anthropics/claude-plugins-official/pull/7277
+      - https://github.com/anthropics/claude-plugins-official/commits/main
 ---
 
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-09
+- **Claude Code 2.1.340 refuses skills with oversized frontmatter and stops marketplace listings changing under you** — Claude Code 2.1.340, published to npm on 8 December, adds a hard limit for skill authors: a skill, command or agent from a project or plugin no longer loads if the YAML frontmatter at the top of its file is over 64 KB, and /status names the offending file. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-09.html)
+- **Copilot CLI 1.0.123 tells you when your skills are being cut off, and how to raise the limit** — GitHub's Copilot CLI 1.0.123 (stable, 8 December) now warns when skill information is shortened or left out because it exceeds the prompt budget, and points to the SKILL_CHAR_BUDGET setting to raise it. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-09.html)
+- **Qwen Code 0.29.7 lets extensions expose only the MCP tools they need and swap in from a verified ZIP** — Qwen Code 0.29.7 reached npm on 8 December with several changes for people who package skills and tools as extensions. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-09.html)
+- **google/skills adds an iOS deep-linking and Firebase Analytics skill, and teaches its Bigtable skill to triage slow queries** — Google's public skills repository picked up three changes on 8 December. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-09.html)
+- **Anthropic puts its security-guidance plugin behind an owning-team approvals policy** — In anthropics/claude-plugins-official, PR #7333 (merged 8 December as 97d4867) adds an approvals policy file, plugins/security-guidance/.claude/approvals.yml, so that only members of the plugin's owning team count toward approving changes. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-09.html)
+
+Note: Scanned about 100 candidate links from web searches, npm and PyPI publish times for 9 agent CLIs (Claude Code, Copilot CLI, Codex, Gemini CLI, Qwen Code, OpenClaw, skills, Letta Code, Deep Agents), and the latest changelogs, release pages and commit logs for Claude Code, Copilot CLI, Qwen Code, Gemini CLI, OpenClaw, google/skills and anthropics/claude-plugins-official. Skipped as already covered: Claude Code 2.1.339, Copilot CLI 1.0.122, Qwen Code 0.29.6, the 7 Dec google/skills SRE/ML-diagnostics/Genkit/Redshift commits, and security-guidance PRs #7324/#7325/#7328. Seen but not featured: OpenClaw 2026.12.5 (mostly messaging and Gateway fixes; MCP Apps now honour tool-group denials), Gemini CLI 0.73.0 stable (extension consent covers all content, MCP OAuth origin check, hook name parsing), Letta Code 0.34.94–0.34.98, Codex 0.176/0.177 alphas (no notes) and aws plugin bumps. No dated SKILL.md news turned up in general web search. Firecrawl was skipped as instructed (web search only).
 
 ## 2026-Dec-08
 - **Claude Code 2.1.339 installs plugins the moment you type the command, and open sessions pick them up without a reload** — Claude Code 2.1.339 (npm 7 Dec 19:41 UTC): /plugin install name@marketplace installs at user scope immediately; open sessions load newly installed plugins without /reload-plugins; edits to local-marketplace plugins ask first; CLAUDE.md import punctuation fix; Stop hook last_assistant_message fix; HTTP hooks via proxy need sandbox.network.allowedDomains. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-08.html)
