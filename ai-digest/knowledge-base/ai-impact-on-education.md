@@ -2,10 +2,52 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-08
-run_count: 120
-digest_count: 117
+last_run: 2026-12-09
+run_count: 121
+digest_count: 118
 entries:
+  - fingerprint: andrew-ng-learnvector-chatbots-terrible-for-learning-fortune-brainstorm-dec2026
+    title: "Andrew Ng says general-purpose chatbots are “terrible for learning”"
+    first_seen: 2026-12-09
+    digest: ai-impact-on-education-2026-Dec-09.html
+    urls:
+      - https://cryptobriefing.com/andrew-ng-ai-chatbots-terrible-for-learning/
+      - https://www.inkl.com/news/ai-chatbots-are-terrible-for-learning-one-of-the-men-who-brought-ai-to-the-masses-sees-billions-spent-to-make-bots-smarter-but-not-humans
+      - https://wisevoter.com/world/us/2026/12/09/andrew-ng-ai-chatbots-terrible-learning
+      - https://briev.ai/story/andrew-ng-warns-ai-chatbots-hinder-learning-while-industry-52221180
+  - fingerprint: seoul-smoe-zero-digital-sex-crimes-at-school-deepfake-ai-chatbot-24-schools-expand-2027-dec2026
+    title: "Seoul takes deepfake and AI-chatbot sex-crime lessons into schools, with a bigger rollout planned for 2027"
+    first_seen: 2026-12-09
+    digest: ai-impact-on-education-2026-Dec-09.html
+    urls:
+      - https://en.fnnews.com/news/202612081027557348
+      - https://www.khan.co.kr/en/article/202611301552027/
+      - https://english.seoul.go.kr/mayor-oh-se-hoon-to-take-joint-response-against-deepfake-materials-featuring-children-and-adolescents/
+  - fingerprint: microsoft-copilot-chat-study-learn-preselected-higher-ed-students-mc1579695-dec2026
+    title: "Microsoft makes its “Study and Learn” tutor the default Copilot screen for university students"
+    first_seen: 2026-12-09
+    digest: ai-impact-on-education-2026-Dec-09.html
+    urls:
+      - https://mc.merill.net/message/MC1579695
+      - https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019
+      - https://support.microsoft.com/en-us/education/copilot/study-learn-agent
+      - https://microsoft.github.io/mwkorea/copilot/CopilotStudyLearnDefault/
+  - fingerprint: punjab-pakistan-mandatory-primary-teacher-ai-training-pecta-lms-dec18-deadline-dec2026
+    title: "Update: Punjab now requires every government primary teacher to finish AI training by 18 December"
+    first_seen: 2026-12-09
+    digest: ai-impact-on-education-2026-Dec-09.html
+    urls:
+      - https://propakistani.pk/2026/12/07/punjabs-primary-teachers-will-now-learn-chatgpt-gemini-and-claude
+      - https://www.techjuice.pk/punjab-makes-ai-training-mandatory-for-primary-teachers/
+      - https://www.eduvision.edu.pk/edu_news/ai-training-made-mandatory-for-all-primary-school-teachers-in-punjab-news-4609
+      - https://bloompakistan.com/punjab-makes-ai-training-mandatory-for-primary-school-teachers/
+  - fingerprint: ohio-state-fisher-forward-undergrad-business-curriculum-ai-era-pilot-90-freshmen-dec2026
+    title: "Ohio State's business school rebuilds its undergraduate degree for the AI era"
+    first_seen: 2026-12-09
+    digest: ai-impact-on-education-2026-Dec-09.html
+    urls:
+      - https://poetsandquantsforundergrads.com/news/ohio-state-fisher-overhauls-its-undergraduate-business-curriculum-for-the-ai-era/
+      - https://fisher.osu.edu/news/built-whats-next-fishers-mission-disrupt-undergraduate-education
   - fingerprint: mta-massachusetts-one-year-student-ai-moratorium-69pct-poll-conference-committee-dec2026
     title: "Massachusetts' biggest teachers' union asks for a one-year pause on student-facing AI"
     first_seen: 2026-12-08
@@ -4482,6 +4524,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-09 (5 items; item 4 from 7 Dec, item 5 from 48h window)
+- **Andrew Ng says general-purpose chatbots are “terrible for learning”** — LearnVector CEO Andrew Ng at Fortune Brainstorm AI (8 Dec): chatbots lift homework scores but hurt closed-book results; cites ~17% lower exam scores (Wharton–Penn Turkey study); 'cognitive outsourcing'; LearnVector targets early-2027 launch. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-09.html)
+- **Seoul takes deepfake and AI-chatbot sex-crime lessons into schools, with a bigger rollout planned for 2027** — Seoul Metropolitan Office of Education (8 Dec) with Seoul police and Seoul Foundation of Women & Family: 'Zero Digital Sex Crimes at School, Safe Together' pilot in 24 middle/high schools (Nov–Dec) covering deepfakes, grooming, AI-chatbot sexual crimes; major expansion in 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-09.html)
+- **Microsoft makes its “Study and Learn” tutor the default Copilot screen for university students** — Message Center MC1579695: Study and Learn agent preselected in Microsoft 365 Copilot Chat for higher-ed students; rollout late Nov → mid-Dec 2026; students can dismiss; admins can disable or lock students to Study and Learn only; older support docs still say off by default. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-09.html)
+- **Update: Punjab now requires every government primary teacher to finish AI training by 18 December** — Punjab (Pakistan) makes AI training mandatory for all government primary-school teachers: five PECTA LMS modules (ChatGPT, Gemini, Claude, MagicSchool, prompt engineering, ethics) by 18 Dec; AEOs and AI focal persons enforce; schools still lack computer labs. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-09.html)
+- **Ohio State's business school rebuilds its undergraduate degree for the AI era** — Ohio State Fisher College of Business 'Fisher Forward' pilot (~90 freshmen, autumn 2026): split core exposing students to eight business disciplines in year one, AI woven through on top of OSU's AI Fluency gen-ed; full launch autumn 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-09.html)
 
 ## 2026-Dec-08 (5 items; items 4–5 from 48–96h fallback window)
 - **Massachusetts' biggest teachers' union asks for a one-year pause on student-facing AI** — MTA (~117k educators) asks for a one-year statewide moratorium on student-facing AI; union-commissioned poll (7 Dec, likely 2028 voters) shows 69% support; push timed to the conference committee reconciling AI bills before the session ends 5 Jan. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-08.html)
