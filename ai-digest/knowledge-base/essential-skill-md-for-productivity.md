@@ -2,9 +2,9 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-09
-run_count: 126
-digest_count: 126
+last_run: 2026-12-10
+run_count: 127
+digest_count: 127
 entries:
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
@@ -4271,11 +4271,58 @@ entries:
       - https://github.com/anthropics/claude-plugins-official/pull/7333
       - https://github.com/anthropics/claude-plugins-official/pull/7277
       - https://github.com/anthropics/claude-plugins-official/commits/main
+  - fingerprint: claude-code-2-1-341-claude-ai-skills-sync-telemetry-off-sandbox-hides-saved-logins-faster-plugin-load-cloud-review-md-dec9
+    title: "Claude Code 2.1.341 fixes claude.ai skills not syncing when telemetry is off, and hides saved logins from sandboxed commands"
+    first_seen: 2026-12-10
+    digest: essential-skill-md-for-productivity-2026-Dec-10.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.341
+  - fingerprint: copilot-cli-1-0-124-stable-skill-budget-warning-dedup-per-os-sandbox-rules-mcp-oauthscopes-linux-computer-use-dec9
+    title: "Copilot CLI 1.0.124 sets sandbox rules per operating system and stops repeating skill-budget warnings"
+    first_seen: 2026-12-10
+    digest: essential-skill-md-for-productivity-2026-Dec-10.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.124
+  - fingerprint: claude-plugins-official-security-guidance-local-key-scan-on-commit-7301-encrypted-files-out-of-review-7319-dec9
+    title: "Anthropic's security-guidance plugin now looks for live keys in every commit, without calling the model"
+    first_seen: 2026-12-10
+    digest: essential-skill-md-for-productivity-2026-Dec-10.html
+    urls:
+      - https://github.com/anthropics/claude-plugins-official/pull/7301
+      - https://github.com/anthropics/claude-plugins-official/pull/7319
+      - https://github.com/anthropics/claude-plugins-official/commits/main
+  - fingerprint: qwen-code-0-29-8-workspace-pinned-extension-versions-18526-19701-acp-extension-trust-per-workspace-19666-skill-commands-grouped-19505-dec9
+    title: "Qwen Code 0.29.8 lets each workspace pin its own version of an extension"
+    first_seen: 2026-12-10
+    digest: essential-skill-md-for-productivity-2026-Dec-10.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8
+      - https://github.com/QwenLM/qwen-code/pull/19701
+      - https://github.com/QwenLM/qwen-code/pull/18526
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.8
+  - fingerprint: google-skills-earth-engine-basics-1-0-0-bigquery-migration-data-exporter-1-1-1-under-500-lines-cloud-operator-asks-design-choice-dec9-10
+    title: "google/skills adds an Earth Engine setup skill that stops and waits for the user, and trims another skill under 500 lines"
+    first_seen: 2026-12-10
+    digest: essential-skill-md-for-productivity-2026-Dec-10.html
+    urls:
+      - https://github.com/google/skills/commit/a132271
+      - https://github.com/google/skills/commit/b46c105
+      - https://github.com/google/skills/commit/fd3f46e
+      - https://github.com/google/skills/commits/main
 ---
 
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-10
+- **Claude Code 2.1.341 fixes claude.ai skills not syncing when telemetry is off, and hides saved logins from sandboxed commands** — Claude Code 2.1.341 reached npm on 9 December with a fix that matters to anyone who keeps skills and plugins in their claude.ai account: they now sync even when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when VS Code's telemetry is off. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-10.html)
+- **Copilot CLI 1.0.124 sets sandbox rules per operating system and stops repeating skill-budget warnings** — GitHub's Copilot CLI 1.0.124 became stable on 9 December, a day after 1.0.123 began warning when skills are cut to fit the prompt budget. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-10.html)
+- **Anthropic's security-guidance plugin now looks for live keys in every commit, without calling the model** — Anthropic merged PR #7301 into anthropics/claude-plugins-official on 9 December. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-10.html)
+- **Qwen Code 0.29.8 lets each workspace pin its own version of an extension** — Qwen Code 0.29.8, published to npm on 9 December, changes how skill-and-tool extensions are shared across projects. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-10.html)
+- **google/skills adds an Earth Engine setup skill that stops and waits for the user, and trims another skill under 500 lines** — Google's public skills repository added earth-engine-basics 1.0.0 on 10 December: a 182-line SKILL.md with two reference files and a script that checks the setup works. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-10.html)
 
 ## 2026-Dec-09
 - **Claude Code 2.1.340 refuses skills with oversized frontmatter and stops marketplace listings changing under you** — Claude Code 2.1.340, published to npm on 8 December, adds a hard limit for skill authors: a skill, command or agent from a project or plugin no longer loads if the YAML frontmatter at the top of its file is over 64 KB, and /status names the offending file. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-09.html)
