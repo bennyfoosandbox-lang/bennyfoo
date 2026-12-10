@@ -2,10 +2,56 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-09
-run_count: 121
-digest_count: 118
+last_run: 2026-12-10
+run_count: 122
+digest_count: 119
 entries:
+  - fingerprint: australia-oaic-registers-childrens-online-privacy-code-edtech-apps-ai-chatbots-dec2027-dec2026
+    title: "Australia registers its Children’s Online Privacy Code, covering educational apps and AI chatbots"
+    first_seen: 2026-12-10
+    digest: ai-impact-on-education-2026-Dec-10.html
+    urls:
+      - https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy
+      - https://www.oaic.gov.au/privacy/privacy-registers/privacy-codes/childrens-online-privacy-code
+      - https://www.mlex.com/mlex/data-privacy-security/articles/2565225
+      - https://gsmglobalnews.com/article/d20261210-bfrc11.html
+      - https://www.miragenews.com/landmark-code-sets-new-standard-for-childrens-1791247/
+  - fingerprint: maryland-state-board-14-point-ai-screen-time-resolution-discourage-elementary-genai-dec2026
+    title: "Maryland’s state board tells districts to keep generative AI away from elementary students"
+    first_seen: 2026-12-10
+    digest: ai-impact-on-education-2026-Dec-10.html
+    urls:
+      - https://www.wbaltv.com/article/maryland-education-ai-policy-screen-time-resolution/74643644
+      - https://www.yahoo.com/news/us/articles/maryland-wants-schools-change-ai-151605794.html
+      - https://focalnews.org/baltimore-md/local/maryland-education-board-adopts-14-point-ai-and-screen-time-framework-for-schools
+      - https://baltimorechronicle.com/baltimore/maryland-schools-ai-screen-time-guidelines/
+      - https://wisevoter.com/world/us/md/2026/12/08/maryland-board-adopts-ai-screen-time-guidelines
+  - fingerprint: nyc-doe-switches-off-google-search-ai-features-student-devices-samuels-tone-deaf-dec2026
+    title: "Update: New York City switches off Google’s AI search features on student devices"
+    first_seen: 2026-12-10
+    digest: ai-impact-on-education-2026-Dec-10.html
+    urls:
+      - https://www.chalkbeat.org/newyork/2026/12/03/nyc-schools-clash-with-google-over-student-ai-tools/
+      - https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/
+      - https://www.the74million.org/article/as-google-ties-search-to-ai-districts-search-for-ways-to-escape/
+      - https://www.archyde.com/nyc-schools-block-google-ai-on-student-devices-google-threatens-search-cutoff/
+  - fingerprint: malaysia-delima-3-teachers-final-say-ai-assisted-assessment-wong-kah-woh-dewan-rakyat-dec2026
+    title: "Malaysia tells parliament that teachers, not AI, have the final say on pupils’ grades"
+    first_seen: 2026-12-10
+    digest: ai-impact-on-education-2026-Dec-10.html
+    urls:
+      - https://www.thestar.com.my/news/nation/2026/12/08/teachers-have-final-say-on-grades-assessments-even-as-ai-tools-rolled-out-dewan-rakyat-told
+      - https://www.nst.com.my/news/nation/2026/12/1594750/teachers-retain-final-say-over-ai-assisted-pupil-assessments
+      - https://www.bernama.com/en/general/news.php?id=2645363
+      - https://thesun.my/education/teachers-student-ai-assessments-delima-3-0-moe/
+  - fingerprint: kazakhstan-national-ai-education-platform-rural-schools-340k-teachers-trained-dec2026
+    title: "Kazakhstan builds a national AI learning platform aimed at its rural schools"
+    first_seen: 2026-12-10
+    digest: ai-impact-on-education-2026-Dec-10.html
+    urls:
+      - https://qazinform.com/news/kazakhstan-develops-ai-powered-national-education-platform-a6708a
+      - https://el.kz/en/ai-introduces-into-kazakhstans-school-program_400056746/
+      - https://en.jmdedu.com/Article/1189
   - fingerprint: andrew-ng-learnvector-chatbots-terrible-for-learning-fortune-brainstorm-dec2026
     title: "Andrew Ng says general-purpose chatbots are “terrible for learning”"
     first_seen: 2026-12-09
@@ -4524,6 +4570,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-10 (5 items; item 1 from 10 Dec, items 2–5 from 8–9 Dec; item 3 is an update)
+- **Australia registers its Children’s Online Privacy Code, covering educational apps and AI chatbots** — Australian Information Commissioner Elizabeth Tydd registered the Children’s Online Privacy Code on 10 December, meeting the deadline Parliament set in the 2024 Privacy Act amendments. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-10.html)
+- **Maryland’s state board tells districts to keep generative AI away from elementary students** — On 8 December the Maryland State Board of Education unanimously adopted an amended resolution with 14 guidelines on AI and classroom screen time for the state’s 24 districts. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-10.html)
+- **Update: New York City switches off Google’s AI search features on student devices** — The Google search fight has moved from threats to action in the country’s largest district. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-10.html)
+- **Malaysia tells parliament that teachers, not AI, have the final say on pupils’ grades** — Deputy Education Minister Wong Kah Woh told the Dewan Rakyat on 8 December that teachers keep final authority over assessments on DELIMa 3.0, the national learning platform launched in July with 16 AI applications for marking assignments, analysing performance and spotting learning gaps. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-10.html)
+- **Kazakhstan builds a national AI learning platform aimed at its rural schools** — Kazakhstan is building a national AI-powered education platform as part of a 2026–2029 plan to bring AI into secondary schools, Qazinform reported on 9 December. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-10.html)
 
 ## 2026-Dec-09 (5 items; item 4 from 7 Dec, item 5 from 48h window)
 - **Andrew Ng says general-purpose chatbots are “terrible for learning”** — LearnVector CEO Andrew Ng at Fortune Brainstorm AI (8 Dec): chatbots lift homework scores but hurt closed-book results; cites ~17% lower exam scores (Wharton–Penn Turkey study); 'cognitive outsourcing'; LearnVector targets early-2027 launch. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-09.html)
