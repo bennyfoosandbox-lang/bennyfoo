@@ -2,10 +2,61 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-09
-run_count: 132
-digest_count: 132
+last_run: 2026-12-10
+run_count: 133
+digest_count: 133
 entries:
+  - fingerprint: google-gemini-agent-global-rollout-minis-claude-openai-models-dec2026
+    title: "Google opens its Gemini work agent to businesses worldwide and adds “minis” that get their own work accounts"
+    first_seen: 2026-12-10
+    digest: using-ai-for-business-productivity-2026-Dec-10.html
+    urls:
+      - https://9to5google.com/2026/12/09/gemini-agent-google-workspace/
+      - https://qz.com/google-gemini-ai-coworkers-minis-businesses-worldwide-120926
+      - https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees
+      - https://seekingalpha.com/news/4680832-googles-new-enterprise-ai-agent-allows-users-to-tap-into-anthropic-openai-models
+      - https://nasdaq.com/articles/google-launches-gemini-agent-expanded-ai
+      - https://appdevelopermagazine.com/gemini-agent-for-business-goes-global/
+  - fingerprint: northeastern-ai-society-survey-9pct-workers-half-ai-time-savings-training-dec2026
+    title: "Northeastern: 9% of US workers get about half of all the time AI saves"
+    first_seen: 2026-12-10
+    digest: using-ai-for-business-productivity-2026-Dec-10.html
+    urls:
+      - https://news.northeastern.edu/2026/12/08/does-ai-save-time-at-work/
+      - https://cssh.northeastern.edu/ai-saves-time-for-a-sliver-of-the-workforce-northeastern-survey-shows/
+      - https://techxplore.com/news/2026-12-ai-sliver-workforce-survey.html
+      - https://superpowerdaily.com/posts/northeastern-survey-finds-9-of-workers-account-for-half-of-ai-time-savings
+  - fingerprint: adobe-q4-fy2026-earnings-ai-first-revenue-450m-850m-guide-arr-miss-dec2026
+    title: "Adobe’s AI revenue more than triples, but investors sell on slower subscription growth"
+    first_seen: 2026-12-10
+    digest: using-ai-for-business-productivity-2026-Dec-10.html
+    urls:
+      - https://www.gurufocus.com/news/9249088/adobe-inc-adbe-q4-2026-earnings-call-highlights-record-revenue-and-surging-aifirst-business-but-arr-growth-falls-short
+      - https://www.benzinga.com/markets/earnings/26/12/64018648/adobe-stock-drops-despite-q4-earnings-revenue-beats
+      - https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook
+      - https://za.investing.com/news/stock-market-news/earnings-call-transcript-adobe-beats-q4-2026-estimates-but-stock-falls-93CH-4620737
+      - https://finance.yahoo.com/markets/stocks/articles/adobe-q4-earnings-call-highlights-011306227.html
+      - https://247wallst.com/investing/2026/12/09/live-can-adobes-q4-earnings-tonight-defend-subscription-revenue-while-turning-ai-features-into-growth/
+  - fingerprint: gartner-io-leaders-35pct-ai-pilot-phase-31pct-roi-barrier-70pct-agentic-2029-dec2026
+    title: "Gartner: a third of companies are still stuck in the AI pilot phase, and proving ROI is the main blocker"
+    first_seen: 2026-12-10
+    digest: using-ai-for-business-productivity-2026-Dec-10.html
+    urls:
+      - https://www.businessworld.in/article/35-of-organisations-still-stuck-in-ai-pilot-phase-gartner-637471
+      - https://wisevoter.com/world/2026/12/09/gartner-companies-apply-ai-operations
+      - https://letsdatascience.com/news/gartner-survey-finds-35-of-organizations-stuck-in-ai-pilot-p-13052d25
+      - https://technuter.com/artificial-intelligence/35-of-organizations-remain-locked-in-the-ai-pilot-phase.html
+      - https://www.inno-thought.com/post/gartner-says-35-of-organizations-remain-locked-in-the-ai-pilot-phase
+  - fingerprint: wsi-2026-ai-business-insights-smb-ai-answers-visibility-52pct-no-ai-rules-dec2026
+    title: "WSI: six in ten small businesses using AI can’t point to clear results, and fewer than one in five show up in AI answers"
+    first_seen: 2026-12-10
+    digest: using-ai-for-business-productivity-2026-Dec-10.html
+    urls:
+      - https://www.wsiworld.com/blog/fewer-than-1-in-5-businesses-show-up-in-ai-answers
+      - https://www.einpresswire.com/article/961421950/fewer-than-1-in-5-small-and-medium-sized-businesses-say-they-show-up-consistently-in-ai-answers-wsi-report-finds
+      - https://menafn.com/1112089628/Fewer-Than-1-In-5-Small-And-Medium-Sized-Businesses-Say-They-Show-Up-Consistently-In-AI-Answers-WSI-Report-Finds
+      - https://natlawreview.com/press-releases/wsi-warns-smbs-ai-search-answering-questions-anyone-visits-their-website
+      - https://lifestyle.capitolhilltimes.com/story/1059739/fewer-than-1-in-5-small-and-medium-sized-businesses-say-they-show-up-consistently-in-ai-answers-wsi-report-finds/
   - fingerprint: ey-us-ai-pulse-wave6-data-control-over-speed-47pct-open-weight-first-dec2026
     title: "EY: senior leaders now put data control ahead of speed, and almost half run mainly on open-weight models"
     first_seen: 2026-12-09
@@ -5584,6 +5635,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-10
+- **Google opens its Gemini work agent to businesses worldwide and adds “minis” that get their own work accounts** — Pichai, 9 Dec: Gemini agent expands globally on web/mobile and into Gmail, Chat, Docs, Sheets, Slides, Drive; personal minis + team minis (own Workspace account/email, e.g. name@agents.company.com, see only what is shared, restricted permissions, human approval for sensitive actions); admins can enable Claude Opus 5.5/Sonnet 5.5 now, OpenAI models in preview next week; Business plans first, team minis in preview. Update to the Oct 8 launch. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-10.html)
+- **Northeastern: 9% of US workers get about half of all the time AI saves** — Northeastern AI & Society survey (38,375 US adults; 20,275 workers, fielded 21 Jun–11 Aug 2026; published 8 Dec): 55% of workers don't use AI regularly at work; 9% account for ~half of hours saved (8+ hours/week each); gains skew to higher-income, more-educated workers; 83% with formal training save 1+ hour/week vs 67% without; IT workers ~3x as likely as healthcare to save time (74% get 1+ hour back). [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-10.html)
+- **Adobe’s AI revenue more than triples, but investors sell on slower subscription growth** — Adobe Q4 FY2026 (9 Dec, first under CEO Anil Chakravarthy): revenue $6.87B (+11%), adj EPS $6.38; AI-first revenue >$450M in FY26 (>3x), guided >$850M FY27; total ARR $28.10B (+9.5%) vs 10.2% target, ~3% ending-ARR growth guided FY27; FY27 revenue guide $27.9–28.1B vs ~$29.05B consensus; shares fell sharply after hours. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-10.html)
+- **Gartner: a third of companies are still stuck in the AI pilot phase, and proving ROI is the main blocker** — Gartner survey of 298 senior I&O/AI-strategy leaders (Jun–Aug 2026, published ~9 Dec): 35% restrict AI to a few production areas (pilot phase); 31% cite inability to show measurable business value/ROI as primary barrier to scaling; forecast 70% of enterprises deploy agentic AI in IT infrastructure operations by 2029 vs <5% in 2025; advises governance for autonomous systems, value-driven metrics, operating-model redesign. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-10.html)
+- **WSI: six in ten small businesses using AI can’t point to clear results, and fewer than one in five show up in AI answers** — WSI 2026 AI Business Insights Report (9 Dec; 1,000+ leaders, mainly US/Canada SMBs): <1 in 5 say they consistently appear in AI answers (ChatGPT, Perplexity, AI Overviews); those with an active AI-search strategy ~9x more likely to; 52% of businesses with staff have no documented AI rules; 40% have no one responsible for AI privacy/security/risk; 6 in 10 AI users can't point to clear revenue/cost/time gains. Vendor sells AI/SEO consulting. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-10.html)
 
 ## 2026-Dec-09
 - **EY: senior leaders now put data control ahead of speed, and almost half run mainly on open-weight models** — EY US AI Pulse wave 6 (504 SVP+ leaders, 8 Dec): 64% pick data control over deployment speed (36%); 47% are open-weight-first (31% two years ago); 49% plan a mixed open/closed portfolio in two years (23% today); 26% of open-weight-first firms report budget overruns vs 20% closed-first. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-09.html)
