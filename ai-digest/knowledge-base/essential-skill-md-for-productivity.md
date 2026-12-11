@@ -2,10 +2,52 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-10
-run_count: 127
-digest_count: 127
+last_run: 2026-12-11
+run_count: 128
+digest_count: 128
 entries:
+  - fingerprint: claude-code-2-1-345-resume-workflows-auto-mode-ignores-skill-hook-approvals-unknown-skill-fix-dec10
+    title: "Claude Code 2.1.345 lets you resume a stopped workflow, and stops skill hooks from approving actions in auto mode"
+    first_seen: 2026-12-11
+    digest: essential-skill-md-for-productivity-2026-Dec-11.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.345
+  - fingerprint: security-guidance-2-0-24-stronger-crypto-post-quantum-warnings-7342-7344-7348-dec10
+    title: "Anthropic's security-guidance plugin 2.0.24 asks for stronger crypto, including post-quantum keys"
+    first_seen: 2026-12-11
+    digest: essential-skill-md-for-productivity-2026-Dec-11.html
+    urls:
+      - https://github.com/anthropics/claude-plugins-official/pull/7304
+      - https://github.com/anthropics/claude-plugins-official/pull/7342
+      - https://github.com/anthropics/claude-plugins-official/pull/7344
+      - https://github.com/anthropics/claude-plugins-official/commits/main
+  - fingerprint: google-skills-md-txt-to-md-links-31-skills-cicd-binary-authorization-1-1-0-mldiagnostics-byo-profile-dec10
+    title: "google/skills moves 31 skills to .md documentation links, and adds a deploy-time image check to its CI/CD skill"
+    first_seen: 2026-12-11
+    digest: essential-skill-md-for-productivity-2026-Dec-11.html
+    urls:
+      - https://github.com/google/skills/commit/02c93f0
+      - https://github.com/google/skills/commit/df5caae
+      - https://github.com/google/skills/commit/721c629
+      - https://github.com/google/skills/commits/main
+  - fingerprint: qwen-code-0-29-9-workspace-extensions-json-conditional-hook-if-rule-dec10
+    title: "Qwen Code 0.29.9 lets a workspace list its extensions in a file, and lets hooks run only for matching tool calls"
+    first_seen: 2026-12-11
+    digest: essential-skill-md-for-productivity-2026-Dec-11.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/blob/main/CHANGELOG.md
+      - https://github.com/QwenLM/qwen-code/pull/19707
+      - https://github.com/QwenLM/qwen-code/pull/19763
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.9
+  - fingerprint: openclaw-2026-12-8-node-mcp-128-tool-cap-removed-claude-cli-plugin-tool-cap-fix-12-7-skill-path-consent-dec10
+    title: "OpenClaw 2026.12.8 lifts the 128-tool limit on node-hosted MCP tools, and fixes plugin tool caps for Claude CLI agents"
+    first_seen: 2026-12-11
+    digest: essential-skill-md-for-productivity-2026-Dec-11.html
+    urls:
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.8.md
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.7.md
+      - https://www.npmjs.com/package/openclaw/v/2026.12.8
   - fingerprint: claude-code-2-1-333-code-review-reviewmd-plugin-validate-runs-builtin-tab-crlf-skill-headers-nov30
     title: "Claude Code 2.1.333 makes /code-review follow your REVIEW.md, and shows what a plugin will run before you install it"
     first_seen: 2026-12-01
@@ -4316,6 +4358,15 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-11
+- **Claude Code 2.1.345 lets you resume a stopped workflow, and stops skill hooks from approving actions in auto mode** — Claude Code 2.1.345 (npm 10 Dec 19:01 UTC; latest tag still 2.1.341): resume failed/stopped workflows with p in /workflows; auto mode ignores approvals from skill/command/agent hooks, sandboxed Bash checked like others; fixes Unknown skill after Write/Edit into skills folder, background hook failures shown, async hook exit 2 message, official plugin install on fresh machine, Bitbucket SSH marketplaces, plugins uninstalled when marketplace unreadable. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-11.html)
+- **Anthropic's security-guidance plugin 2.0.24 asks for stronger crypto, including post-quantum keys** — claude-plugins-official 10 Dec: #7304 (2129cb6) security-guidance 2.0.23->2.0.24; #7342 (e61d0e2) short_key RSA/DH<3072, tls_1_2_allowed, short_cipher_key AES-128/192, short_signing_hash; #7344 (aaa21dd) quantum_weak_key X25519/Ed25519/P-256, small_post_quantum_key ML-KEM-512/768 ML-DSA-44/65, CNSA 2.0; false positives removed (Go TLS1.2 suites, decrypt-only, WebCrypto HMAC); 9 and 4 of 7,842 files matched; #7348 cites announcement; #7322 SDK to data folder; #7341, #7327 revert. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-11.html)
+- **google/skills moves 31 skills to .md documentation links, and adds a deploy-time image check to its CI/CD skill** — google/skills 10 Dec: 02c93f0/98fb078/cf6a56c .md.txt -> .md doc links (Cloud commit 75 files, 31 skills, +386/-377; release-radar 1.0.2, scc-remediation 1.0.3, slo-alert 1.0.4, bidi-streaming 1.0.4); bbc17bf link checker; df5caae google-cicd-pipeline-design 1.1.0 Binary Authorization for prod Cloud Run/GKE + binary_authorization_prod_policy.md; 721c629 mldiagnostics-byo-profile 0.1.0 (309-line SKILL.md, stage_byo_profile.sh); 0903dca, c78e7bb cloud-run-basics -> API Gateway, a801ec6 secops-cases/triage. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-11.html)
+- **Qwen Code 0.29.9 lets a workspace list its extensions in a file, and lets hooks run only for matching tool calls** — Qwen Code 0.29.9 (npm 10 Dec 18:48 UTC): .qwen/extensions.json declares exact extension selections + enabled state, kept in step by install/link/toggle/uninstall/sync (#19707); command/HTTP/prompt hooks take an if permission rule for the five tool events (#19763); faster large-session load (#19767); Managed Agent OTel tracing. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-11.html)
+- **OpenClaw 2026.12.8 lifts the 128-tool limit on node-hosted MCP tools, and fixes plugin tool caps for Claude CLI agents** — OpenClaw 2026.12.8 stable (npm 10 Dec 21:08 UTC): 128-tool cutoffs removed on node-hosted MCP inventories and node plugin-tool catalog; Claude CLI agents' before_prompt_build tool cap mixing core groups + native tool no longer drops tools; plugin workers keep cwd after sessions_yield; remote skill eligibility prompt stable. 2026.12.7 (9 Dec): npm skill tools on PATH non-root Linux; no repeat consent for unchanged Claude-format ClawHub bundles. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-11.html)
+
+Note: ~100 candidates from web searches, npm/PyPI timestamps for 11 packages, changelogs and commit logs (GitHub API unavailable; raw files and pages read directly). Firecrawl skipped (web only). All items 9-10 Dec. Skipped 5 already-known (Claude Code 2.1.341, Copilot CLI 1.0.124, Qwen Code 0.29.8, google a132271 earth-engine-basics, security-guidance #7301). Seen not featured: Codex 0.177.0 (skills w/o MCP deps skip MCP lookup #66550, /plugins in Codex Cloud), Copilot CLI 1.0.125-1..3, Gemini CLI 0.75.0 nightlies, Deep Agents 0.7.49, Claude Agent SDK 0.3.345, google/skills 16ffb6b bigquery-optimization (11 Dec). No dated SKILL.md web news.
 
 ## 2026-Dec-10
 - **Claude Code 2.1.341 fixes claude.ai skills not syncing when telemetry is off, and hides saved logins from sandboxed commands** — Claude Code 2.1.341 reached npm on 9 December with a fix that matters to anyone who keeps skills and plugins in their claude.ai account: they now sync even when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when VS Code's telemetry is off. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-10.html)
