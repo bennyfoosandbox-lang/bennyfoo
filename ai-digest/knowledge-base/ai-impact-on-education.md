@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-10
-run_count: 122
-digest_count: 119
+last_run: 2026-12-11
+run_count: 123
+digest_count: 120
 entries:
   - fingerprint: australia-oaic-registers-childrens-online-privacy-code-edtech-apps-ai-chatbots-dec2027-dec2026
     title: "Australia registers its Children’s Online Privacy Code, covering educational apps and AI chatbots"
@@ -4564,12 +4564,67 @@ entries:
       - https://the420.in/karnataka-ai-university-bill-cabinet-approval/
       - https://constructionmirror.com/karnataka-cabinet-approves-%E2%82%B9200-crore-for-dedicated-artificial-intelligence-university/
       - https://english.dainikjagranmpcg.com/education/education-news-ai-university-jarawa-schools-iti-upgrade/article-48446
+  - fingerprint: korea-csat-10-year-ban-higher-education-act-passes-plenary-222-0-dec2026
+    title: "Update: South Korea makes AI cheating on the college entrance exam a 10-year ban"
+    first_seen: 2026-12-11
+    digest: ai-impact-on-education-2026-Dec-11.html
+    urls:
+      - https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/11/south-korea-passes-10-year-college-exam-ban-for-ai-cheating
+      - https://www.koreajoongangdaily.com/korea/korea-passes-10year-csat-ban-for-aiassisted-exam-cheating/13017862
+      - https://en.nocutnews.co.kr/news/6620252
+      - https://www.pna.gov.ph/article/south-korea-extends-exam-ban-to-10-years-amid-ai-cheating-concerns
+      - https://piqmarkets.com/story/south-korea-assembly-passes-10-year-exam-ban-for-ai-cheating
+  - fingerprint: iste-50-education-groups-letter-google-ai-overviews-eroded-trust-dec2026
+    title: "More than 50 education groups tell Google its AI-in-Search policy has “eroded the trust” of schools"
+    first_seen: 2026-12-11
+    digest: ai-impact-on-education-2026-Dec-11.html
+    urls:
+      - https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/
+      - https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12
+      - https://www.drmattlynch.com/education-groups-tell-google-its-k-12-ai-policy-has-eroded-trust-in-letter/
+      - https://wisevoter.com/world/us/2026/12/11/education-groups-google-k12-ai-policy-letter
+  - fingerprint: pew-51pct-adults-expect-ai-harm-k12-education-up-from-34pct-dec2026
+    title: "Pew: half of Americans now expect AI to hurt K-12 education, up from a third in 2024"
+    first_seen: 2026-12-11
+    digest: ai-impact-on-education-2026-Dec-11.html
+    urls:
+      - https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/
+      - https://wisevoter.com/world/us/2026/12/10/pew-survey-adults-expect-ai-harm-k12-education
+      - https://letsdatascience.com/news/pew-survey-finds-americans-views-of-ai-turned-more-negative-2a723713
+      - https://dailyaibrief.com/news/pew-americans-views-ai-more-negative-2026-reuWvlfm
+  - fingerprint: ireland-dey-ai-guidance-schools-version-2-eu-ai-act-naughton-dec2026
+    title: "Ireland updates its schools AI guidance, telling teachers not to use AI “simply because it is available”"
+    first_seen: 2026-12-11
+    digest: ai-impact-on-education-2026-Dec-11.html
+    urls:
+      - https://www.gov.ie/en/department-of-education/press-releases/minister-naughton-publishes-updated-guidance-on-ai-in-schools/
+      - https://www.irishexaminer.com/news/arid-41949085.html
+      - https://dailyaibrief.com/news/ireland-publishes-version-2-guidance-ai-in-schools-7bJlhbVZ
+      - https://www.oidetechnologyineducation.ie/the-department-of-education-and-youth-has-released-new-guidance-on-artificial-intelligence-in-education-for-teaching-and-learning/
+      - https://www.riseedumag.com/schools-in-ireland-get-new-guidance-on-ai/
+  - fingerprint: microsoft-claude-default-on-uk-copilot-tenants-schools-universities-dec9-2026
+    title: "Microsoft switches Anthropic’s Claude on by default in Copilot for UK schools and universities that didn’t opt out"
+    first_seen: 2026-12-11
+    digest: ai-impact-on-education-2026-Dec-11.html
+    urls:
+      - https://www.edtechinnovationhub.com/news/microsoft-to-enable-claude-by-default-for-some-uk-copilot-users-from-december-9
+      - https://www.theregister.com/ai-and-ml/2026/11/10/microsoft-is-giving-claude-the-keys-to-uk-copilot-tenants-by-default/5308693
+      - https://thenextweb.com/news/microsoft-claude-default-uk-copilot-9-december
+      - https://www.channelinsider.com/ai/news-microsoft-claude-uk-copilot-default-december-9-emea/
+      - https://mlq.ai/news/microsoft-will-switch-on-anthropics-claude-by-default-for-uk-copilot-tenants-on-dec-9-unless-admins-opt-out/
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-11 (5 items; items 1, 2, 4 from 10 Dec, item 3 from 9 Dec, item 5 effective 9 Dec; item 1 is an update)
+- **Update: South Korea makes AI cheating on the college entrance exam a 10-year ban** — National Assembly plenary passed the Higher Education Act amendment 222-0 on 10 Dec: serious cheating (AI, devices, proxy, leaks) voids the exam + 10-year retake ban (was 1 yr); possession alone → 1 yr; applies to cases detected from 19 Nov CSAT; whistleblower rewards, site inspections, proctor protection; vote delayed by PPP filibuster. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-11.html)
+- **More than 50 education groups tell Google its AI-in-Search policy has “eroded the trust” of schools** — ISTE-led letter (10 Dec) signed by 50+ groups incl. both national teachers' unions, Council of the Great City Schools, AASA, National PTA, National Parents Union: let schools disable AI Overviews/AI Mode but keep Search; hold listening sessions; delay further Workspace for Education changes pending review. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-11.html)
+- **Pew: half of Americans now expect AI to hurt K-12 education, up from a third in 2024** — Pew survey (5,273 US adults, 12–18 Oct 2026, published 9 Dec): 51% expect AI to have a negative impact on K-12 education over next 20 years, up from 34% in 2024; ages 18–29: 64% (from 35%); 72% say AI advancing too quickly; measures expectations, not effects. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-11.html)
+- **Ireland updates its schools AI guidance, telling teachers not to use AI “simply because it is available”** — Dept of Education and Youth publishes Version 2 of Guidance on AI in Schools (10 Dec), Minister Hildegarde Naughton: EU AI Act overview, school examples of prohibited vs high-risk uses, do's-and-don'ts matrix; living document; v1 Oct 2025; AI taskforce (set up May) report due in coming weeks; teachers had criticised v1 as too broad. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-11.html)
+- **Microsoft switches Anthropic’s Claude on by default in Copilot for UK schools and universities that didn’t opt out** — From 9 Dec, UK Microsoft 365 tenants (incl. schools/universities) whose admins hadn't chosen a setting move to Claude access for All users in Copilot; UK outside EU Data Boundary, Anthropic processes data in US; admins can block or restrict to groups; Microsoft Learn docs still list UK default as No users (conflicting). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-11.html)
 
 ## 2026-Dec-10 (5 items; item 1 from 10 Dec, items 2–5 from 8–9 Dec; item 3 is an update)
 - **Australia registers its Children’s Online Privacy Code, covering educational apps and AI chatbots** — Australian Information Commissioner Elizabeth Tydd registered the Children’s Online Privacy Code on 10 December, meeting the deadline Parliament set in the 2024 Privacy Act amendments. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-10.html)
