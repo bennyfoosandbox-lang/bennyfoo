@@ -2,10 +2,55 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-10
-run_count: 133
-digest_count: 133
+last_run: 2026-12-11
+run_count: 134
+digest_count: 134
 entries:
+  - fingerprint: ey-work-reimagined-2026-95pct-ai-use-58pct-agent-checking-more-effort-35pct-redesigned-dec2026
+    title: "EY: 95% of workers now use AI, but 58% say checking AI agents' work takes more effort than doing the task"
+    first_seen: 2026-12-11
+    digest: using-ai-for-business-productivity-2026-Dec-11.html
+    urls:
+      - https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621
+      - https://web.matrixnews.in/news/z7m5dnpu4ilzm/ey-survey-finds-many-workers-spend-more-time-checking-ai-than-doing-tasks
+      - https://pivotnews.ai/five/ey-survey-finds-58-of-workers-say-checking-ai-agents
+      - https://www.newsbreak.com/news/5058516028636-most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job
+  - fingerprint: ukg-frontline-study-2026-58pct-gen-z-plan-quit-ai-91pct-execs-easier-dec2026
+    title: "UKG: executives say AI makes frontline jobs easier, while 58% of Gen Z frontline staff at AI-using firms plan to quit over it"
+    first_seen: 2026-12-11
+    digest: using-ai-for-business-productivity-2026-Dec-11.html
+    urls:
+      - https://www.ukg.com/company/newsroom/ais-productivity-paradox-58-gen-z-frontline-workers-plan-quit-ukg-finds
+      - https://www.ukg.com/sites/default/files/2026-12/AWGR450_FY26_FrontlineGlobalSurvey.pdf
+      - https://newsweek.com/gen-z-workers-are-ready-to-quit-over-ai-12758168
+      - https://www.hcamag.com/nz/news/general/executives-say-ai-is-helping-frontline-workers-the-workers-disagree/600197
+  - fingerprint: openai-custom-gpts-retire-dec-11-2026-plugins-migration
+    title: "Custom GPTs stop running today; business teams that didn't migrate them to plugins lose them"
+    first_seen: 2026-12-11
+    digest: using-ai-for-business-productivity-2026-Dec-11.html
+    urls:
+      - https://www.techrepublic.com/article/news-chatgpt-custom-gpt-retirement-migration/
+      - https://ppc.land/custom-gpts-face-a-december-11-shutdown-as-openai-moves-them-to-plugins/
+      - https://textexpander.com/blog/custom-gpt-retirement
+      - https://www.aiagentslibrary.com/blog/custom-gpts-retired-plugins/
+  - fingerprint: unicredit-poland-elevenlabs-in-app-agents-3x-offer-targets-120k-questions-dec2026
+    title: "UniCredit's in-app AI agents in Poland beat its sales-offer targets by more than three times"
+    first_seen: 2026-12-11
+    digest: using-ai-for-business-productivity-2026-Dec-11.html
+    urls:
+      - https://elevenlabs.io/blog/unicredit
+      - https://zmedia.co/news/unicredits-in-app-ai-agents-beat-offer-targets-by-3x-in-chat-and-4x/
+      - https://daily.rclabs.in/i/unicredit-clients-accept-offers-tailored-by-elevenlabs-ai-agents-more-e4d647
+  - fingerprint: cresta-wave-2026-voc-cx-blueprint-conductor-everything-personal-agent-policy-dec2026
+    title: "Cresta gives contact centres rules for handling customers who send their own AI agents"
+    first_seen: 2026-12-11
+    digest: using-ai-for-business-productivity-2026-Dec-11.html
+    urls:
+      - https://www.cmswire.com/the-wire/cresta-launches-three-new-ai-products-at-cresta-wave-to-power-a-compounding-customer-experience-02/
+      - https://www.unite.ai/cresta-links-customer-research-and-ai-deployment-in-new-cx-tools/
+      - https://cxtoday.com/in-brief/cresta-launches-ai-tools-for-compounding-cx
+      - https://cresta.com/blog/introducing-cresta-sentry-0-1-recognize-personal-ai-agents-and-guide-every-response
+      - https://directorsclub.news/2026/12/08/cresta-launches-three-new-ai-products-at-cresta-wave-to-power-a-compounding-cx/
   - fingerprint: google-gemini-agent-global-rollout-minis-claude-openai-models-dec2026
     title: "Google opens its Gemini work agent to businesses worldwide and adds “minis” that get their own work accounts"
     first_seen: 2026-12-10
@@ -5635,6 +5680,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-11
+- **EY: 95% of workers now use AI, but 58% say checking AI agents' work takes more effort than doing the task** — EY's latest Work Reimagined survey, reported on 9 December, covers 21,500 workers in more than 70 countries and 19 sectors. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-11.html)
+- **UKG: executives say AI makes frontline jobs easier, while 58% of Gen Z frontline staff at AI-using firms plan to quit over it** — UKG and Workplace Intelligence released a global frontline study on 7 December, based on 7,400 frontline employees and 1,770 executives surveyed between 27 August and 2 October 2026. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-11.html)
+- **Custom GPTs stop running today; business teams that didn't migrate them to plugins lose them** — OpenAI is retiring custom GPTs on Friday, 11 December 2026. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-11.html)
+- **UniCredit's in-app AI agents in Poland beat its sales-offer targets by more than three times** — ElevenLabs published a customer story this week on UniCredit's AI agents in its Polish mobile banking app, which went live in August 2026. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-11.html)
+- **Cresta gives contact centres rules for handling customers who send their own AI agents** — At its Cresta Wave event on 8 December, contact-centre AI company Cresta launched three products: Voice of the Customer, which mines conversations for what drives customer experience; CX Blueprint, which ranks automation opportunities by how many human-agent hours each type of request uses and drafts a first AI agent from the steps staff already follow; and Conductor for Everything, which extends its agent-building tool across the platform. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-11.html)
 
 ## 2026-Dec-10
 - **Google opens its Gemini work agent to businesses worldwide and adds “minis” that get their own work accounts** — Pichai, 9 Dec: Gemini agent expands globally on web/mobile and into Gmail, Chat, Docs, Sheets, Slides, Drive; personal minis + team minis (own Workspace account/email, e.g. name@agents.company.com, see only what is shared, restricted permissions, human approval for sensitive actions); admins can enable Claude Opus 5.5/Sonnet 5.5 now, OpenAI models in preview next week; Business plans first, team minis in preview. Update to the Oct 8 launch. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-10.html)
