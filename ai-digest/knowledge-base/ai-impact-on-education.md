@@ -2,10 +2,55 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-11
-run_count: 123
-digest_count: 120
+last_run: 2026-12-12
+run_count: 124
+digest_count: 121
 entries:
+  - fingerprint: us-ed-ocr-ai-screens-civil-rights-complaints-kaizen-kaiva-107m-dec2026
+    title: "The US Education Department will use AI to screen school civil-rights complaints"
+    first_seen: 2026-12-12
+    digest: ai-impact-on-education-2026-Dec-12.html
+    urls:
+      - https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence
+      - https://www.gpb.org/news/2026/12/11/after-cutting-staff-ed-department-will-use-ai-screen-civil-rights-cases
+      - https://www.wunc.org/2026-12-11/after-cutting-staff-ed-department-will-use-ai-to-screen-civil-rights-cases
+      - https://letsdatascience.com/news/education-department-contracts-ai-to-screen-civil-rights-com-ef482541
+      - https://dailykos.com/stories/2026/12/11/800140929/news/education-department-ai-lawyers
+  - fingerprint: ofqual-summer-2026-malpractice-ai-plagiarism-doubles-200-cases-dec2026
+    title: "Ofqual: proven AI plagiarism in GCSE and A-level coursework doubled to 200 cases this summer"
+    first_seen: 2026-12-12
+    digest: ai-impact-on-education-2026-Dec-12.html
+    urls:
+      - https://schoolsweek.co.uk/coursework-ai-cheating-cases-double-ofqual-reports/
+      - https://uk.news.yahoo.com/ai-cheating-cases-double-exam-050000160.html
+      - https://uk.news.yahoo.com/gcse-level-ai-plagiarism-cases-121603089.html
+      - https://www.newsbreak.com/the-independent-517119/5060214946189-gcse-and-a-level-ai-plagiarism-cases-double-in-england
+  - fingerprint: afp-uk-ofs-freeman-ai-risk-degree-credibility-unsupervised-assessment-dec2026
+    title: "England’s university regulator warns AI puts the credibility of degrees at risk"
+    first_seen: 2026-12-12
+    digest: ai-impact-on-education-2026-Dec-12.html
+    urls:
+      - https://www.france24.com/en/live-news/20261210-risk-to-degree-credibility-as-uk-students-lean-on-ai
+      - https://www.geo.tv/latest/694526-risk-to-degree-credibility-as-uk-students-lean-on-ai
+      - https://www.malaymail.com/news/world/2026/12/11/uk-universities-fear-ai-cheating-could-undermine-value-of-degrees/246690
+      - https://www.thestandard.com.hk/world/article/351032/Risk-to-degree-credibility-as-UK-students-lean-on-AI
+  - fingerprint: trust-maloy-ai-civics-lesson-plans-eight-chatbots-10pct-tech-dec2026
+    title: "Eight chatbots, 3,161 civics activities: AI lesson plans almost never ask students to do much with technology"
+    first_seen: 2026-12-12
+    digest: ai-impact-on-education-2026-Dec-12.html
+    urls:
+      - https://phys.org/news/2026-12-teachers-ai-lesson-rarely-meaningful.html
+      - https://stuff.co.za/2026/12/06/many-teachers-use-ai-for-lesson-plans-which-rarely/
+      - https://www.beaumontenterprise.com/news/article/many-teachers-use-ai-for-lesson-plans-which-22562332.php
+      - https://www.world-today-news.com/ai-lesson-plans-rarely-recommend-technology-beyond-videos-and-slides-study-finds/
+  - fingerprint: delaware-ai-commission-legislative-subcommittee-griffith-minors-chatbot-draft-dec2026
+    title: "Delaware starts work on a bill to keep humanlike and companion chatbots away from children"
+    first_seen: 2026-12-12
+    digest: ai-impact-on-education-2026-Dec-12.html
+    urls:
+      - https://www.delawarepublic.org/politics-government/2026-12-10/during-inaugural-meeting-legislative-subcommittee-of-ai-commission-reviews-draft-bill-on-children-ai-chat-bots-use
+      - https://baytobaynews.com/daily-state-news/stories/delaware-subcommittee-discusses-future-ai-legislation-at-inaugural-meeting,371021
+      - https://wisevoter.com/world/us/de/2026/12/11/delaware-ai-subcommittee-minors-chatbot-bill
   - fingerprint: australia-oaic-registers-childrens-online-privacy-code-edtech-apps-ai-chatbots-dec2027-dec2026
     title: "Australia registers its Children’s Online Privacy Code, covering educational apps and AI chatbots"
     first_seen: 2026-12-10
@@ -4618,6 +4663,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-12 (5 items; item 1 from 11 Dec, items 2, 3, 5 from 10–11 Dec, item 4 from ~6 Dec)
+- **The US Education Department will use AI to screen school civil-rights complaints** — NPR (11 Dec): after deep staff cuts, ED OCR pays ~$107M to two contractors — Kaizen Laboratories ($5M one-year no-bid) uses AI to triage complaints and recommend which merit investigation/urgency; Kaiva Tech up to $102.5M over 5 yrs; OCR down to ~291 staff; ED says humans make final decisions; screening criteria unpublished; NWLC critics. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-12.html)
+- **Ofqual: proven AI plagiarism in GCSE and A-level coursework doubled to 200 cases this summer** — Ofqual summer 2026 malpractice stats (10 Dec): 200 proven AI-plagiarism cases (100 in 2025, 85 in 2024) = 84.9% of plagiarism cases, 3.8% of all student malpractice (2% last yr); total malpractice 5,265 (+4.8%); phones/devices 46.5%; Bauckham asks boards for action on AI wearables, invigilator training before summer 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-12.html)
+- **England’s university regulator warns AI puts the credibility of degrees at risk** — AFP feature (10–11 Dec): OfS strategy manager Josh Freeman says unsupervised, remote assessments where students can use AI undetectably pose "a potential risk to the credibility of degrees"; UCL turning to oral exams; HEPI/Kortext: 94% of UK undergrads use AI for assessed work; calls to return to in-person exams. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-12.html)
+- **Eight chatbots, 3,161 civics activities: AI lesson plans almost never ask students to do much with technology** — UMass Amherst researchers Torrey Trust & Robert Maloy (The Conversation, ~6 Dec): of 3,161 AI-generated civics/government learning activities from 8 chatbots, only ~10% mentioned any digital tool, mostly videos/slides; only 2 meaningful creative/critical-thinking tech uses; Gemini <1%; ~4 in 5 teachers use AI in 2026 (3 in 5 in 2025); civics only. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-12.html)
+- **Delaware starts work on a bill to keep humanlike and companion chatbots away from children** — Delaware AI Commission legislative subcommittee inaugural meeting (10 Dec) reviews Rep. Krista Griffith draft: chatbots/features with humanlike characteristics or "manipulative" engagement techniques, social-companion or sexually explicit bots not available to minors; Greg Dobler flags engagement-vs-harm tension; advisory only, legislature returns January. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-12.html)
 
 ## 2026-Dec-11 (5 items; items 1, 2, 4 from 10 Dec, item 3 from 9 Dec, item 5 effective 9 Dec; item 1 is an update)
 - **Update: South Korea makes AI cheating on the college entrance exam a 10-year ban** — National Assembly plenary passed the Higher Education Act amendment 222-0 on 10 Dec: serious cheating (AI, devices, proxy, leaks) voids the exam + 10-year retake ban (was 1 yr); possession alone → 1 yr; applies to cases detected from 19 Nov CSAT; whistleblower rewards, site inspections, proctor protection; vote delayed by PPP filibuster. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-11.html)
