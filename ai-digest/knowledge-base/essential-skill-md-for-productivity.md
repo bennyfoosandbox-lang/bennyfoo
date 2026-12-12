@@ -2,10 +2,52 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-11
-run_count: 128
-digest_count: 128
+last_run: 2026-12-12
+run_count: 129
+digest_count: 129
 entries:
+  - fingerprint: claude-code-2-1-346-builtin-command-beats-same-name-skill-context-fork-maxturns-report-skill-folder-reads-no-prompt-p-exit-1-dec11
+    title: "Claude Code 2.1.346 stops skills from hijacking built-in commands, and reports when a forked skill runs out of turns"
+    first_seen: 2026-12-12
+    digest: essential-skill-md-for-productivity-2026-Dec-12.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.346
+      - https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk/v/0.3.346
+  - fingerprint: security-guidance-2-0-25-crypto-warnings-java-kotlin-csharp-ruby-php-scripts-config-ssh-host-keys-cheaper-second-pass-7356-dec11
+    title: "Anthropic's security-guidance 2.0.25 brings its crypto warnings to Java, Kotlin, C#, Ruby and PHP, and makes commit review cheaper"
+    first_seen: 2026-12-12
+    digest: essential-skill-md-for-productivity-2026-Dec-12.html
+    urls:
+      - https://github.com/anthropics/claude-plugins-official/pull/7356
+      - https://github.com/anthropics/claude-plugins-official/pull/7349
+      - https://github.com/anthropics/claude-plugins-official/pull/7353
+      - https://github.com/anthropics/claude-plugins-official/pull/7345
+      - https://github.com/anthropics/claude-plugins-official/commits/main
+  - fingerprint: copilot-cli-1-0-125-stable-repo-plugin-mcp-no-stored-secrets-sessions-list-json-connector-docs-mcp-waits-time-out-dec11
+    title: "Copilot CLI 1.0.125 keeps repository plugins' MCP servers away from your stored secrets, and adds a scriptable sessions list"
+    first_seen: 2026-12-12
+    digest: essential-skill-md-for-productivity-2026-Dec-12.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.125
+  - fingerprint: openclaw-2026-12-9-stable-skill-workshop-missing-skill-repair-structured-compaction-checkpoint-steer-during-command-waits-dec11
+    title: "OpenClaw 2026.12.9 flags missing skill files with repair shortcuts, and replaces rolling summaries with a structured task checkpoint"
+    first_seen: 2026-12-12
+    digest: essential-skill-md-for-productivity-2026-Dec-12.html
+    urls:
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.9.md
+      - https://docs.openclaw.ai/releases/2026.12.9
+      - https://www.npmjs.com/package/openclaw/v/2026.12.9
+  - fingerprint: google-skills-agent-platform-9-skills-publisher-metadata-inference-under-500-lines-gemini-4-eval-flywheel-hidden-deprecated-out-of-index-dec11
+    title: "google/skills slims its Agent Platform inference skill under 500 lines, and drops hidden deprecated skills from its index"
+    first_seen: 2026-12-12
+    digest: essential-skill-md-for-productivity-2026-Dec-12.html
+    urls:
+      - https://github.com/google/skills/commit/ac9c0d9
+      - https://github.com/google/skills/commit/28e9c53
+      - https://github.com/google/skills/commit/479529b
+      - https://github.com/google/skills/commits/main
   - fingerprint: claude-code-2-1-345-resume-workflows-auto-mode-ignores-skill-hook-approvals-unknown-skill-fix-dec10
     title: "Claude Code 2.1.345 lets you resume a stopped workflow, and stops skill hooks from approving actions in auto mode"
     first_seen: 2026-12-11
@@ -4358,6 +4400,15 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-12
+- **Claude Code 2.1.346 stops skills from hijacking built-in commands, and reports when a forked skill runs out of turns** — Claude Code 2.1.346 (npm 11 Dec 18:45 UTC, latest; Agent SDK 0.3.346 18:48): built-in command no longer runs same-name skill from / menu; context: fork skills report maxTurns hit / general-purpose fallback; cp/sed reads in skill/agent/command/--plugin-dir folders no prompt; claude -p exit 1 when skill/custom command can't build prompt; claude mcp get redacts secrets; auto mode checks edits to hook scripts; plugin uninstall warns on leftover secrets; sandbox.allowNewRepositories (macOS); OTEL_LOG_SYSTEM_PROMPTS; AGENTS.md after /cd fix. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-12.html)
+- **Anthropic's security-guidance 2.0.25 brings its crypto warnings to Java, Kotlin, C#, Ruby and PHP, and makes commit review cheaper** — claude-plugins-official 11 Dec: security-guidance 2.0.25 (#7356 c976f69); #7349 ea51aa0 crypto warnings for .java/.kt/.kts/.cs/.rb/.rake/.php/.phtml (hooks/crypto_languages.py, 1,033 tests, ~223k OSS files -> 417 warnings); #7345 scripts/config files; #7347 more SSH host keys + unsigned Rust JWTs; #7353 cheaper second pass (~480 vs ~9,240 cache-write tokens); #7355 keeps working Agent SDK install when check stopped; #7354 findings count kept; #7352 cost estimate fix. Also champion-kit 0.5.1 (#7118). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-12.html)
+- **Copilot CLI 1.0.125 keeps repository plugins' MCP servers away from your stored secrets, and adds a scriptable sessions list** — Copilot CLI 1.0.125 stable (npm 11 Dec 17:39 UTC; 1.0.126-0..2 prereleases after): repo-plugin/project-agent MCP servers can't access stored MCP secrets; MCP waits time out; OAuth refresh keeps remote MCP connected; invalid plugin MCP config warns; copilot sessions list --json; i on Connector in /config mcp shows docs; ACP mid-turn follow-ups; Assisted Permissions list != delete; MCP registry search outside GitHub (Azure DevOps); macOS Mach service sandbox rules. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-12.html)
+- **OpenClaw 2026.12.9 flags missing skill files with repair shortcuts, and replaces rolling summaries with a structured task checkpoint** — OpenClaw 2026.12.9 stable (npm 11 Dec 21:52 UTC; 2026.12.12-beta.1 same day): 2,752 commits / 1,745 PRs; missing skill files get repair shortcuts; Skill Workshop long names fixed; invalid setting no longer blocks openclaw skills --agent; skill-catalog budgets preserved on paired Claude nodes; remote skill prompt notes stable; nine-section structured compaction checkpoint, removes contextLimits.postCompactionMaxChars + legacy plugin compaction exports (openclaw doctor --fix); steering during command waits; continue request after plugin install/MCP sign-in from recommendation card; local app pages. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-12.html)
+- **google/skills slims its Agent Platform inference skill under 500 lines, and drops hidden deprecated skills from its index** — google/skills 11 Dec: ac9c0d9 Agent Platform skills (9 skills, 22 files, +761/-849; publisher: google metadata; agent-platform-inference SKILL.md <500 lines with references/openmaas_models.md + custom_endpoints.md; deploy 1.0.7, endpoint-management 1.0.4, eval-flywheel 1.0.5 gemini-4-hydrogen/argon + allow_cross_region_model); 28e9c53 deprecated Hidden skills excluded from index.json; 479529b cloud-operator-setup 1.10.1 org-scoped setup check; 7717eaa GKE Workload Identity ALTS / proxy rejection troubleshooting; dfe49d7 Cloud Run basics refs. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-12.html)
+
+Note: Scanned about 100 candidates: six web searches (no dated SKILL.md news turned up), npm publish times for 10 agent CLIs and SDKs (Claude Code, Claude Agent SDK, Copilot CLI, Codex, Gemini CLI, Qwen Code, OpenClaw, skills, Letta Code, Kilo Code), and the latest changelogs, release pages and commit logs for Claude Code, Copilot CLI, OpenClaw, Codex, google/skills and anthropics/claude-plugins-official. Skipped as already covered: Claude Code 2.1.345, OpenClaw 2026.12.8, Qwen Code 0.29.9 (no newer release) and the google/skills .md link migration (d89f143 continues 02c93f0). Seen but not featured: Codex 0.177.0-0.177.3 (Cloud /plugins search; skills without MCP dependencies skip the MCP lookup), Gemini CLI 0.75.0 nightlies, Copilot CLI 1.0.126 prereleases, OpenClaw 2026.12.12-beta.1 and champion-kit 0.5.1. All featured items are from 11 December. Firecrawl was skipped as instructed (web search only).
 
 ## 2026-Dec-11
 - **Claude Code 2.1.345 lets you resume a stopped workflow, and stops skill hooks from approving actions in auto mode** — Claude Code 2.1.345 (npm 10 Dec 19:01 UTC; latest tag still 2.1.341): resume failed/stopped workflows with p in /workflows; auto mode ignores approvals from skill/command/agent hooks, sandboxed Bash checked like others; fixes Unknown skill after Write/Edit into skills folder, background hook failures shown, async hook exit 2 message, official plugin install on fresh machine, Bitbucket SSH marketplaces, plugins uninstalled when marketplace unreadable. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-11.html)
