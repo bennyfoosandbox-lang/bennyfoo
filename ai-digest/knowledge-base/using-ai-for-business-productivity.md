@@ -2,10 +2,61 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-11
-run_count: 134
-digest_count: 134
+last_run: 2026-12-12
+run_count: 135
+digest_count: 135
 entries:
+  - fingerprint: openai-gpt-6-3-astra-chatgpt-codex-3x-business-usage-24h-persistent-dec2026
+    title: "OpenAI ships GPT-6.3 Astra to Business and Enterprise with triple the usage and a 24-hour “Persistent” mode"
+    first_seen: 2026-12-12
+    digest: using-ai-for-business-productivity-2026-Dec-12.html
+    urls:
+      - https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode
+      - https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/
+      - https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/
+      - https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/
+      - https://tech.yahoo.com/ai/chatgpt/articles/openai-launches-gpt-6-3-210541239.html
+      - https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+  - fingerprint: anthropic-claude-duet-ga-no-waitlist-150-countries-team-default-dec17-dec2026
+    title: "Claude Duet leaves preview: no waitlist in 150+ countries, and switched on for Team plans from 17 December"
+    first_seen: 2026-12-12
+    digest: using-ai-for-business-productivity-2026-Dec-12.html
+    urls:
+      - https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/
+      - https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist
+      - https://therundown.ai/news/claude-duet-global-rollout
+      - https://theagentlog.com/updates/2026-12-10-claude-duet-waitlist-dropped/
+      - https://mlq.ai/news/claude-duet-leaves-preview-drops-its-waitlist-in-more-than-150-countries/
+      - https://www.digitbin.com/claude-duet-leaves-research-preview/
+  - fingerprint: goldman-sachs-weighs-10pct-junior-banker-hiring-cut-rogo-agents-dec2026
+    title: "Goldman Sachs weighs cutting junior banker hiring by at least 10% as AI agents do analyst work in minutes"
+    first_seen: 2026-12-12
+    digest: using-ai-for-business-productivity-2026-Dec-12.html
+    urls:
+      - https://bloomberg.com/news/articles/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold
+      - https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html
+      - https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work/
+      - https://cryptobriefing.com/goldman-sachs-cut-junior-banker-hiring-ai/
+      - https://thedefiant.io/frontier/ai/goldman-weighs-cuts-to-junior-banker-hiring-bloomberg
+      - https://aiweekly.co/alerts/goldman-sachs-weighs-10-junior-banker-hiring-cut-on-ai-gains
+  - fingerprint: oecd-ai-productivity-survey-71652-respondents-0-2-0-6pp-growth-dec2026
+    title: "OECD: early AI use is already adding 0.2–0.6 points a year to productivity growth, but only 6% use it daily at work"
+    first_seen: 2026-12-12
+    digest: using-ai-for-business-productivity-2026-Dec-12.html
+    urls:
+      - https://finance.yahoo.com/technology/ai/articles/early-ai-usage-lifts-productivity-114511679.html
+      - https://www.investing.com/news/economy-news/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-5081672
+      - https://techbriefly.com/2026/12/11/oecd-says-early-ai-adoption-boosts-productivity-as-poorer/
+      - https://www.thenews.com.pk/latest/1427341-poorer-nations-lagging-as-early-ai-lifts-productivity-oecd-report
+      - https://gazewire.com/technology-innovation/ai-and-automation/oecd-says-early-ai-use-is-already-lifting-productivity-as-adoption-gap-widens
+  - fingerprint: google-cloud-gemini-agent-partner-plugins-20-plus-300-mcp-connectors-dec2026
+    title: "Google adds 20+ partner plugins and 300+ connectors to its Gemini work agent"
+    first_seen: 2026-12-12
+    digest: using-ai-for-business-productivity-2026-Dec-12.html
+    urls:
+      - https://cloud.google.com/blog/topics/partners/introducing-partner-plugins
+      - https://www.technobezz.com/news/google-gemini-agent-partner-plugins-connectors
+      - https://letsdatascience.com/news/google-cloud-launches-partner-plugins-and-300-connectors-for-69bdb15f
   - fingerprint: ey-work-reimagined-2026-95pct-ai-use-58pct-agent-checking-more-effort-35pct-redesigned-dec2026
     title: "EY: 95% of workers now use AI, but 58% say checking AI agents' work takes more effort than doing the task"
     first_seen: 2026-12-11
@@ -5680,6 +5731,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-12
+- **OpenAI ships GPT-6.3 Astra to Business and Enterprise with triple the usage and a 24-hour “Persistent” mode** — OpenAI launched GPT-6.3 Astra on 11 December as the new flagship in ChatGPT and Codex, rolling out to Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-12.html)
+- **Claude Duet leaves preview: no waitlist in 150+ countries, and switched on for Team plans from 17 December** — Anthropic took its proactive work agent Claude Duet out of research preview on 10 December, opening it without a waitlist to Pro, Max, Ultra and Team plans in more than 150 countries. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-12.html)
+- **Goldman Sachs weighs cutting junior banker hiring by at least 10% as AI agents do analyst work in minutes** — Bloomberg reported on 11 December that Goldman Sachs is weighing a cut of at least 10% to annual junior banker hiring, citing AI productivity gains. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-12.html)
+- **OECD: early AI use is already adding 0.2–0.6 points a year to productivity growth, but only 6% use it daily at work** — An OECD report released on 11 December, based on a survey of 71,652 people in 62 countries, estimates AI adoption so far adds 0.2 to 0.6 percentage points to annual productivity growth in member countries. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-12.html)
+- **Google adds 20+ partner plugins and 300+ connectors to its Gemini work agent** — Google Cloud launched more than 20 validated partner plugins and day-one support for 300+ MCP connectors for the Gemini agent on Team and Enterprise plans on 10 December. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-12.html)
 
 ## 2026-Dec-11
 - **EY: 95% of workers now use AI, but 58% say checking AI agents' work takes more effort than doing the task** — EY's latest Work Reimagined survey, reported on 9 December, covers 21,500 workers in more than 70 countries and 19 sectors. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-11.html)
