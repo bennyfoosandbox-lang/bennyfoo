@@ -2,10 +2,60 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-12
-run_count: 129
-digest_count: 129
+last_run: 2026-12-13
+run_count: 130
+digest_count: 130
 entries:
+  - fingerprint: hermes-agent-1-0-olympus-hermes-market-mcp-untrusted-approval-unattended-no-push-main-v1-0-3-dec8-12
+    title: "Hermes Agent reaches 1.0, turning its skills and plugins hub into Hermes Market and requiring approval for untrusted MCP servers"
+    first_seen: 2026-12-13
+    digest: essential-skill-md-for-productivity-2026-Dec-13.html
+    urls:
+      - https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0
+      - https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3
+      - https://alphasignal.ai/news/nous-research-s-hermes-agent-1-0-unifies-local-and-cloud-ai-agents
+      - https://www.i-scoop.eu/hermes-agent-1-0/
+      - https://magica.com/news/nous-research-hermes-agent-1-desktop-web-cloud
+      - https://astanahub.com/en/blog/hermes-agent-1-0-fonovym-zapuskam-zapreshchen-push-v-main-novaia-podpis-vebkhukov-i-kesh-promptov
+  - fingerprint: openclaw-2026-12-12-beta-2-mcp-grants-literal-tool-names-skill-allowlists-claude-cursor-plugin-audit-dec12
+    title: "OpenClaw 2026.12.12-beta.2 limits MCP clients to the exact tools they were granted, and applies skill allowlists to Claude and Cursor agents"
+    first_seen: 2026-12-13
+    digest: essential-skill-md-for-productivity-2026-Dec-13.html
+    urls:
+      - https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.2
+      - https://github.com/openclaw/openclaw/pull/218313
+      - https://github.com/openclaw/openclaw/pull/218494
+      - https://github.com/openclaw/openclaw/pull/218665
+      - https://www.npmjs.com/package/openclaw/v/2026.12.12-beta.2
+  - fingerprint: qwen-code-0-29-10-managed-agent-skill-archives-nested-skill-md-workspace-extension-defaults-versioned-installs-dec12
+    title: "Qwen Code 0.29.10 imports skill archives that contain nested SKILL.md files, and lets workspaces ship extension defaults"
+    first_seen: 2026-12-13
+    digest: essential-skill-md-for-productivity-2026-Dec-13.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/blob/main/CHANGELOG.md
+      - https://github.com/QwenLM/qwen-code/pull/19976
+      - https://github.com/QwenLM/qwen-code/pull/19769
+      - https://github.com/QwenLM/qwen-code/pull/19768
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.29.10
+  - fingerprint: awesome-copilot-external-plugins-kendo-react-telerik-blazor-sap-integration-suite-a11ied-spellwarden-babelize-dependabot-triage-1-1-0-dec11
+    title: "awesome-copilot approves six outside plugins, including KendoReact, SAP Integration Suite and an accessibility checker"
+    first_seen: 2026-12-13
+    digest: essential-skill-md-for-productivity-2026-Dec-13.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/7034
+      - https://github.com/github/awesome-copilot/pull/7035
+      - https://github.com/github/awesome-copilot/pull/7037
+      - https://github.com/github/awesome-copilot/pull/7038
+      - https://github.com/github/awesome-copilot/pull/7041
+  - fingerprint: copilot-cli-1-0-126-0-2-large-marketplace-plugin-install-timeout-fix-mcp-add-server-error-shown-assisted-permissions-resume-dec11-12
+    title: "Copilot CLI 1.0.126 prereleases stop plugin installs failing on large marketplaces, and show why a remote MCP server won't connect"
+    first_seen: 2026-12-13
+    digest: essential-skill-md-for-productivity-2026-Dec-13.html
+    urls:
+      - https://github.com/github/copilot-cli/releases
+      - https://github.com/github/copilot-cli/releases/tag/v1.0.126-1
+      - https://github.com/github/copilot-cli/releases/tag/v1.0.126-2
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.126-2
   - fingerprint: claude-code-2-1-346-builtin-command-beats-same-name-skill-context-fork-maxturns-report-skill-folder-reads-no-prompt-p-exit-1-dec11
     title: "Claude Code 2.1.346 stops skills from hijacking built-in commands, and reports when a forked skill runs out of turns"
     first_seen: 2026-12-12
@@ -4400,6 +4450,15 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-13
+- **Hermes Agent reaches 1.0, turning its skills and plugins hub into Hermes Market and requiring approval for untrusted MCP servers** — Hermes Agent v1.0.0 Olympus (8 Dec) + v1.0.1-1.0.3 (to 12 Dec, v1.0.3 ~372 PRs): ~5,345 PRs since v0.23.0, plugin catalog 1,051->2,918, Verified 9->20; Plugins & skills catalog renamed Hermes Market (background installs); third-party skill source named at install; subagents read skills index from prompt cache; /mcp picker, backoff, trust: untrusted needs approval; unattended turns cannot merge/release/push main; hooks on_session_open, post_curator_run; plugin capability consent (v1.0.1). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-13.html)
+- **OpenClaw 2026.12.12-beta.2 limits MCP clients to the exact tools they were granted, and applies skill allowlists to Claude and Cursor agents** — OpenClaw 2026.12.12-beta.2 (npm 12 Dec 19:45 UTC): #218313 MCP grant names compared literally (bash grant exposed exec); #218494 unavailable tools stay out of CLI grants; skill allowlists apply to Claude and Cursor; new skills recognised on paired nodes; plugin audit warnings (model tool access, HTTP tools); #218665 chat permissions kept on native model select; GitHub via MCP bridge for CLI-runtime agents (#218317). Stable 2026.12.10 (12 Dec) was model fixes only. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-13.html)
+- **Qwen Code 0.29.10 imports skill archives that contain nested SKILL.md files, and lets workspaces ship extension defaults** — Qwen Code 0.29.10 (npm 12 Dec 06:10 UTC): #19976 Managed Agent imports standalone Skill archives + workspace Skills with nested SKILL.md (top-level only registered, nested = passive assets; root or single-folder SKILL.md required; compiler single-level discovery); #19769 workspace extension non-sensitive defaults; #19768 versioned extension installs bound to trusted workspace; #19917 hosted sessions pin project/user instructions; #19935 sub-session status in task chip. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-13.html)
+- **awesome-copilot approves six outside plugins, including KendoReact, SAP Integration Suite and an accessibility checker** — github/awesome-copilot 11 Dec: external plugins approved #7034 kendo-react-plugin (telerik/ai-plugins aebd620, version-upgrade + MCP-licensing skills, Agent Plugins v1 mcp.json), #7035 telerik-blazor-plugin, #7037 sap-integration-suite-copilot (v1.1.8, agent + skill), #7038 a11ied (v0.3.1, MCP server + APG keyboard / screen-reader skills), #6964 spellwarden, #7003 babelize; #7041 dependabot-triage v1.1.0. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-13.html)
+- **Copilot CLI 1.0.126 prereleases stop plugin installs failing on large marketplaces, and show why a remote MCP server won't connect** — Copilot CLI 1.0.126-0 (11 Dec 20:23), -1 (22:58), -2 (12 Dec 01:18 UTC): large-marketplace plugin install/update no longer fails on refresh timeout, git checkout 60s; /mcp add shows server's error; MCP sign-in/token refresh hang fixed; Assisted Permissions resumes auto-approvals without restart, fewer prompts for eligible git pushes; Autopilot no longer blocks unrelated calls after denials; auto approval kept when managed-settings refresh fails; compaction with long tool-search args fixed. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-13.html)
+
+Note: Scanned about 100 candidates: npm publish times for 14 agent CLIs and SDKs (Claude Code, Claude Agent SDK, Copilot CLI, Codex, Gemini CLI, Qwen Code, OpenClaw, skills, Letta Code, Kilo Code, opencode, Hermes Agent, pi, Auggie), changelogs, release pages and commit logs for Claude Code, Copilot CLI, Codex, Gemini CLI, Qwen Code, OpenClaw, Hermes Agent, google/skills, anthropics/claude-plugins-official and github/awesome-copilot, and six web searches. Apart from Hermes Agent 1.0, the searches turned up no dated SKILL.md news. Skipped as already covered: Claude Code 2.1.346 and Agent SDK 0.3.346 (no newer release), Copilot CLI 1.0.125, OpenClaw 2026.12.9, security-guidance 2.0.25 and champion-kit 0.5.1, the 11 December google/skills commits (ac9c0d9, 28e9c53, 479529b, d89f143, 7717eaa, 16ffb6b), the Agent Skills donation to the Agentic AI Foundation, and the Agensi marketplace. Seen but not featured: Codex 0.177.4 (one cherry-picked fix for composer predictions), OpenClaw 2026.12.10 (model and provider fixes only), Gemini CLI 0.75.0 nightlies (#30722 recognises symlinked agent Markdown files, #30731 fixes turns ended by hooks), Auggie 1.3.0 prereleases, and the Databricks Marketplace skills listing (undated). Items 2–5 are from 11–12 December. Hermes Agent 1.0.0 is from 8 December, with patch releases through 12 December. Firecrawl was skipped as instructed (web search only).
 
 ## 2026-Dec-12
 - **Claude Code 2.1.346 stops skills from hijacking built-in commands, and reports when a forked skill runs out of turns** — Claude Code 2.1.346 (npm 11 Dec 18:45 UTC, latest; Agent SDK 0.3.346 18:48): built-in command no longer runs same-name skill from / menu; context: fork skills report maxTurns hit / general-purpose fallback; cp/sed reads in skill/agent/command/--plugin-dir folders no prompt; claude -p exit 1 when skill/custom command can't build prompt; claude mcp get redacts secrets; auto mode checks edits to hook scripts; plugin uninstall warns on leftover secrets; sandbox.allowNewRepositories (macOS); OTEL_LOG_SYSTEM_PROMPTS; AGENTS.md after /cd fix. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-12.html)
