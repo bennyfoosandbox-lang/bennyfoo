@@ -2,10 +2,56 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-12
-run_count: 135
-digest_count: 135
+last_run: 2026-12-13
+run_count: 136
+digest_count: 136
 entries:
+  - fingerprint: alibaba-enterprise-ai-business-unit-dingtalk-qwen-office-qoder-lingyang-dec2026
+    title: "Alibaba folds DingTalk, its office agents, Qoder and Lingyang into one Enterprise AI unit"
+    first_seen: 2026-12-13
+    digest: using-ai-for-business-productivity-2026-Dec-13.html
+    urls:
+      - https://scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams
+      - https://www.yicaiglobal.com/news/alibaba-sets-up-enterprise-ai-bu-with-34-year-old-dingtalk-ceo-as-lead
+      - https://www.digitaltoday.co.kr/en/view/137314/alibaba-overhauls-enterprise-ai-division-by-merging-collaboration-software-and-developer-tools
+      - https://www.aichatdaily.com/ai-business/alibaba-merges-dingtalk-qwen-office-qoder-into-new
+  - fingerprint: concept-18m-seed-a16z-operator-agent-whole-jobs-brain-co-150m-series-b-1b-dec2026
+    title: "Investors put $168M behind agents that do whole jobs: Concept’s $18M seed and Brain Co.’s $150M Series B"
+    first_seen: 2026-12-13
+    digest: using-ai-for-business-productivity-2026-Dec-13.html
+    urls:
+      - https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers
+      - https://dealroom.co/news/180039-concept-raises-18m-seed-from-a16z-to-build-company-aligned-ai-agents/
+      - https://ibtimes.co.uk/concept-18-million-ai-agents-digital-coworkers-1837736
+      - https://coverager.com/brain-co-raises-150-million-at-a-1-billion-valuation/
+      - https://dealroom.co/news/180078-brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents/
+      - https://fourweekmba.com/ai-brain-co-raises-150m-at-1b-5x-its-2025-series-a-round/
+  - fingerprint: netskope-skylight-agent-action-control-endpoint-local-agents-claude-desktop-copilot-dec2026
+    title: "Netskope adds a kill switch for AI agents running on employees’ laptops"
+    first_seen: 2026-12-13
+    digest: using-ai-for-business-productivity-2026-Dec-13.html
+    urls:
+      - https://helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control
+      - https://itbrief.com.au/story/netskope-launches-control-to-block-risky-ai-agent-actions
+      - https://cxotoday.com/media-coverage/netskope-announces-skylight-agent-action-control-for-endpoint-to-control-ai-agents-running-locally-on-devices/
+      - https://itdigest.com/information-communications-technology/cybersecurity/netskope-expands-skylight-agent-action-control-to-govern-local-ai-agents-on-endpoints/
+  - fingerprint: dataiku-harris-enterprise-ai-success-report-2026-57pct-productivity-62pct-roi-credibility-dec2026
+    title: "Dataiku survey: 57% see measurable productivity gains, but 62% fear the real ROI numbers"
+    first_seen: 2026-12-13
+    digest: using-ai-for-business-productivity-2026-Dec-13.html
+    urls:
+      - https://www.dataiku.com/company/news/dataiku-enterprise-ai-success-report-2026
+      - https://techintelpro.com/news/ai/enterprise-ai/dataiku-report-91-say-industry-specific-ai-will-be-required
+      - https://www.webull.com/news/16052747675108352
+  - fingerprint: vitality-rand-ai-anxiety-27-8-lost-productive-days-9206-workers-dec2026
+    title: "Workers most worried about AI lose almost six extra weeks of productive time a year, Vitality finds"
+    first_seen: 2026-12-13
+    digest: using-ai-for-business-productivity-2026-Dec-13.html
+    urls:
+      - https://www.vitality.co.uk/media/workers-most-anxious-about-ai-lose-extra-five-weeks-of-productive-work/
+      - https://www.vitality.co.uk/business/global-health-productivity-index/
+      - https://www.resultsense.com/news/2026-12-10-vitality-ai-anxiety-productive-days-lost/
+      - https://wisevoter.com/world/2026/12/09/ai-concern-lost-productive-days-vitality
   - fingerprint: openai-gpt-6-3-astra-chatgpt-codex-3x-business-usage-24h-persistent-dec2026
     title: "OpenAI ships GPT-6.3 Astra to Business and Enterprise with triple the usage and a 24-hour “Persistent” mode"
     first_seen: 2026-12-12
@@ -5731,6 +5777,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-13
+- **Alibaba folds DingTalk, its office agents, Qoder and Lingyang into one Enterprise AI unit** — 9 Dec: new Enterprise AI BU inside Alibaba Token Hub merges DingTalk, Qwen Office/QwenWork agents, Qoder coding tool and Lingyang data platform; led by DingTalk CEO Chen Yusen; effective date unspecified. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-13.html)
+- **Investors put $168M behind agents that do whole jobs: Concept’s $18M seed and Brain Co.’s $150M Series B** — 8 Dec: Concept exits stealth with $18M a16z-led seed, Operator agent onboarded like a hire (Mecka, Backblaze; self-reported results). Brain Co. $150M Series B at $1B led by Kleiner Perkins (Bezos Expeditions, Uncork), agents for insurers, banks, real estate, governments; ~5x its $30M Series A. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-13.html)
+- **Netskope adds a kill switch for AI agents running on employees’ laptops** — 10 Dec: Skylight Agent Action Control extended to endpoints (Claude Desktop, Microsoft Copilot, ChatGPT Desktop); classifies each action before execution, logs, human-in-the-loop justification, blocks; Endpoint AI Discovery inventories local agents/MCP servers/browser AI extensions (GA); action control in private preview / due by quarter end. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-13.html)
+- **Dataiku survey: 57% see measurable productivity gains, but 62% fear the real ROI numbers** — 7 Dec: Harris Poll for Dataiku, 3,151 AI decision-makers, 9 countries, 6 industries (fieldwork 9–23 Sep). 63% say AI beat expectations, 57% measurable productivity gains; up to 36% cannot measure AI contribution; 62% fear true ROI would hurt credibility; 36% full real-time agent observability; 91–93% industry fit over model size; 92% raising spend in 2027. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-13.html)
+- **Workers most worried about AI lose almost six extra weeks of productive time a year, Vitality finds** — 8 Dec: Vitality / RAND Europe Global Health and Productivity Index, 9,206 workers in five countries (2,009 UK); highest AI-concern group loses extra 27.8 productive days/yr (index: 27.6, 13% of workers); association not causation; 42% of UK workers say AI tools already make them more productive. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-13.html)
 
 ## 2026-Dec-12
 - **OpenAI ships GPT-6.3 Astra to Business and Enterprise with triple the usage and a 24-hour “Persistent” mode** — OpenAI launched GPT-6.3 Astra on 11 December as the new flagship in ChatGPT and Codex, rolling out to Plus, Pro, Business, Edu and Enterprise users and in the API as gpt-6.3-astra. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-12.html)
