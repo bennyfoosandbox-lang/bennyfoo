@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-12
-run_count: 124
-digest_count: 121
+last_run: 2026-12-13
+run_count: 125
+digest_count: 122
 entries:
   - fingerprint: us-ed-ocr-ai-screens-civil-rights-complaints-kaizen-kaiva-107m-dec2026
     title: "The US Education Department will use AI to screen school civil-rights complaints"
@@ -4657,12 +4657,61 @@ entries:
       - https://thenextweb.com/news/microsoft-claude-default-uk-copilot-9-december
       - https://www.channelinsider.com/ai/news-microsoft-claude-uk-copilot-default-december-9-emea/
       - https://mlq.ai/news/microsoft-will-switch-on-anthropics-claude-by-default-for-uk-copilot-tenants-on-dec-9-unless-admins-opt-out/
+  - fingerprint: nycps-ai-feedback-survey-results-cognitive-development-top-concern-6491-dec2026
+    title: "New York City’s school AI survey: two in three respondents rank harm to thinking as the top risk"
+    first_seen: 2026-12-13
+    digest: ai-impact-on-education-2026-Dec-13.html
+    urls:
+      - https://www.govtech.com/education/k-12/nycps-survey-finds-concern-about-cognitive-offloading-with-ai
+      - https://www.yahoo.com/news/us/articles/nyc-parents-teachers-worried-students-202800725.html
+      - https://www.schools.nyc.gov/school-life/school-environment/artificial-intelligence-public-feedback-survey
+  - fingerprint: oxford-oriel-william-wood-students-sign-no-ai-contract-dec2026
+    title: "An Oxford tutor has his students sign a contract promising not to use AI at all"
+    first_seen: 2026-12-13
+    digest: ai-impact-on-education-2026-Dec-13.html
+    urls:
+      - https://www.yahoo.com/news/world/articles/oxford-students-sign-pledge-not-090000002.html
+      - https://www.newsminimalist.com/articles/oxford-theology-professor-bans-student-ai-use-d047c70f
+      - https://www.newsbreak.com/news/5065621148280-oxford-students-sign-pledge-not-to-use-ai
+  - fingerprint: suffield-ct-high-school-students-petition-opt-out-ai-assignments-dec2026
+    title: "Connecticut high-schoolers ask their school board for the right to refuse AI assignments"
+    first_seen: 2026-12-13
+    digest: ai-impact-on-education-2026-Dec-13.html
+    urls:
+      - https://www.govtech.com/education/k-12/connecticut-students-petition-school-board-for-ai-exemption
+      - https://bytewire.news/suffield-high-students-petition-board-for-right-to-opt-out-of-ai-assignments/
+      - https://www.change.org/decision-makers/dustin-rose-suffield-school-board
+  - fingerprint: codeai-2026-state-of-digital-fluency-65pct-high-schools-ai-cs-7pct-enroll-dec2026
+    title: "CodeAI: 65% of US high schools now offer computer science or AI, but only 7% of students take it"
+    first_seen: 2026-12-13
+    digest: ai-impact-on-education-2026-Dec-13.html
+    urls:
+      - https://www.edweek.org/technology/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12
+      - https://dailyaibrief.com/news/us-high-schools-ai-computer-science-courses-low-enrolment-codeai-H2qzfwYT
+      - https://www.aboutchromebooks.com/more-high-schools-offer-ai-and-computer-science-courses-but-only-7-of-students-enroll/
+      - https://wisevoter.com/world/us/al/2026/12/02/alabama-ranks-second-ai-computer-science-education
+  - fingerprint: sfusd-disables-google-ai-overviews-ai-mode-student-chromebooks-dec2026
+    title: "San Francisco Unified switches off Google’s AI Overviews and AI Mode on student Chromebooks"
+    first_seen: 2026-12-13
+    digest: ai-impact-on-education-2026-Dec-13.html
+    urls:
+      - https://www.aboutchromebooks.com/san-francisco-schools-block-googles-ai-tools-on-student-chromebooks/
+      - https://gsmglobalnews.com/article/d20261205-sub10288-sfusdgoogle1.html
+      - https://aiinsight.live/articles/2026-12-06-san-francisco-schools-block-google-ai-on-student-chromebooks/
+      - https://www.almanacnews.com/education/2026/12/08/as-google-pushes-ai-into-classrooms-local-districts-weigh-their-options/
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-13 (5 items; item 2 from 12 Dec, items 1, 3, 4 from 10–11 Dec, item 5 from 2–4 Dec 7-day fallback)
+- **New York City’s school AI survey: two in three respondents rank harm to thinking as the top risk** — NYCPS publishes results of its AI public feedback survey (open 25 Mar–8 May 2026, 6,491 responses): 65.2% name cognitive development as top concern (parents 76%, community 83%); 42.5% want grade-band guidance; students' top worry is mental health/well-being (52%), AI doing their thinking second; Chancellor Samuels calls it an 'inflection point'; reported ~10 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-13.html)
+- **An Oxford tutor has his students sign a contract promising not to use AI at all** — Prof William Wood (Oriel College, Oxford) has his six undergraduates sign a printed contract not to use AI 'at all, in any way' in 2026–27: covers essay drafting, summarising readings, explaining lecture notes, translation, AI word suggestions; students 'remarkably willing'; individual tutor rule, not university policy (Oxford offers ChatGPT Edu to all); follows OfS fine warning; student campaigners drafting no-AI pledge for tutors; reported 12 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-13.html)
+- **Connecticut high-schoolers ask their school board for the right to refuse AI assignments** — Suffield High School (CT) students petition board of education for right to opt out of AI-required assignments ('We're not asking for a total ban' — P.K. Moser); Jack Ryan proposes syllabus opt-out form, links rise to statewide personal-finance course; Supt Matthew Dunbar: teachers not required to use AI, few assignments need it; student-teacher-admin committee guidelines due Jan/Feb; Change.org ~200 signatures; ~10 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-13.html)
+- **CodeAI: 65% of US high schools now offer computer science or AI, but only 7% of students take it** — CodeAI (ex-Code.org) 2026 State of Digital Fluency report (EdWeek, Lauraine Langreo, 11 Dec): 65% of US high schools offer CS or AI course (60% prior two years, 47% in 2019–20); 7% of HS students enroll (six-year high; CEO Karim Meghji's goal 25%); broader course definition (web design, cybersecurity, robotics, AI, data science); suburban/large schools ahead; Arkansas 87.2, Alabama 71.8, South Carolina 27.5% enrollment. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-13.html)
+- **San Francisco Unified switches off Google’s AI Overviews and AI Mode on student Chromebooks** — SFUSD updates web filters to disable Google AI Overviews and AI Mode on student district Chromebooks (school and home) while keeping traditional search; staff notified 2 Dec, SF Chronicle reported 4 Dec; standalone chatbots (ChatGPT, Claude) cut in Oct, Gemini never enabled for students; cites privacy, accuracy, supervision; Menlo Park City SD similar; joins NYC and LAUSD; reports differ on Gemini scope; personal devices unaffected. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-13.html)
 
 ## 2026-Dec-12 (5 items; item 1 from 11 Dec, items 2, 3, 5 from 10–11 Dec, item 4 from ~6 Dec)
 - **The US Education Department will use AI to screen school civil-rights complaints** — NPR (11 Dec): after deep staff cuts, ED OCR pays ~$107M to two contractors — Kaizen Laboratories ($5M one-year no-bid) uses AI to triage complaints and recommend which merit investigation/urgency; Kaiva Tech up to $102.5M over 5 yrs; OCR down to ~291 staff; ED says humans make final decisions; screening criteria unpublished; NWLC critics. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-12.html)
