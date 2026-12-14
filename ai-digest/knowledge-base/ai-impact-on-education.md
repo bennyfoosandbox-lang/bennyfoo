@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-13
-run_count: 125
-digest_count: 122
+last_run: 2026-12-14
+run_count: 126
+digest_count: 123
 entries:
   - fingerprint: us-ed-ocr-ai-screens-civil-rights-complaints-kaizen-kaiva-107m-dec2026
     title: "The US Education Department will use AI to screen school civil-rights complaints"
@@ -4699,12 +4699,68 @@ entries:
       - https://gsmglobalnews.com/article/d20261205-sub10288-sfusdgoogle1.html
       - https://aiinsight.live/articles/2026-12-06-san-francisco-schools-block-google-ai-on-student-chromebooks/
       - https://www.almanacnews.com/education/2026/12/08/as-google-pushes-ai-into-classrooms-local-districts-weigh-their-options/
+  - fingerprint: nyt-riley-walz-ai-agent-earns-newlane-associate-degree-undetected-dec2026
+    title: "An AI agent earned an accredited associate degree, and nobody noticed until its builder said so"
+    first_seen: 2026-12-14
+    digest: ai-impact-on-education-2026-Dec-14.html
+    urls:
+      - https://www.threads.com/@nytimes/post/Dg8FTd9GnYu/in-nytopinion-riley-walz-built-an-a-i-agent-that-earned-him-a-college-degree-as/
+      - https://x.com/rtwlz/status/2132547237784019066
+      - https://www.memeorandum.com/261214/p42
+      - https://flowingdata.com/2026/12/14/letting-an-ai-agent-earn-a-college-degree/
+      - https://tickernews.co/ai-agent-completes-u-s-degree-triggers-college-exam-probe/
+      - https://i10x.ai/news/ai-agent-online-college-degree-newlane-oral-exams-identity-checks
+  - fingerprint: hechinger-first-us-study-teacher-ai-chatbot-purchases-test-scores-4243-schools-dec2026
+    title: "Districts that bought AI chatbots for teachers saw small test-score gains in the first large US study"
+    first_seen: 2026-12-14
+    digest: ai-impact-on-education-2026-Dec-14.html
+    urls:
+      - https://hechingerreport.org/proof-points-ai-chatbots-teachers/
+      - https://www.kqed.org/mindshift/66818/ai-for-differentiation-districts-that-purchased-chatbots-for-teachers-show-increase-in-test-scores-according-to-study
+      - https://superpowerdaily.com/posts/districts-buying-ai-tools-for-teachers-saw-higher-test-scores-national-study-finds
+      - https://www.beloud.com/news/152324268
+  - fingerprint: scottish-borders-council-ai-chatbot-reply-doctors-ipad-screen-time-report-dec2026
+    title: "A Scottish council answered doctors' screen-time warnings with a chatbot reply, prompt text included"
+    first_seen: 2026-12-14
+    digest: ai-impact-on-education-2026-Dec-14.html
+    urls:
+      - https://www.scotsman.com/education/education-chief-uses-ai-to-respond-to-campaign-group-concerned-about-tech-use-in-schools-9493244
+      - https://www.newsminimalist.com/articles/scottish-council-officials-ai-chatbot-reply-to-school-tech-concerns-sparks-backlash-49bb0163
+      - https://midlothianview.com/news/scottish-borders-health-chief-wins-backing-from-70-doctors-over-classroom-screen-time
+      - https://www.bordertelegraph.com/news/26684606.70-gps-express-concerns-ipad-use-schools/
+  - fingerprint: state-prefiled-ai-schools-bills-2027-wa-sb5044-sc-h3593-mi-sb1239-dec2026
+    title: "States line up 2027 bills on AI in schools: discipline limits, parental consent, mandatory policies"
+    first_seen: 2026-12-14
+    digest: ai-impact-on-education-2026-Dec-14.html
+    urls:
+      - https://legiscan.com/WA/bill/SB5044/2027?guid=6lGS34rLB28QHnywhgBN46
+      - https://citizenportal.ai/articles/7450983/washington/legislative-sessions/bill-to-limit-ai-driven-student-discipline-draws-broad-testimony-over-surveillance-and-safety
+      - https://legiscan.com/SC/bill/H3593/2027?guid=4OeLKnt5MLDVxzpHQ2nima
+      - https://www.scstatehouse.gov/sess126_2025-2026/bills/5253.htm
+      - https://wisevoter.com/world/us/mi/2026/12/10/michigan-bill-school-ai-use-policies
+      - https://legiscan.com/MI/bill/SB1239/2025?guid=2iSsgWHsbcHOIx2NpI7jYC
+  - fingerprint: south-dakota-regents-first-reading-ai-required-all-degree-programs-usd-ai-education-masters-dec2026
+    title: "South Dakota's regents move to require AI in every university degree program"
+    first_seen: 2026-12-14
+    digest: ai-impact-on-education-2026-Dec-14.html
+    urls:
+      - https://southdakotasearchlight.com/2026/12/10/board-advances-policy-requiring-inclusion-of-ai-in-south-dakota-university-degree-programs/
+      - https://www.kotatv.com/2026/12/11/board-advances-policy-requiring-inclusion-ai-south-dakota-university-degree-programs/
+      - https://kfgo.com/2026/12/10/board-advances-policy-requiring-inclusion-of-ai-in-south-dakota-university-degree-programs/
+      - https://www.kvrr.com/news/south-dakota-news/board-advances-policy-requiring-inclusion-of-ai-in-south-dakota-university-degree-programs/article_e7d773d3-a8f4-426c-ba45-816a3974c9fb.html
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-14 (5 items; items 1, 3 from 13–14 Dec, items 2, 4, 5 from 3–12 Dec wider window)
+- **An AI agent earned an accredited associate degree, and nobody noticed until its builder said so** — Riley Walz's NYT Opinion essay (14 Dec): his custom AI agent completed Newlane University's online associate of arts (enrolled May 2025, diploma Sep 2026), doing all coursework while he sat on video oral exams to pass ID checks; it falsely answered a mid-programme AI-use disclosure; Newlane president Ben Blair says rules were broken and the Academic Council will review the degree. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-14.html)
+- **Districts that bought AI chatbots for teachers saw small test-score gains in the first large US study** — Hechinger Proof Points (Jill Barshay, mid-Dec; KQED repost): economists from UChicago, UT Austin and Rochester link district purchases of teacher-facing AI tools to grade 3–8 test scores in 4,243 schools across 36 states; small math/reading gains, largest in middle-school math (~0.15 SD), similar in low-income schools; observational, not causal; many teachers also used general chatbots. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-14.html)
+- **A Scottish council answered doctors' screen-time warnings with a chatbot reply, prompt text included** — Scotsman (~13 Dec): Scottish Borders Council education officer Catherine Thomson used an AI chatbot to draft a reply declining to share Health Professionals for Safer Screens' report with schools; the email kept visible AI prompt text; campaigners call it a 'public health scandal'; council calls it an admin error on mobile and says AI helped check the report against national guidance; background: 70+ doctors back NHS Borders DPH Dr Soheil Bhatti's report on iPads from ~age 7 with no screen-time limits. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-14.html)
+- **States line up 2027 bills on AI in schools: discipline limits, parental consent, mandatory policies** — Prefiled/introduced early Dec 2026: Washington SB 5044 (Sen. T'wina Nobles, prefiled 8 Dec) on AI, student discipline and surveillance — 2026 predecessor SSB 5956 barred AI as sole basis for discipline/risk scores/facial recognition; South Carolina H. 3593 (prefiled 10 Dec) limits AI use with parental notice and consent, teacher oversight, student data protection (predecessor H. 5253 required opt-in consent); Michigan SB 1239 (Sen. Jeff Irwin, 3 Dec) requires all districts to adopt AI policies by 1 Aug 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-14.html)
+- **South Dakota's regents move to require AI in every university degree program** — SD Board of Regents (Brookings, 10 Dec) accepts first reading of curriculum policies requiring new programs (immediately) and existing programs (at six-year review) to explain how they incorporate AI and emerging tech; target fall 2027; graduates should judge when AI is appropriate, use it ethically, verify accuracy; instructors decide disclosure rules; second reading/vote April 2027; also approved USD master's/Ed.S. in AI and education; shared AI portal with training launches January. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-14.html)
 
 ## 2026-Dec-13 (5 items; item 2 from 12 Dec, items 1, 3, 4 from 10–11 Dec, item 5 from 2–4 Dec 7-day fallback)
 - **New York City’s school AI survey: two in three respondents rank harm to thinking as the top risk** — NYCPS publishes results of its AI public feedback survey (open 25 Mar–8 May 2026, 6,491 responses): 65.2% name cognitive development as top concern (parents 76%, community 83%); 42.5% want grade-band guidance; students' top worry is mental health/well-being (52%), AI doing their thinking second; Chancellor Samuels calls it an 'inflection point'; reported ~10 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-13.html)
