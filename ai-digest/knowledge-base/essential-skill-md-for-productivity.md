@@ -2,10 +2,55 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-13
-run_count: 130
-digest_count: 130
+last_run: 2026-12-14
+run_count: 131
+digest_count: 131
 entries:
+  - fingerprint: cloudsmith-ai-skills-registry-claude-plugin-marketplace-block-by-version-dec12
+    title: "Cloudsmith's AI Skills Registry treats SKILL.md skills and Claude plugins as governed, versioned packages"
+    first_seen: 2026-12-14
+    digest: essential-skill-md-for-productivity-2026-Dec-14.html
+    urls:
+      - https://infoq.com/news/2026/12/cloudsmith-ai-skill-registry
+      - https://futurumgroup.com/insights/cloudsmith-brings-governed-control-to-the-agent-skills-supply-chain/
+      - https://wisevoter.com/world/2026/12/12/cloudsmith-ai-skills-registry-agent-governance
+      - https://www.qovery.com/blog/agent-skills-registry-vs-runtime-controls-production-kubernetes
+  - fingerprint: linux-7-5-agents-directory-skill-md-kernel-skills-pull-request-torvalds-dec11-12
+    title: "Linux 7.5 pull request would put SKILL.md agent skills inside the kernel tree"
+    first_seen: 2026-12-14
+    digest: essential-skill-md-for-productivity-2026-Dec-14.html
+    urls:
+      - https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5
+      - https://www.phoronix.com/news/Linux-AI-Agent-Skills-Ready
+      - https://fosswire.org/news/linux-kernel-75-to-include-in-tree-documentation-for-ai-agen
+      - https://theoutpost.ai/news-story/linux-kernel-ai-agent-skills-are-ready-for-linus-torvalds-to-review-34208/
+  - fingerprint: custom-gpts-retired-dec11-migrate-to-chatgpt-plugins-instructions-knowledge-carry-over
+    title: "Custom GPTs are now retired; instructions and knowledge files move into ChatGPT plugins, actions don't"
+    first_seen: 2026-12-14
+    digest: essential-skill-md-for-productivity-2026-Dec-14.html
+    urls:
+      - https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq
+      - https://help.openai.com/en/articles/8554407-gpts-in-chatgpt
+      - https://www.notebookcheck.net/ChatGPT-custom-GPTs-shut-down-on-December-11-How-to-migrate-yours.1469902.0.html
+      - https://textexpander.com/blog/custom-gpt-retirement
+  - fingerprint: gemini-in-chrome-automatic-skill-selection-reference-files-create-skill-from-chat-100-active-dec10
+    title: "Gemini in Chrome now picks skills automatically, accepts reference files and builds skills from chat"
+    first_seen: 2026-12-14
+    digest: essential-skill-md-for-productivity-2026-Dec-14.html
+    urls:
+      - https://developer.chrome.com/blog/skills-in-gemini-in-chrome
+      - https://www.techrepublic.com/article/news-gemini-chrome-automatic-skills-update/
+      - https://www.unite.ai/gemini-in-chrome-rolls-out-chat-creation-and-automatic-skill-selection/
+      - https://support.google.com/chrome/answer/16988996?hl=en&co=GENIE.Platform%3DDesktop
+  - fingerprint: interoperable-context-group-openai-microsoft-nvidia-notion-portable-skills-plugins-dec7
+    title: "OpenAI, Microsoft, Nvidia and Notion pledge 'Interoperable Context' so skills and plugins move between agents"
+    first_seen: 2026-12-14
+    digest: essential-skill-md-for-productivity-2026-Dec-14.html
+    urls:
+      - https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/
+      - https://aimagazine.com/artificial-intelligence-ai/articles/microsoft-nvidia-openai-interoperable-ai-agents
+      - https://www.i-scoop.eu/interoperable-context/
+      - https://i10x.ai/news/interoperable-context-openai-microsoft-nvidia-notion-agent-memories
   - fingerprint: hermes-agent-1-0-olympus-hermes-market-mcp-untrusted-approval-unattended-no-push-main-v1-0-3-dec8-12
     title: "Hermes Agent reaches 1.0, turning its skills and plugins hub into Hermes Market and requiring approval for untrusted MCP servers"
     first_seen: 2026-12-13
@@ -4450,6 +4495,15 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-14
+- **Cloudsmith's AI Skills Registry treats SKILL.md skills and Claude plugins as governed, versioned packages** — Artifact registry for skills and Claude plugins with per-version blocking, pull logs and a Claude Code marketplace endpoint. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-14.html)
+- **Linux 7.5 pull request would put SKILL.md agent skills inside the kernel tree** — Sasha Levin's agents/ tree (Fixes: tags, stable tags, commit messages, KUnit tests) heads to Torvalds; placement disputed. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-14.html)
+- **Custom GPTs are now retired; instructions and knowledge files move into ChatGPT plugins, actions don't** — Standard retirement took effect 11 Dec; Enterprise/FedRAMP deferrals to Feb 2027; custom actions must be rebuilt (often as MCP). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-14.html)
+- **Gemini in Chrome now picks skills automatically, accepts reference files and builds skills from chat** — One skill per request, chosen from name + description; up to 100 active skills; no script files; admin must enable for managed accounts. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-14.html)
+- **OpenAI, Microsoft, Nvidia and Notion pledge 'Interoperable Context' so skills and plugins move between agents** — Builds on MCP, AGENTS.md, Agent Skills and Agent Plugins; memory/chat history can stay private; Anthropic not a member. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-14.html)
+
+Note: Firecrawl skipped by instruction; direct fetches blocked by network policy. ~100 candidates from ~25 web searches; window widened 24h → 7d (2 items in 24h). 9 already-known candidates skipped (Notion Skills API, JFrog registry, OWASP AST10, M365 Copilot Chat skills MC1493223, Codex 0.175/0.177 lacked skills detail, etc.).
 
 ## 2026-Dec-13
 - **Hermes Agent reaches 1.0, turning its skills and plugins hub into Hermes Market and requiring approval for untrusted MCP servers** — Hermes Agent v1.0.0 Olympus (8 Dec) + v1.0.1-1.0.3 (to 12 Dec, v1.0.3 ~372 PRs): ~5,345 PRs since v0.23.0, plugin catalog 1,051->2,918, Verified 9->20; Plugins & skills catalog renamed Hermes Market (background installs); third-party skill source named at install; subagents read skills index from prompt cache; /mcp picker, backoff, trust: untrusted needs approval; unattended turns cannot merge/release/push main; hooks on_session_open, post_curator_run; plugin capability consent (v1.0.1). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-13.html)
