@@ -2,10 +2,54 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-13
-run_count: 136
-digest_count: 136
+last_run: 2026-12-14
+run_count: 137
+digest_count: 137
 entries:
+  - fingerprint: workday-barclays-flat-headcount-years-17-agents-claude-code-singapore-payroll-2-weeks-dec2026
+    title: "Workday plans to grow for years with a flat headcount, and says Claude Code built a payroll product in two weeks"
+    first_seen: 2026-12-14
+    digest: using-ai-for-business-productivity-2026-Dec-14.html
+    urls:
+      - https://finance.yahoo.com/technology/ai/articles/workday-plans-flat-headcount-years-191235627.html
+      - https://www.tradingview.com/news/tradingview:6500b5bc630d8:0-key-facts-workday-expands-ai-pricing-flat-headcount-faster-payroll/
+      - https://ca.investing.com/news/stock-market-news/workday-at-barclays-tech-conference-ai-push-reshapes-growth-model-93CH-5007623
+      - https://marketbeat.com/instant-alerts/event-workday-plans-flat-headcount-for-years-as-it-bets-on-ai-agents-and-global-payroll-2026-12-10/?amp=
+  - fingerprint: intuit-anthropic-quickbooks-in-claude-ga-accountant-suite-plugin-beta-dec2026
+    title: "QuickBooks lands inside Claude, letting small businesses run bookkeeping from a chat window"
+    first_seen: 2026-12-14
+    digest: using-ai-for-business-productivity-2026-Dec-14.html
+    urls:
+      - https://claude.com/blog/intuit-quickbooks-in-claude
+      - https://www.accountingtoday.com/news/intuit-touts-quickbooks-for-claude-testing-accountant-suite-plugin
+      - https://smallbiztrends.com/intuit-brings-quickbooks-accounting-directly-into-claude/
+      - https://unite.ai/anthropic-launches-quickbooks-bookkeeping-plugin-for-claude
+      - https://www.firmofthefuture.com/product-update/intuit-accountant-suite-claude-quickbooks/
+  - fingerprint: group-ib-heist-on-autopilot-ai-agent-54-hours-15-6m-records-54-financial-orgs-dec2026
+    title: "Group-IB: an AI agent spent 54 hours inside a financial firm, and AI-run intrusions hit 54 financial organisations"
+    first_seen: 2026-12-14
+    digest: using-ai-for-business-productivity-2026-Dec-14.html
+    urls:
+      - https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/
+      - https://cybersecuritynews.com/ai-agent-breach-financial-firms
+      - https://thecybersecguru.com/news/ai-agent-54-hour-intrusion-15-million-financial-records/
+      - https://brandefense.io/security-news/ai-agents-financial-intrusions-group-ib
+  - fingerprint: quo-front-office-ai-adoption-report-ai-phone-agent-4-4-to-19-3pct-home-services-dec2026
+    title: "AI receptionists are spreading fast among small firms: Quo’s phone data shows adoption more than quadrupled in a year"
+    first_seen: 2026-12-14
+    digest: using-ai-for-business-productivity-2026-Dec-14.html
+    urls:
+      - https://www.unite.ai/home-services-lead-in-ai-receptionist-adoption-quo-report/
+      - https://techedgeai.com/small-business-ai-phone-adoption-nearly-quintuples/
+      - https://finance.yahoo.com/small-business/articles/smallest-businesses-winning-ai-adoption-160000945.html
+  - fingerprint: hancom-agentic-os-beta-human-approval-irreversible-actions-nomadian-us-beta-dec2026
+    title: "Hancom opens its Agentic OS beta, putting a human sign-off on every irreversible action"
+    first_seen: 2026-12-14
+    digest: using-ai-for-business-productivity-2026-Dec-14.html
+    urls:
+      - https://en.fnnews.com/news/202612081005445739
+      - https://www.digitaltoday.co.kr/en/view/136205/hancom-launches-agentic-os-beta-expands-poc-from-public-to-private-firms
+      - https://www.selfemployed.com/news/hancom-nomadian-ai-workforce-solo-founders-2026/
   - fingerprint: alibaba-enterprise-ai-business-unit-dingtalk-qwen-office-qoder-lingyang-dec2026
     title: "Alibaba folds DingTalk, its office agents, Qoder and Lingyang into one Enterprise AI unit"
     first_seen: 2026-12-13
@@ -5777,6 +5821,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-14
+- **Workday plans to grow for years with a flat headcount, and says Claude Code built a payroll product in two weeks** — 10 Dec, Barclays tech conference: Bhusri says headcount roughly flat for several years while growing; 17 in-house agents + 4–5 acquired; agents >half of new ARR last quarter; Claude Code built Singapore payroll in ~2 weeks vs 9-month estimate; eight new payroll offerings. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-14.html)
+- **QuickBooks lands inside Claude, letting small businesses run bookkeeping from a chat window** — 8 Dec: QuickBooks in Claude GA for US users on any Claude plan via Claude Marketplace (read/write ledger, categorise, reconcile, bills, invoice reminders, approval on every change); Intuit Accountant Suite plugin in US beta for multi-client firms. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-14.html)
+- **Group-IB: an AI agent spent 54 hours inside a financial firm, and AI-run intrusions hit 54 financial organisations** — 10 Dec: Group-IB ‘Heist on Autopilot’ — recovered logs show AI agent 54h inside unnamed financial firm, 2,000+ attack templates, ~400 scripts, 15.6M records reached (exfiltration unconfirmed); AI-driven intrusions reached 54 financial orgs Aug–early Dec vs 1 in H1; confirmed compromise at 6 banks, 9 payment firms. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-14.html)
+- **AI receptionists are spreading fast among small firms: Quo’s phone data shows adoption more than quadrupled in a year** — ~10 Dec: Quo 2026 Front Office AI Adoption Report — AI phone agent enabled by 19.3% of paying SMB customers (Oct 2026) vs 4.4% (Oct 2025); home services >1 in 4; one-seat accounts: agent answers >1/3 of after-hours calls vs ~1/8 at 11+ seats; ~13% of all incoming calls Jul–Oct. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-14.html)
+- **Hancom opens its Agentic OS beta, putting a human sign-off on every irreversible action** — 8 Dec: Hancom Agentic OS beta — agents connect to groupware/e-approval/ERP/email/DBs; human approval for irreversible actions; admin-set permissions; full audit log; SaaS or on-prem; PoCs moving from public sector to private firms; Nomadian US beta due late Dec. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-14.html)
 
 ## 2026-Dec-13
 - **Alibaba folds DingTalk, its office agents, Qoder and Lingyang into one Enterprise AI unit** — 9 Dec: new Enterprise AI BU inside Alibaba Token Hub merges DingTalk, Qwen Office/QwenWork agents, Qoder coding tool and Lingyang data platform; led by DingTalk CEO Chen Yusen; effective date unspecified. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-13.html)
