@@ -2,10 +2,55 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-14
-run_count: 137
-digest_count: 137
+last_run: 2026-12-15
+run_count: 138
+digest_count: 138
 entries:
+  - fingerprint: bloom-atlas-agents-94pct-endpoints-half-shell-commands-approvals-off-dec2026
+    title: "Agents now type most of the commands on work laptops, and one session in five runs with approvals switched off"
+    first_seen: 2026-12-15
+    digest: using-ai-for-business-productivity-2026-Dec-15.html
+    urls:
+      - https://thenextweb.com/news/bloom-atlas-report-ai-agents-enterprise-endpoints
+      - https://www.scworld.com/brief/artificial-intelligence-agents-now-dominate-enterprise-endpoint-activity
+      - https://wisevoter.com/world/2026/12/14/bloom-report-ai-agents-enterprise-endpoints
+      - https://www.siliconreport.com/ai-agents-run-over-half-of-enterprise-shell-commands-bloom-finds
+  - fingerprint: eu-quality-jobs-act-human-must-decide-dismissals-algorithmic-management-dec2026
+    title: "The EU’s Quality Jobs Act, due today, would stop AI from firing workers on its own"
+    first_seen: 2026-12-15
+    digest: using-ai-for-business-productivity-2026-Dec-15.html
+    urls:
+      - https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html
+      - https://www.techtimes.co.uk/eu-ai-rules-firing-brain-monitoring-employee-surveillance-1811041
+      - https://aiweekly.co/alerts/eus-mnzatu-warns-firms-not-to-hand-hr-to-ai-ahead-of-dec-15-act
+      - https://www.briefs.co/news/eu-draft-would-require-human-sign-off-on-terminations-instea/
+  - fingerprint: microsoft-copilot-code-ga-mc1587361-phased-rollout-mid-dec-2026
+    title: "Microsoft’s Copilot Code reaches general availability, letting any licensed employee build internal apps"
+    first_seen: 2026-12-15
+    digest: using-ai-for-business-productivity-2026-Dec-15.html
+    urls:
+      - https://mc.merill.net/message/MC1587361
+      - https://m365admin.handsontek.net/microsoft-copilot-code-now-rolling/
+      - https://learn.microsoft.com/en-us/copilot/code/code-admin
+      - https://www.microsoft.com/en-us/copilot/features/code
+  - fingerprint: implan-ai-entry-level-159k-fewer-hires-11bn-gdp-goldman-tracker-208k-dec2026
+    title: "New estimates on AI and jobs: Implan says missing entry-level jobs cost the US economy $11 billion a year"
+    first_seen: 2026-12-15
+    digest: using-ai-for-business-productivity-2026-Dec-15.html
+    urls:
+      - https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/
+      - https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html
+      - https://finance.yahoo.com/economy/articles/ai-linked-decline-entry-level-114001365.html
+      - https://finance.yahoo.com/economy/policy/articles/goldman-crunches-layoff-math-208-210804094.html
+      - https://www.ibtimes.co.uk/goldman-sachs-tracks-208000-announced-ai-layoffs-against-319000-data-centre-construction-jobs-1836832
+  - fingerprint: white-circle-60m-formal-35m-agent-supervision-access-control-funding-dec2026
+    title: "Investors put $95 million into software that watches what AI agents do: White Circle and Formal"
+    first_seen: 2026-12-15
+    digest: using-ai-for-business-productivity-2026-Dec-15.html
+    urls:
+      - https://finance.yahoo.com/technology/ai/articles/white-circle-raises-60-million-120000719.html
+      - https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html
+      - https://www.thecodew.com/2026/12/startup-funding-watch-december-9.html
   - fingerprint: workday-barclays-flat-headcount-years-17-agents-claude-code-singapore-payroll-2-weeks-dec2026
     title: "Workday plans to grow for years with a flat headcount, and says Claude Code built a payroll product in two weeks"
     first_seen: 2026-12-14
@@ -5821,6 +5866,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-15
+- **Agents now type most of the commands on work laptops, and one session in five runs with approvals switched off** — 14 Dec: Bloom Security ‘Atlas’ report, 10k+ endpoints — 94% run ≥1 agent; agents issue >half of shell commands; 1 in 5 sessions with prompts off (~1 in 3 non-technical staff); 14% reached prod K8s/cloud; 85% have skills/MCP/plugins; 59% cleartext creds under personal accounts. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-15.html)
+- **The EU’s Quality Jobs Act, due today, would stop AI from firing workers on its own** — Due 15 Dec (leaked draft): terminations must be decided by a human, not algorithmic management; extends to hiring, reviews, sanctions; workers can contest AI reviews; unions can request audits; monitoring limits; brain-data ban undecided (Mînzatu). Watch for final text. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-15.html)
+- **Microsoft’s Copilot Code reaches general availability, letting any licensed employee build internal apps** — 10 Dec MC1587361: Copilot Code GA beyond Frontier; standard release phased from mid-Dec, deferred mid-Jan 2027; no separate SKU — needs M365 Copilot licence + Copilot Credits policy covering Code; new admin execution-location/sandbox controls. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-15.html)
+- **New estimates on AI and jobs: Implan says missing entry-level jobs cost the US economy $11 billion a year** — 10 Dec Implan (CBS/CNBC): 159k fewer 22–24 hires in AI-exposed sectors since ChatGPT → ~80k extra jobs lost, ~$11.1B/yr GDP; plus Goldman AI Adoption Tracker (1 Dec): 208k AI-attributed layoffs May 2023–Oct 2026 vs ~319k data-centre construction jobs; ~1,200 in Oct. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-15.html)
+- **Investors put $95 million into software that watches what AI agents do: White Circle and Formal** — 8 Dec: White Circle (Paris) $60M Series A led by DST Global Partners at ~$500M valuation — real-time agent supervision; Formal $35M Series A led by a16z (Thrive, YC) — governs agent access to enterprise data. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-15.html)
 
 ## 2026-Dec-14
 - **Workday plans to grow for years with a flat headcount, and says Claude Code built a payroll product in two weeks** — 10 Dec, Barclays tech conference: Bhusri says headcount roughly flat for several years while growing; 17 in-house agents + 4–5 acquired; agents >half of new ARR last quarter; Claude Code built Singapore payroll in ~2 weeks vs 9-month estimate; eight new payroll offerings. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-14.html)
