@@ -2,10 +2,48 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-14
-run_count: 131
-digest_count: 131
+last_run: 2026-12-15
+run_count: 132
+digest_count: 132
 entries:
+  - fingerprint: claude-code-2-1-347-mcp-skills-third-party-clouds-disabledirectmcpskills-dollar-n-one-digit-arguments-compaction-reloads-cut-skills-eval-builder-dec14
+    title: "Claude Code 2.1.347 lets admins turn on MCP-server skills on Bedrock, Vertex and Foundry and stops $20 in a skill being read as an argument"
+    first_seen: 2026-12-15
+    digest: essential-skill-md-for-productivity-2026-Dec-15.html
+    urls:
+      - https://code.claude.com/docs/en/changelog
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://github.com/anthropics/claude-code/issues/87109
+  - fingerprint: qwen-code-0-30-0-skills-listing-names-only-autofix-pr-scoped-per-hook-disable-circuit-breaker-hooks-command-agent-frontmatter-mcp-dec13
+    title: "Qwen Code 0.30.0 shows only skill names at startup and loads descriptions when they're needed"
+    first_seen: 2026-12-15
+    digest: essential-skill-md-for-productivity-2026-Dec-15.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0
+      - https://github.com/QwenLM/qwen-code/releases
+  - fingerprint: security-guidance-2-0-26-literal-file-names-fenced-diff-prompt-injection-scripts-tools-examples-reviewed-7372-7357-7373-dec14
+    title: "security-guidance 2.0.26 fences diffs off as data, so a planted comment can't steer the reviewer"
+    first_seen: 2026-12-15
+    digest: essential-skill-md-for-productivity-2026-Dec-15.html
+    urls:
+      - https://github.com/anthropics/claude-plugins-official/pull/7372
+      - https://github.com/anthropics/claude-plugins-official/pull/7357
+      - https://github.com/anthropics/claude-plugins-official/pull/7373
+  - fingerprint: google-skills-confirm-before-mutation-deletion-cloud-network-insights-2-0-4-networking-observability-1-1-1-bigquery-search-mig-healthcheck-dec13-14
+    title: "Google's cloud skills now have to ask before they change or delete anything"
+    first_seen: 2026-12-15
+    digest: essential-skill-md-for-productivity-2026-Dec-15.html
+    urls:
+      - https://github.com/google/skills/commit/65a3ab0
+      - https://github.com/google/skills/commits/main
+  - fingerprint: awesome-copilot-d2-erd-to-entities-7127-sap-fiori-delisted-v1-spec-7147-docs-sync-audit-fixes-dec14
+    title: "awesome-copilot adds a D2-diagram-to-EF-Core skill and drops a plugin that fails the v1.0 spec"
+    first_seen: 2026-12-15
+    digest: essential-skill-md-for-productivity-2026-Dec-15.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/7127
+      - https://github.com/github/awesome-copilot/pull/7147
+      - https://github.com/github/awesome-copilot/commits/main
   - fingerprint: cloudsmith-ai-skills-registry-claude-plugin-marketplace-block-by-version-dec12
     title: "Cloudsmith's AI Skills Registry treats SKILL.md skills and Claude plugins as governed, versioned packages"
     first_seen: 2026-12-14
@@ -4495,6 +4533,15 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-15
+- **Claude Code 2.1.347 lets admins turn on MCP-server skills on Bedrock, Vertex and Foundry and stops $20 in a skill being read as an argument** — MCP-server skills on 3P clouds behind disableDirectMcpSkills=false; $N now one digit ($ARGUMENTS[10]); compaction flags cut-short skills; /eval-builder tests REVIEW.md edits. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-15.html)
+- **Qwen Code 0.30.0 shows only skill names at startup and loads descriptions when they're needed** — skills.listing names-only by default with on-demand descriptions (#20187); /autofix-pr scoped to watching sessions; per-hook disable + circuit breaker; hooks command; per-agent MCP in frontmatter. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-15.html)
+- **security-guidance 2.0.26 fences diffs off as data, so a planted comment can't steer the reviewer** — #7372 passes file names literally and fences diff as data; #7357 stops dropping findings in scripts/tools/examples and ignores 'validated upstream' comments. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-15.html)
+- **Google's cloud skills now have to ask before they change or delete anything** — cloud-network-insights 2.0.4 requires explicit yes before deletion/mutation, --quiet only after confirm; networking-observability 1.1.0/1.1.1; new bigquery-search and compute-mig-healthcheck-troubleshooting skills. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-15.html)
+- **awesome-copilot adds a D2-diagram-to-EF-Core skill and drops a plugin that fails the v1.0 spec** — d2-erd-to-entities skill (D2 ERD → EF Core) #7127; sap-ux-fiori-tools delisted for failing Agent Plugins v1.0 MCP spec #7147; docs-sync-audit fixes. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-15.html)
+
+Note: Firecrawl skipped by instruction; GitHub REST API and adversa.ai blocked by network policy. ~95 candidates from ~20 web searches plus primary changelogs/release pages; all 5 items inside 24h window. 8 already-known candidates skipped (ClawHub agent templates, security-guidance 2.0.25, Qwen Code 0.29.10, google/skills 11 Dec commits, Claude Code 2.1.345/2.1.346, AAIF donation of Agent Skills, ESET/SkillSpector skill-security reports).
 
 ## 2026-Dec-14
 - **Cloudsmith's AI Skills Registry treats SKILL.md skills and Claude plugins as governed, versioned packages** — Artifact registry for skills and Claude plugins with per-version blocking, pull logs and a Claude Code marketplace endpoint. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-14.html)
