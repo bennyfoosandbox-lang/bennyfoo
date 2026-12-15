@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-14
-run_count: 126
-digest_count: 123
+last_run: 2026-12-15
+run_count: 127
+digest_count: 124
 entries:
   - fingerprint: us-ed-ocr-ai-screens-civil-rights-complaints-kaizen-kaiva-107m-dec2026
     title: "The US Education Department will use AI to screen school civil-rights complaints"
@@ -4748,12 +4748,63 @@ entries:
       - https://www.kotatv.com/2026/12/11/board-advances-policy-requiring-inclusion-ai-south-dakota-university-degree-programs/
       - https://kfgo.com/2026/12/10/board-advances-policy-requiring-inclusion-of-ai-in-south-dakota-university-degree-programs/
       - https://www.kvrr.com/news/south-dakota-news/board-advances-policy-requiring-inclusion-of-ai-in-south-dakota-university-degree-programs/article_e7d773d3-a8f4-426c-ba45-816a3974c9fb.html
+  - fingerprint: boston-chicago-block-google-ai-overviews-ai-mode-student-accounts-lightspeed-dec2026
+    title: "Update: Boston and Chicago switch off Google’s AI answers for students but keep Search"
+    first_seen: 2026-12-15
+    digest: ai-impact-on-education-2026-Dec-15.html
+    urls:
+      - https://www.bostonglobe.com/2026/12/15/metro/boston-public-schools-ai-tools-shut-off/
+      - https://www.wgbh.org/news/education-news/2026-12-15/boston-schools-to-block-ai-generated-answers-on-student-google-accounts
+      - https://www.universalhub.com/2026/bps-block-ai-school-based-google-apps-including-search
+      - https://chicago.suntimes.com/education/2026/12/15/cps-blocks-students-from-using-ai-features-in-google-search-but-workaround-may-be-temporary
+      - https://www.wbez.org/education/2026/12/15/cps-blocks-students-from-using-ai-features-in-google-search-but-workaround-may-be-temporary
+      - https://www.yahoo.com/news/us/articles/chicago-public-schools-blocks-google-150404986.html
+  - fingerprint: taiwan-moe-teacher-ai-guidelines-seven-principles-student-handbooks-dec2026
+    title: "Taiwan tells teachers that grading and parent messages can’t be handed entirely to AI"
+    first_seen: 2026-12-15
+    digest: ai-impact-on-education-2026-Dec-15.html
+    urls:
+      - https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869561
+      - https://news.ltn.com.tw/news/focus/breakingnews/5673898
+      - https://www.taipeitimes.com/News/taiwan/archives/2026/02/14/2003852314
+  - fingerprint: rutgers-aaup-aft-human-taught-courses-ai-contract-demand-bog-rally-dec2026
+    title: "Rutgers faculty union says the university won’t promise courses will stay human-taught"
+    first_seen: 2026-12-15
+    digest: ai-impact-on-education-2026-Dec-15.html
+    urls:
+      - https://www.commondreams.org/news/rutgers-ai
+      - https://www.yahoo.com/news/us/articles/one-americas-top-universities-refuses-182000318.html
+      - https://wisevoter.com/world/us/nj/new-brunswick/2026/12/14/rutgers-union-human-taught-courses-ai
+      - https://rutgersaaup.org/event/rally-outside-the-board-of-governors-meeting/
+  - fingerprint: education-international-unions-ai-research-58-unions-12pct-trained-40pct-no-bargaining-dec2026
+    title: "Global teachers’ federation: only 12% of surveyed teachers have had AI training"
+    first_seen: 2026-12-15
+    digest: ai-impact-on-education-2026-Dec-15.html
+    urls:
+      - https://www.ei-ie.org/en/item/33490:from-research-to-action-education-unions-strengthen-their-response-to-artificial-intelligence
+      - https://www.csee-etuce.org/en/item/7396:ai-in-edu-interim-survey-findings-on-collective-bargaining-how-are-education-unions-responding-to-ais-impact-on-educators-work-and-working-conditions
+      - https://www.tuc.org.uk/research-analysis/reports/lessons-education-unions-building-power-ai
+  - fingerprint: msoe-perner-2-1m-ai-fund-director-applied-ai-education-olga-imas-dec2026
+    title: "MSOE alumni gift of $2.1 million endows a permanent director of applied AI education"
+    first_seen: 2026-12-15
+    digest: ai-impact-on-education-2026-Dec-15.html
+    urls:
+      - https://www.yahoo.com/news/science/articles/msoe-announces-2-million-plus-223003734.html
+      - https://www.msoe.edu/about-msoe/news/details/dr-olga-imas-named-director-of-applied-ai-education-at-msoe/
+      - https://biztimes.com/msoe-names-first-director-of-applied-ai-education/
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-15 (5 items; items 1, 2, 5 from 15–16 Dec, item 3 from 14 Dec, item 4 from earlier Dec wider window; item 1 is an update)
+- **Update: Boston and Chicago switch off Google’s AI answers for students but keep Search** — Boston Public Schools emails families (15 Dec): from Thu 17 Dec, Google AI summaries/AI Mode off on all BPS student accounts on any device; Gemini disabled in Docs/Slides/Gmail, grades 7–12 keep standalone Gemini/Notebook; cites parent concern. CPS rolls out Lightspeed Systems filter blocking AI Overviews/AI Mode on Chromebooks, Chrome on iPads, student network (Windows/Mac early 2027); staff exempt; 'short-term fix'; Google says features too integrated to switch off; Google K-12 policy early 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-15.html)
+- **Taiwan tells teachers that grading and parent messages can’t be handed entirely to AI** — Taiwan MOE publishes teacher guidelines on responsible AI in teaching (Taipei Times 16 Dec): seven principles (student benefit, human judgement, teacher accountability, privacy, bias, security, transparency); assessments and parent communications need human confirmation; no sensitive student data (special needs, family background, grades) in AI; plus AI learning handbooks for elementary/junior/senior high; follows Sept guidance for principals/parents. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-15.html)
+- **Rutgers faculty union says the university won’t promise courses will stay human-taught** — Rutgers AAUP-AFT (5,000+ faculty, grad workers, postdocs; ~166 days without contract) demands all courses be taught by humans (April 2026 proposal); Rutgers 12 Nov letter: human instructors but university retains authority to select/implement/discontinue technology incl. AI; union says that allows AI-taught courses with human oversight; no current AI-taught classes; rally outside Board of Governors 16 Dec; coverage 14 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-15.html)
+- **Global teachers’ federation: only 12% of surveyed teachers have had AI training** — Education International research (58 unions, 34 countries; write-up after 8 Dec meeting, ~14 Dec): only 12% of surveyed teachers had AI training; most employers have/are developing AI guidelines but ~40% of unions report no collective bargaining on AI; calls for bargaining language and training; ETUCE survey similar. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-15.html)
+- **MSOE alumni gift of $2.1 million endows a permanent director of applied AI education** — MSOE announces (15 Dec) $2.1M pledge from alumnus Fred Perner ('67) and Jane Perner: AI support fund (course certification, computing, research) + endowed director of applied AI education; Olga Imas (leads rAIder Initiative since Jan 2025) named; separate earlier $2.5M PieperPower AI chair. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-15.html)
 
 ## 2026-Dec-14 (5 items; items 1, 3 from 13–14 Dec, items 2, 4, 5 from 3–12 Dec wider window)
 - **An AI agent earned an accredited associate degree, and nobody noticed until its builder said so** — Riley Walz's NYT Opinion essay (14 Dec): his custom AI agent completed Newlane University's online associate of arts (enrolled May 2025, diploma Sep 2026), doing all coursework while he sat on video oral exams to pass ID checks; it falsely answered a mid-programme AI-use disclosure; Newlane president Ben Blair says rules were broken and the Academic Council will review the degree. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-14.html)
