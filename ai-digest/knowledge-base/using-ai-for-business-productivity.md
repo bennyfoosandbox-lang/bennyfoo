@@ -2,10 +2,51 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-15
-run_count: 138
-digest_count: 138
+last_run: 2026-12-16
+run_count: 139
+digest_count: 139
 entries:
+  - fingerprint: anthropic-economic-index-undercurrents-productivity-not-pay-dec2026
+    title: "Anthropic’s Economic Index finds AI is lifting productivity in exposed industries, but not yet pay or jobs"
+    first_seen: 2026-12-16
+    digest: using-ai-for-business-productivity-2026-Dec-16.html
+    urls:
+      - https://www.anthropic.com/research/economic-index-december-2026-report
+      - https://www.fastcompany.com/91658550/ai-is-making-workers-more-productive-without-leading-to-higher-pay
+      - https://www.tokenpost.com/news/technology/75440
+      - https://www.tokenpost.com/news/technology/75469
+  - fingerprint: ceos-cut-jobs-fund-ai-gartner-54pct-sga-cuts-retraining-gap-dec2026
+    title: "Companies are cutting jobs to pay for AI, and Gartner warns it may undercut the returns"
+    first_seen: 2026-12-16
+    digest: using-ai-for-business-productivity-2026-Dec-16.html
+    urls:
+      - https://fortune.com/2026/12/15/ceos-ai-spending-retrain-or-replace-jobs/
+      - https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining
+      - https://www.cfodive.com/news/workforce-cuts-help-fund-cfos-ai-investments-gartner/875942/
+      - https://cpapracticeadvisor.com/2026/12/01/gartner-says-enterprises-risk-undermining-ai-returns-through-early-sga-cuts/194946
+  - fingerprint: all-purpose-180m-agent-swarms-nea-doppel-150m-agent-phishing-dec2026
+    title: "All Purpose raises $180 million to run teams of AI agents, and Doppel raises $150 million to protect them"
+    first_seen: 2026-12-16
+    digest: using-ai-for-business-productivity-2026-Dec-16.html
+    urls:
+      - https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/
+      - https://mlq.ai/news/all-purpose-raises-180-million-to-build-teams-of-ai-agents/
+      - https://ai.info/news/all-purpose-180-million-ai-agent-funding
+      - https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/
+  - fingerprint: creatio-ai-accelerator-agents-enterprise-software-implementation-dec2026
+    title: "Creatio launches AI Accelerator, a team of agents that does most of the work of rolling out business software"
+    first_seen: 2026-12-16
+    digest: using-ai-for-business-productivity-2026-Dec-16.html
+    urls:
+      - https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/
+      - https://www.creatio.com/page/winter-10x-release
+  - fingerprint: clutch-smb-2027-tech-budgets-59pct-ai-roi-82pct-dec2026
+    title: "Clutch: small businesses that got a return from AI are four times as likely to raise tech budgets in 2027"
+    first_seen: 2026-12-16
+    digest: using-ai-for-business-productivity-2026-Dec-16.html
+    urls:
+      - https://clutch.co/resources/ai-wins-bigger-tech-budgets
+      - https://financialcontent.com/article/bizwire-2026-12-15-clutch-report-ai-wins-push-59-of-small-businesses-to-raise-tech-budgets-in-2027
   - fingerprint: bloom-atlas-agents-94pct-endpoints-half-shell-commands-approvals-off-dec2026
     title: "Agents now type most of the commands on work laptops, and one session in five runs with approvals switched off"
     first_seen: 2026-12-15
@@ -5866,6 +5907,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-16
+- **Anthropic’s Economic Index finds AI is lifting productivity in exposed industries, but not yet pay or jobs** — 15 Dec: Anthropic Economic Index ‘Undercurrents’ — top-quartile AI-exposed industries’ annual productivity growth accelerated ~6pp more than others since 2025; AI adds ~0.3–1pp/yr to US labour productivity; unemployment and real pay gaps flat; junior employment down more in exposed jobs; ~70% of employees report big gains but 49% expect pay rise vs 78% of owners; correlational. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-16.html)
+- **Companies are cutting jobs to pay for AI, and Gartner warns it may undercut the returns** — 15 Dec Fortune: CEOs shrinking headcount to fund AI with weak retraining plans; Gartner (30 Nov, 150 finance execs, $250M+ revenue, fielded Aug): 54% will fund 2027 AI increases via SG&A headcount/cost cuts, 92% raise AI budgets (~15–16%), 47% overran 2026 AI budgets, 41% plan cuts vs 43% hiring; Gartner warns pre-baked savings backfire. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-16.html)
+- **All Purpose raises $180 million to run teams of AI agents, and Doppel raises $150 million to protect them** — 15 Dec: All Purpose $180M (NEA lead; Menlo, First Round, Sequoia; 3 tranches), WSJ-reported ~$1B+ valuation unconfirmed, founded Aug, no revenue; orchestrates multi-agent teams, model-agnostic, human-escalation flags. Same day Doppel $150M at $1.25B to protect people and AI agents from phishing/fraud. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-16.html)
+- **Creatio launches AI Accelerator, a team of agents that does most of the work of rolling out business software** — 15 Dec SiliconANGLE exclusive: Creatio AI Accelerator (winter release) — specialised agents translate business requirements into production apps across requirements, design, deployment and iteration with human guidance; vendor claims unverified, no pricing. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-16.html)
+- **Clutch: small businesses that got a return from AI are four times as likely to raise tech budgets in 2027** — 15 Dec (Business Wire; Clutch article 10 Dec): 455 US SMBs — 59% raise tech budgets in 2027, 34% by 20%+, ~5% cutting; 82% of firms with financial AI returns plan increases vs 19% of non-AI investors; Clutch is a vendor marketplace. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-16.html)
 
 ## 2026-Dec-15
 - **Agents now type most of the commands on work laptops, and one session in five runs with approvals switched off** — 14 Dec: Bloom Security ‘Atlas’ report, 10k+ endpoints — 94% run ≥1 agent; agents issue >half of shell commands; 1 in 5 sessions with prompts off (~1 in 3 non-technical staff); 14% reached prod K8s/cloud; 85% have skills/MCP/plugins; 59% cleartext creds under personal accounts. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-15.html)
