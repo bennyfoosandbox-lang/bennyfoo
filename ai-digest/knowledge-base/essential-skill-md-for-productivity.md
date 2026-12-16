@@ -2,10 +2,54 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-15
-run_count: 132
-digest_count: 132
+last_run: 2026-12-16
+run_count: 133
+digest_count: 133
 entries:
+  - fingerprint: codex-0-178-0-skill-catalog-grouped-by-plugin-budgeted-cloud-plugin-skills-skills-list-filter-hook-workspace-roots-dec15
+    title: "Codex 0.178.0 groups skills by plugin and lets Cloud threads use plugin and built-in skills"
+    first_seen: 2026-12-16
+    digest: essential-skill-md-for-productivity-2026-Dec-16.html
+    urls:
+      - https://github.com/openai/codex/releases/tag/rust-v0.178.0
+      - https://www.npmjs.com/package/@openai/codex/v/0.178.0
+  - fingerprint: qwen-code-0-30-1-0-30-2-portable-agent-plugins-1-1-hooks-skills-listing-full-again-extension-mcp-no-trust-once-hooks-dec15
+    title: "Qwen Code 0.30.2 runs portable hooks from the Agent Plugins 1.1 draft, and shows skill descriptions at startup again"
+    first_seen: 2026-12-16
+    digest: essential-skill-md-for-productivity-2026-Dec-16.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/blob/main/CHANGELOG.md
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2
+      - https://github.com/QwenLM/qwen-code/pull/20680
+      - https://github.com/QwenLM/qwen-code/pull/20731
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.30.3
+  - fingerprint: claude-code-2-1-348-marketplace-update-trash-unpushed-edits-auto-update-keeps-working-plugin-git-subdir-keychain-instructionsloaded-cd-userpromptsubmit-attachments-dec15
+    title: "Claude Code 2.1.348 stops marketplace updates from deleting your unpushed plugin edits"
+    first_seen: 2026-12-16
+    digest: essential-skill-md-for-productivity-2026-Dec-16.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.348
+      - https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk/v/0.3.348
+  - fingerprint: google-skills-cloud-monitoring-metric-anomaly-timesfm-graph-flow-gnn-assuredworkloads-remediation-ads-developer-knowledge-mcp-logo-validation-dec15
+    title: "Google adds three skills, including metric anomaly detection with TimesFM, and fixes an asset that failed plugin validation"
+    first_seen: 2026-12-16
+    digest: essential-skill-md-for-productivity-2026-Dec-16.html
+    urls:
+      - https://github.com/google/skills/commits/main
+      - https://github.com/google/skills/commit/ebacc18
+      - https://github.com/google/skills/commit/8fd3617
+      - https://github.com/google/skills/commit/1bf529f
+  - fingerprint: awesome-copilot-empty-plugin-intake-gate-7184-zabbix-ai-skills-copilot-log-player-internet-aesthetics-kendo-angular-gh-skills-builder-3-1-0-dec15-16
+    title: "awesome-copilot now refuses empty plugins and approves a batch of outside plugins and skills"
+    first_seen: 2026-12-16
+    digest: essential-skill-md-for-productivity-2026-Dec-16.html
+    urls:
+      - https://github.com/github/awesome-copilot/commits/main
+      - https://github.com/github/awesome-copilot/pull/7184
+      - https://github.com/github/awesome-copilot/commit/6a84cd4
+      - https://github.com/github/awesome-copilot/pull/7175
+      - https://github.com/github/awesome-copilot/pull/7169
   - fingerprint: claude-code-2-1-347-mcp-skills-third-party-clouds-disabledirectmcpskills-dollar-n-one-digit-arguments-compaction-reloads-cut-skills-eval-builder-dec14
     title: "Claude Code 2.1.347 lets admins turn on MCP-server skills on Bedrock, Vertex and Foundry and stops $20 in a skill being read as an argument"
     first_seen: 2026-12-15
@@ -4533,6 +4577,15 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+## 2026-Dec-16
+- **Codex 0.178.0 groups skills by plugin and lets Cloud threads use plugin and built-in skills** — Codex 0.178.0 (npm 15 Dec 22:24 UTC): skill catalog grouped by plugin with budgeted, per-model rendering; skills.list plugin filter; Cloud threads use plugin + built-in ChatGPT skills; hook inputs can include workspace roots; context before AGENTS.md. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-16.html)
+- **Qwen Code 0.30.2 runs portable hooks from the Agent Plugins 1.1 draft, and shows skill descriptions at startup again** — Qwen Code 0.30.1 + 0.30.2 (15 Dec; 0.30.3 npm 19:43 UTC): portable Agent Plugins 1.1-draft hooks #20680; skills.listing back to full by default #20731 (reverses 0.30.0); extension MCP can't auto-approve via trust #20574; once skill hooks removed after first run #20431; extension skillStates defaults #20467. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-16.html)
+- **Claude Code 2.1.348 stops marketplace updates from deleting your unpushed plugin edits** — Claude Code 2.1.348 (npm 15 Dec 17:10 UTC): marketplace updates move unpushed edits to ~/.claude/plugins/.trash; auto-updates keep a working plugin if the new one's npm deps fail; git-subdir private repos on macOS keychain; ~/.claude agents/commands survive slow reloads; InstructionsLoaded after /cd; UserPromptSubmit attachments. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-16.html)
+- **Google adds three skills, including metric anomaly detection with TimesFM, and fixes an asset that failed plugin validation** — google/skills 15 Dec (14 commits): new cloud-monitoring-metric-anomaly (TimesFM 2.5) ebacc18, graph-flow-gnn 8fd3617, assuredworkloads-violation-remediation 1bf529f; optional Developer Knowledge MCP in 2 Ads skills; oversized logo failing plugin validation replaced; .md doc links. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-16.html)
+- **awesome-copilot now refuses empty plugins and approves a batch of outside plugins and skills** — github/awesome-copilot 15-16 Dec: intake gate rejects plugins with no discoverable Copilot components (6a84cd4, #7184); external plugins zabbix-ai-skills #7175, copilot-log-player #7177, internet-aesthetics #7179, kendo-angular #7033, publora #7045, microkit #7044; gh-skills-builder 3.1.0 #7169; chromium tab-visibility skill #7174. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-16.html)
+
+Note: Scanned about 100 candidates: npm publish times for 9 agent CLIs and SDKs (Claude Code, Claude Agent SDK, Copilot CLI, Codex, Gemini CLI, Qwen Code, OpenClaw, skills, Letta Code), the changelogs, release pages and commit logs for those tools, plus google/skills, github/awesome-copilot and anthropics/claude-plugins-official, and four web searches, which turned up no dated SKILL.md news from the last day. Firecrawl was skipped as instructed. All 5 items fall within the 24-hour window. Other new items not in the top 5: security-guidance 2.0.27 (#7369, #7374, #7375), Copilot CLI 1.0.127 and 1.0.128 prereleases, Gemini CLI 0.74.0 (sandbox and web-search fixes only), and OpenClaw 2026.12.12 stable and 2026.12.15-beta.1 (keeps nested AGENTS.md files that startup hooks supply). Skipped as already covered: 5 items (Qwen Code 0.30.0, Claude Code 2.1.347, security-guidance 2.0.26, google/skills changes from 14 Dec, Copilot CLI 1.0.126, whose prereleases were covered on 13 Dec).
 
 ## 2026-Dec-15
 - **Claude Code 2.1.347 lets admins turn on MCP-server skills on Bedrock, Vertex and Foundry and stops $20 in a skill being read as an argument** — MCP-server skills on 3P clouds behind disableDirectMcpSkills=false; $N now one digit ($ARGUMENTS[10]); compaction flags cut-short skills; /eval-builder tests REVIEW.md edits. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-15.html)
