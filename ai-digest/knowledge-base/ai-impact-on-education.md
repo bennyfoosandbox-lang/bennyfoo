@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-15
-run_count: 127
-digest_count: 124
+last_run: 2026-12-16
+run_count: 128
+digest_count: 125
 entries:
   - fingerprint: us-ed-ocr-ai-screens-civil-rights-complaints-kaizen-kaiva-107m-dec2026
     title: "The US Education Department will use AI to screen school civil-rights complaints"
@@ -4792,12 +4792,61 @@ entries:
       - https://www.yahoo.com/news/science/articles/msoe-announces-2-million-plus-223003734.html
       - https://www.msoe.edu/about-msoe/news/details/dr-olga-imas-named-director-of-applied-ai-education-at-msoe/
       - https://biztimes.com/msoe-names-first-director-of-applied-ai-education/
+  - fingerprint: google-ftc-1b-coppa-gemini-settlement-schools-ai-free-web-search-mode-dec2026
+    title: "Google pays $1 billion to the FTC and gives schools an AI-free version of Search"
+    first_seen: 2026-12-16
+    digest: ai-impact-on-education-2026-Dec-16.html
+    urls:
+      - https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
+      - https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/
+      - https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/
+      - https://aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools
+      - https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/
+      - https://www.claimsjournal.com/news/national/2026/12/16/341890.htm
+  - fingerprint: suny-trustees-ai-policy-no-ai-grading-live-component-online-courses-human-misconduct-review-dec2026
+    title: "SUNY bans AI grading and requires a live element in every online course"
+    first_seen: 2026-12-16
+    digest: ai-impact-on-education-2026-Dec-16.html
+    urls:
+      - https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era
+      - https://www.timesunion.com/education/article/suny-board-trustees-passed-new-policy-ai-22582881.php
+      - https://cbs6albany.com/news/local/suny-trustees-approve-new-ai-policy-focusing-on-transparency-regulation-of-use
+      - https://www.yahoo.com/news/us/articles/suny-wants-harder-students-skate-132128098.html
+  - fingerprint: cimore-what-teachers-want-from-ai-survey-1064-teachers-42pct-human-only-dec2026
+    title: "Even heavy AI users among teachers want people, not AI, talking to students and parents"
+    first_seen: 2026-12-16
+    digest: ai-impact-on-education-2026-Dec-16.html
+    urls:
+      - https://www.prnewswire.com/news-releases/even-k-12-ai-power-users-draw-a-hard-line-on-students-and-parents-new-cimore-study-finds-302962884.html
+      - https://uk.advfn.com/stock-market/share-news/Even-K-12-AI-Power-Users-Draw-a-Hard-Line-on-Stude/99878442
+  - fingerprint: malaysia-mohe-excessive-ai-replacing-thinking-academic-misconduct-assessment-redesign-dec2026
+    title: "Malaysia’s higher-education ministry: letting AI do your thinking can count as misconduct"
+    first_seen: 2026-12-16
+    digest: ai-impact-on-education-2026-Dec-16.html
+    urls:
+      - https://www.malaymail.com/news/malaysia/2026/12/04/too-much-ai-too-little-thinking-higher-education-ministry-says-that-could-be-academic-misconduct/245910
+      - https://malaymail.com/news/malaysia/2026/12/04/can-students-defend-their-own-work-higher-education-ministry-encourages-malaysian-universities-to-rethink-assessments-in-age-of-ai/245849
+  - fingerprint: microsoft-copilot-study-learn-preselected-higher-ed-students-mc1579695-k12-lock-dec2026
+    title: "Microsoft makes its tutoring mode the starting point in Copilot for university students"
+    first_seen: 2026-12-16
+    digest: ai-impact-on-education-2026-Dec-16.html
+    urls:
+      - https://mc.merill.net/message/MC1579695
+      - https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011
+      - https://support.microsoft.com/en-us/education/study-learn-agent
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-16 (5 items; items 1, 2 from 15–16 Dec, items 3–5 from 3–10 Dec 7–14 day fallback; item 1 is an update to the Google AI-search school dispute)
+- **Google pays $1 billion to the FTC and gives schools an AI-free version of Search** — Google–FTC proposed $1B COPPA settlement (16 Dec): FTC alleged Gemini rolled out to under-13s without parental consent; largest COPPA settlement (vs TikTok $400M, YouTube $170M); must delete children's Gemini data collected without consent; K-12 admins and parents can switch to 'web search mode' (no AI Overviews, AI Mode or Lens; keeps Web/Images/Videos/News/Books) in coming months; parents can turn off Gemini; reverses Google's Nov stance that schools disabling AI lose Search; NYC chancellor calls it a victory, LAUSD reviewing. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-16.html)
+- **SUNY bans AI grading and requires a live element in every online course** — SUNY Board of Trustees (15 Dec) adopts stricter systemwide AI rules (some reports: proposal subject to 45-day comment): syllabi must state AI rules (faculty may ban); faculty must disclose AI use in curriculum/assessment; no AI grading, feedback or recommendations; misconduct decided by human review and evidence, not detectors alone; every online course needs at least one synchronous or in-person element; campuses must build non-AI assessments (orals, in-person problem-solving, AI-free writing); no AI for individual mental health diagnosis/treatment; builds on April 2026 policy requiring campus AI policies by 31 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-16.html)
+- **Even heavy AI users among teachers want people, not AI, talking to students and parents** — Cimore (independent nonprofit) 'What Teachers Want From AI' survey (10 Dec): 1,064 US K-12 teachers rating 19 core duties; 65% use AI at least weekly but prefer human-only for 42% of task ratings; <1 in 10 want AI leading student conversations, parent outreach or classroom management; favoured AI draft + human review for modifying lessons (46%), writing tests (45%), IEP drafts (38%); 51% avoid AI to keep human connection vs 4% job-loss fear; teachers with school AI policies save 26% more time weekly. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-16.html)
+- **Malaysia’s higher-education ministry: letting AI do your thinking can count as misconduct** — Malaysia MOHE written parliamentary replies (3 Dec, Malay Mail 4 Dec): no ban on ChatGPT-type tools, but excessive AI use that replaces students' effort, understanding and thinking, or submitting AI work as own, may be academic misconduct under institutional rules; universities must set policies on permitted use, acknowledgement and sanctions; urges redesigned assessments testing process, critical thinking, and whether students can defend their own work; builds on 2024 GenAI guidelines. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-16.html)
+- **Microsoft makes its tutoring mode the starting point in Copilot for university students** — Microsoft Message Center MC1579695 (4 Dec): Study and Learn agent preselected by default when higher-ed students open Microsoft 365 Copilot Chat; rollout from late Nov, completing ~mid-Dec; higher-ed students can dismiss it; separate tenant-wide admin setting 'Pre-select and lock Copilot to only use Study and Learn' removes standard Copilot Chat/other agents (on by default for K-12, off by default for higher ed, no group targeting yet). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-16.html)
 
 ## 2026-Dec-15 (5 items; items 1, 2, 5 from 15–16 Dec, item 3 from 14 Dec, item 4 from earlier Dec wider window; item 1 is an update)
 - **Update: Boston and Chicago switch off Google’s AI answers for students but keep Search** — Boston Public Schools emails families (15 Dec): from Thu 17 Dec, Google AI summaries/AI Mode off on all BPS student accounts on any device; Gemini disabled in Docs/Slides/Gmail, grades 7–12 keep standalone Gemini/Notebook; cites parent concern. CPS rolls out Lightspeed Systems filter blocking AI Overviews/AI Mode on Chromebooks, Chrome on iPads, student network (Windows/Mac early 2027); staff exempt; 'short-term fix'; Google says features too integrated to switch off; Google K-12 policy early 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-15.html)
