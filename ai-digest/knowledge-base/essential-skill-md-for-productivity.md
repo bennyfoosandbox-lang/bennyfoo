@@ -2,10 +2,51 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-16
-run_count: 133
-digest_count: 133
+last_run: 2026-12-17
+run_count: 134
+digest_count: 134
 entries:
+  - fingerprint: claude-code-2-1-349-claude-platform-builtin-plugin-mcp-event-subscriptions-context-fork-skill-output-additionaldirectories-skills-plugin-test-validate-dec16
+    title: "Claude Code 2.1.349 bundles a Claude Platform docs plugin and fixes how forked skills and extra-directory skills load"
+    first_seen: 2026-12-17
+    digest: essential-skill-md-for-productivity-2026-Dec-17.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.349
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.351
+  - fingerprint: copilot-cli-1-0-128-agent-plugins-1-1-portable-hooks-skills-mcp-profiles-remote-host-policies-1-0-129-copilot-skills-dir-team-plugin-first-prompt-dec16
+    title: "Copilot CLI 1.0.128 ships Agent Plugins 1.1 support as stable, and 1.0.129 reads project skills from .copilot/skills"
+    first_seen: 2026-12-17
+    digest: essential-skill-md-for-productivity-2026-Dec-17.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://github.com/github/copilot-cli/releases
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.128
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.129-1
+  - fingerprint: cel-expr-skills-0-5-0-cel-optimize-z3-verifier-celpolicy-format-protodb-five-skills-dec16
+    title: "Google's CEL Skills 0.5.0 adds an SMT-verified optimization skill for policy expressions"
+    first_seen: 2026-12-17
+    digest: essential-skill-md-for-productivity-2026-Dec-17.html
+    urls:
+      - https://github.com/cel-expr/skills/releases
+      - https://github.com/cel-expr/skills
+  - fingerprint: qwen-code-0-30-5-sessionstart-hooks-install-skills-same-session-title-posttooluse-updatedtooloutput-llmcontent-0-30-3-permissiondenied-retry-dec17
+    title: "Qwen Code 0.30.5 lets SessionStart hooks install skills that work in the same session, and rewrite tool output for the model"
+    first_seen: 2026-12-17
+    digest: essential-skill-md-for-productivity-2026-Dec-17.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.30.5
+      - https://github.com/QwenLM/qwen-code/blob/main/CHANGELOG.md
+  - fingerprint: google-skills-iam-helper-code-aware-access-0-1-0-cloud-run-basics-1-2-0-gke-capacity-triage-1-1-0-apigee-under-500-lines-rapid-bucket-routing-dec16
+    title: "google/skills ships 13 updates on 16 Dec, including a new IAM code-aware-access skill and Cloud Run Basics 1.2.0"
+    first_seen: 2026-12-17
+    digest: essential-skill-md-for-productivity-2026-Dec-17.html
+    urls:
+      - https://github.com/google/skills/commits/main
+      - https://github.com/google/skills/commit/f5bd281
+      - https://github.com/google/skills/commit/e71e88e
+      - https://github.com/google/skills/commit/47cacca
   - fingerprint: codex-0-178-0-skill-catalog-grouped-by-plugin-budgeted-cloud-plugin-skills-skills-list-filter-hook-workspace-roots-dec15
     title: "Codex 0.178.0 groups skills by plugin and lets Cloud threads use plugin and built-in skills"
     first_seen: 2026-12-16
@@ -4577,6 +4618,14 @@ entries:
 # Knowledge Base — Essential SKILL.md Skills for Improving Productivity
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
+
+
+## 2026-Dec-17
+- **Claude Code 2.1.349 bundles a Claude Platform docs plugin and fixes how forked skills and extra-directory skills load** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-17.html)
+- **Copilot CLI 1.0.128 ships Agent Plugins 1.1 support as stable, and 1.0.129 reads project skills from .copilot/skills** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-17.html)
+- **Google's CEL Skills 0.5.0 adds an SMT-verified optimization skill for policy expressions** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-17.html)
+- **Qwen Code 0.30.5 lets SessionStart hooks install skills that work in the same session, and rewrite tool output for the model** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-17.html)
+- **google/skills ships 13 updates on 16 Dec, including a new IAM code-aware-access skill and Cloud Run Basics 1.2.0** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-17.html)
 
 ## 2026-Dec-16
 - **Codex 0.178.0 groups skills by plugin and lets Cloud threads use plugin and built-in skills** — Codex 0.178.0 (npm 15 Dec 22:24 UTC): skill catalog grouped by plugin with budgeted, per-model rendering; skills.list plugin filter; Cloud threads use plugin + built-in ChatGPT skills; hook inputs can include workspace roots; context before AGENTS.md. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-16.html)
