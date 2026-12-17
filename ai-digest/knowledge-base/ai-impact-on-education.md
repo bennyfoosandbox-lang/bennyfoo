@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-16
-run_count: 128
-digest_count: 125
+last_run: 2026-12-17
+run_count: 129
+digest_count: 126
 entries:
   - fingerprint: us-ed-ocr-ai-screens-civil-rights-complaints-kaizen-kaiva-107m-dec2026
     title: "The US Education Department will use AI to screen school civil-rights complaints"
@@ -4834,12 +4834,66 @@ entries:
       - https://mc.merill.net/message/MC1579695
       - https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011
       - https://support.microsoft.com/en-us/education/study-learn-agent
+  - fingerprint: korea-moe-draft-ai-ethics-principles-education-2026-disclosure-nine-principles-dec2026
+    title: "South Korea drafts new AI ethics rules for education that would have students and teachers disclose AI use"
+    first_seen: 2026-12-17
+    digest: ai-impact-on-education-2026-Dec-17.html
+    urls:
+      - https://en.sedaily.com/society/2026/12/16/students-must-disclose-ai-use-in-schoolwork-under-new
+      - https://www.ajupress.com/view/20261216171821196
+      - https://en.nocutnews.co.kr/news/6622642
+      - https://news.jkn.co.kr/editions/english/post/1170195
+  - fingerprint: teamlease-digivarsity-ai-ready-educator-report-3420-faculty-83pct-use-4-9pct-assessment-dec2026
+    title: "India’s college teachers have taken up AI on their own, but only about 5% of institutions have changed how they assess"
+    first_seen: 2026-12-17
+    digest: ai-impact-on-education-2026-Dec-17.html
+    urls:
+      - https://www.tribuneindia.com/news/science-technology/71-9-of-educators-learn-ai-skills-independently-just-6-1-receive-institutional-training-report
+      - https://www.businesstoday.in/technology/artificial-intelligence/story/ai-is-changing-how-students-learn-but-are-indias-colleges-rethinking-how-they-assess-them-573900-2026-12-17
+      - https://theprint.in/india/education/edtech-survey-73-educators-use-ai-for-lectures-but-indias-higher-edu-assessment-system-far-from-ai-ready/3129329/
+      - https://news.careers360.com/college-university-teachers-ai-skills-71-9-pc-self-learning-6-1-pc-get-institutional-training-teamlease-edtech-report
+      - https://www.prabhatkhabar.com/education/college-teachers-ai-use-survey-2026-83-percent-teachers-using-ai
+  - fingerprint: ap-ai-changing-college-campus-life-office-hours-isolation-mental-health-dec2026
+    title: "On US campuses, AI is replacing office hours and study groups, and colleges are worried about loneliness"
+    first_seen: 2026-12-17
+    digest: ai-impact-on-education-2026-Dec-17.html
+    urls:
+      - https://abcnews.com/Technology/wireStory/ai-changing-life-college-campuses-adding-concerns-student-138965127
+      - https://www.bostonglobe.com/2026/12/17/business/ai-changing-life-college-campuses/
+      - https://www.usnews.com/news/best-states/wisconsin/articles/2026-12-16/ai-is-changing-life-on-college-campuses-adding-to-concerns-about-student-mental-health
+      - https://www.asahp.org/asahp-newswire/2026/12/17/what-students-say-about-ai-and-academic-support
+      - https://www.insidehighered.com/news/student-success/academic-life/2026/12/03/state-college-student-experience
+  - fingerprint: nyu-research-alliance-nyc-exploring-equity-ai-fellowship-120-teachers-30pct-students-unsure-dec2026
+    title: "NYC trained 120 teachers to teach AI literacy, and about 30% of their students still can’t judge whether an AI tool is safe"
+    first_seen: 2026-12-17
+    digest: ai-impact-on-education-2026-Dec-17.html
+    urls:
+      - https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/
+      - https://www.efinstitute.org/2026/12/nyc-rolls-out-ai-literacy-classes-amid-student-tool-use/
+      - https://steinhardt.nyu.edu/research-alliance/exploring-equity-ai-evaluating-professional-learning-critical-ai-pedagogy
+  - fingerprint: korea-moe-four-high-tech-cheating-cases-early-admissions-yonsei-hanyang-uos-hanyang-indictment-dec2026
+    title: "Korea confirms four smart-glasses and hidden-camera cheating cases in university entrance exams, and the Hanyang suspect is indicted"
+    first_seen: 2026-12-17
+    digest: ai-impact-on-education-2026-Dec-17.html
+    urls:
+      - https://en.sedaily.com/society/2026/12/14/ai-cheating-spreads-to-university-exams-four-cases-found-at
+      - https://en.nocutnews.co.kr/news/6621403
+      - https://www.ajupress.com/view/20261214171200849
+      - https://en.sedaily.com/society/2026/12/17/student-indicted-for-using-ai-to-cheat-on-hanyang-essay-exam
+      - https://en.sedaily.com/society/2026/12/18/student-charged-over-ai-cheating-failed-earlier
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-17 (5 items; items 1, 2, 4 from 16–17 Dec, item 3 from 15–17 Dec AP syndication, item 5 from 14–17 Dec and is an update to the Hanyang AI-cheating case; Firecrawl skipped)
+- **South Korea drafts new AI ethics rules for education that would have students and teachers disclose AI use** — Korea Ministry of Education draft 'AI Ethics Principles for Education (2026)' (16 Dec): 3 core values, 9 principles (human agency, privacy, rights protection, fairness, inclusiveness, accountability, safety, reliability, transparency); disclose fact/extent of AI use in assignments, teaching materials, research; teachers pre-announce allowed uses; no per-use logging; voluntary, early childhood to lifelong learning; updates 2022 principles for generative/agentic/physical AI; finalise before March 2027 term. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-17.html)
+- **India’s college teachers have taken up AI on their own, but only about 5% of institutions have changed how they assess** — TeamLease EdTech + Digivarsity 'The AI-Ready Educator' (17 Dec): 3,420 faculty/staff at public, aided and private Indian HEIs; 83.3% use AI regularly in teaching; 91.2% use it to make teaching/learning materials; 71.9% learned AI by self-study vs 6.1% via institution-led training; only 4.9% report institution-wide assessment redesign; ~29% say no assessment changes at all; subtitle: individual adoption outpacing institutional readiness. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-17.html)
+- **On US campuses, AI is replacing office hours and study groups, and colleges are worried about loneliness** — AP (Heather Hollingsworth, ~15–17 Dec, widely syndicated): students/faculty see AI cutting in-person contact; student Yero Diamanka stopped going to office hours, uses chatbot for flashcards/practice tests; MIT student Joshua Woren says classmates study alone and pranks have faded; MIT and Stanford research links chatbots to loneliness; colleges consider renewed focus on residential life; Hofstra AI task force + undergrad AI certificate. Corroborated by Inside Higher Ed Student Voice (5,000+ undergrads): 30% rely less on professors/tutors, 34% more efficient, 33% more confident, 25% change writing to avoid detector flags. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-17.html)
+- **NYC trained 120 teachers to teach AI literacy, and about 30% of their students still can’t judge whether an AI tool is safe** — NYU Steinhardt Research Alliance for NYC Schools evaluation (Chalkbeat, 17 Dec) of NYCPS 'Exploring Equity in AI' Fellowship: 120+ teachers, ~60 hours over 8 months on AI mechanics and social/ethical/political implications; after year 1 of a 2-year program nearly all teachers more confident; ~30% of surveyed students still lacked confidence assessing AI tool safety; 82% of students worried about AI's environmental impact; director Cheri Fancsali: students may need more than 90 minutes of instruction; city Technology in Schools Coalition omitted classroom teachers. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-17.html)
+- **Korea confirms four smart-glasses and hidden-camera cheating cases in university entrance exams, and the Hanyang suspect is indicted** — Korea MOE (14 Dec): 4 confirmed high-tech cheating cases in university-run 2027 early-admissions exams — 3 smart glasses, 1 ultra-small camera; 2 at University of Seoul, 1 Yonsei, 1 Hanyang; more may follow; emergency team set up 20 Nov with KCUE and 46 universities; results deadline 18 Dec; separate police probes into 4 CSAT cases. Follow-up (~17 Dec): prosecutors indict 28-year-old over generative AI + micro camera at Hanyang essay exam; earlier Sungkyunkwan attempt reportedly failed (near-blank sheet). Update to korea-tax-exam-ai-cheat-warrant-rejected-hanyang… (Dec 3). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-17.html)
 
 ## 2026-Dec-16 (5 items; items 1, 2 from 15–16 Dec, items 3–5 from 3–10 Dec 7–14 day fallback; item 1 is an update to the Google AI-search school dispute)
 - **Google pays $1 billion to the FTC and gives schools an AI-free version of Search** — Google–FTC proposed $1B COPPA settlement (16 Dec): FTC alleged Gemini rolled out to under-13s without parental consent; largest COPPA settlement (vs TikTok $400M, YouTube $170M); must delete children's Gemini data collected without consent; K-12 admins and parents can switch to 'web search mode' (no AI Overviews, AI Mode or Lens; keeps Web/Images/Videos/News/Books) in coming months; parents can turn off Gemini; reverses Google's Nov stance that schools disabling AI lose Search; NYC chancellor calls it a victory, LAUSD reviewing. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-16.html)
