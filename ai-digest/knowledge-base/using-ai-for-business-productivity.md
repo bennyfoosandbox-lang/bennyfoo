@@ -2,10 +2,57 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-16
-run_count: 139
-digest_count: 139
+last_run: 2026-12-17
+run_count: 140
+digest_count: 140
 entries:
+  - fingerprint: anthropic-institute-43000-internal-agents-5300-staff-8-to-1-permission-bottleneck-dec2026
+    title: "Anthropic now runs about eight AI agents for every employee, and is hitting new bottlenecks"
+    first_seen: 2026-12-17
+    digest: using-ai-for-business-productivity-2026-Dec-17.html
+    urls:
+      - https://openthemagazine.com/business/anthropic-says-ai-agents-now-outnumber-its-employees-by-81
+      - https://tech.yahoo.com/ai/claude/articles/ai-agents-anthropic-now-outnumber-170500002.html
+      - https://www.aninews.in/news/business/anthropic-says-it-has-more-ai-agents-at-work-now-outnumbering-employees-by-8120261216112128/
+      - https://oodaloop.com/briefs/technology/anthropic-deploys-43000-simultaneous-ai-agents-across-internal-workforce/
+      - https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
+  - fingerprint: openai-enterprise-signals-dec2026-agents-76pct-output-tokens-frontier-gap-8-1x
+    title: "OpenAI: agents now produce three-quarters of enterprise AI output, and the leaders are pulling away"
+    first_seen: 2026-12-17
+    digest: using-ai-for-business-productivity-2026-Dec-17.html
+    urls:
+      - https://openai.com/signals/enterprise-data/
+      - https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows/
+      - https://gazewire.com/technology-innovation/ai-and-automation/openai-data-shows-enterprise-ai-gap-widening-as-agents-go-mainstream
+      - https://news.sulat.com/2026/12/16/openai-enterprise-signals/
+  - fingerprint: new-york-futureworks-report-wage-insurance-pilot-ai-displaced-workers-hochul-dec2026
+    title: "New York proposes wage insurance for workers who lose out to AI"
+    first_seen: 2026-12-17
+    digest: using-ai-for-business-productivity-2026-Dec-17.html
+    urls:
+      - https://www.governor.ny.gov/news/governor-hochul-releases-futureworks-report-outlines-potential-actions-address-ais-impact-new
+      - https://commercialobserver.com/2026/12/kathy-hochul-futureworks-report-ai-jobs-new-york/
+      - https://www.wktv.com/news/focus-economy/how-could-ai-impact-new-york-workers/article_e9f135be-bc15-4b0b-a218-98f69a7cbd0c.html
+      - https://aiweekly.co/alerts/hochul-backs-wage-insurance-pilot-for-ai-displaced-ny-workers
+  - fingerprint: openai-skydive-voice-computer-control-mac-pro-business-premium-dec2026
+    title: "OpenAI’s Skydive lets ChatGPT run your Mac by voice, and IT teams have homework"
+    first_seen: 2026-12-17
+    digest: using-ai-for-business-productivity-2026-Dec-17.html
+    urls:
+      - https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/
+      - https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime
+      - https://www.techrepublic.com/article/news-openai-skydive-chatgpt-mac-voice-control/
+      - https://www.technewsworld.com/story/openai-advances-voice-ux-computing-with-debut-of-skydive-180776.html
+      - https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315
+  - fingerprint: openai-top-1000-sites-agent-blocking-halved-web-bot-auth-retailer-holdouts-dec2026
+    title: "OpenAI says big websites are blocking its agents half as often, but major retailers still say no"
+    first_seen: 2026-12-17
+    digest: using-ai-for-business-productivity-2026-Dec-17.html
+    urls:
+      - https://letsdatascience.com/news/openai-reportedly-cuts-blocking-of-chatgpt-agents-on-top-web-93666b72
+      - https://fourweekmba.com/ai-openai-says-agent-blocks-on-top-1000-sites-fell-over-half/
+      - https://www.roic.ai/news/openai-slashes-ai-agent-blocking-rates-by-over-50-across-top-websites-12-16-2026
+      - https://aiweekly.co/alerts/openai-top-sites-cut-chatgpt-agent-blocks-more-than-half
   - fingerprint: anthropic-economic-index-undercurrents-productivity-not-pay-dec2026
     title: "Anthropic’s Economic Index finds AI is lifting productivity in exposed industries, but not yet pay or jobs"
     first_seen: 2026-12-16
@@ -5907,6 +5954,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-17
+- **Anthropic now runs about eight AI agents for every employee, and is hitting new bottlenecks** — 15 Dec Anthropic Institute report ‘Evidence from scaling agents at Anthropic’: ~43,000 simultaneous agents on main internal platform (Oct) vs ~5,300 staff (8:1), up from ~30,000 in Aug; 72% of agents in teams of 10+ (1% in Mar); ~200x human-equivalent work Oct vs Mar; >99% of open-channel messages to/from agents; one team sent 61,435 permission requests in a day then added 11 agents to triage; busywork side effects; self-reported. Update to Sept 30k-agent item. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-17.html)
+- **OpenAI: agents now produce three-quarters of enterprise AI output, and the leaders are pulling away** — 15 Dec OpenAI Enterprise Signals update: agentic products (Codex, ChatGPT Work, Dots) 76% of enterprise output tokens in Nov (38% six months earlier, 3% a year ago); >50% in every industry (62% finance/insurance to 82% manufacturing); business/admin/legal ~half still ChatGPT chat; top-10% customers 8.1x output tokens per active user vs typical (4.9x in May); other products 3.5% excluded; tokens ≠ value. Update to Sept edition. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-17.html)
+- **New York proposes wage insurance for workers who lose out to AI** — 16 Dec: Hochul releases FutureWorks Commission final report (chair Tom Perez), 21 recommendations; first three: explore optional wage-insurance pilot for workers re-employed at lower pay after AI layoffs, human-in-charge for high-stakes workplace decisions, paid launch jobs for 18–24s; 60–70% of NY jobs augmentable not replaceable; entry-level postings in high-exposure roles down ~1/5 2022–25; no cost/benefit level/time limit; Lasher transitional wage-insurance bill. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-17.html)
+- **OpenAI’s Skydive lets ChatGPT run your Mac by voice, and IT teams have homework** — 14 Dec: OpenAI Skydive in ChatGPT Mac app — live desktop video feed, voice/text computer control, GPT-6.1 Terra; 17x (Default) / 26x (Fastest) faster actions vs prior computer use (OpenAI claim); Pro (ex-EEA/UK/CH) + Business Premium worldwide, no Enterprise at launch, Windows later; macOS 26+, screen-recording + accessibility permissions; draws on ChatGPT/Codex allowances; data-retention claims unconfirmed. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-17.html)
+- **OpenAI says big websites are blocking its agents half as often, but major retailers still say no** — 16 Dec (Bloomberg interview, Glen Coates): OpenAI says agent blocking across top 1,000 sites fell >50% over ~2 weeks in Nov; no baseline rates, unverified; signature-based verification (web bot auth), firewall-allowlist guidance, Shopify checkout-approval talks; Amazon, eBay, United still ban third-party agents, Target allowlist incl. OpenAI/Google/Microsoft, Kohl’s no outside purchases. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-17.html)
 
 ## 2026-Dec-16
 - **Anthropic’s Economic Index finds AI is lifting productivity in exposed industries, but not yet pay or jobs** — 15 Dec: Anthropic Economic Index ‘Undercurrents’ — top-quartile AI-exposed industries’ annual productivity growth accelerated ~6pp more than others since 2025; AI adds ~0.3–1pp/yr to US labour productivity; unemployment and real pay gaps flat; junior employment down more in exposed jobs; ~70% of employees report big gains but 49% expect pay rise vs 78% of owners; correlational. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-16.html)
