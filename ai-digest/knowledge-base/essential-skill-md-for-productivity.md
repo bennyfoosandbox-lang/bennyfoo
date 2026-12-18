@@ -2,10 +2,49 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-17
-run_count: 134
-digest_count: 134
+last_run: 2026-12-18
+run_count: 135
+digest_count: 135
 entries:
+  - fingerprint: claude-code-2-1-352-pluginredirects-managed-setting-otel-skill-activated-names-claude-api-rust-synced-skills-unknown-skill-fix-code-review-stack-dec17
+    title: "Claude Code 2.1.352 lets admins redirect users to vetted plugin copies and logs which skills fire"
+    first_seen: 2026-12-18
+    digest: essential-skill-md-for-productivity-2026-Dec-18.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.352
+  - fingerprint: codex-0-179-0-skills-list-all-authorities-skills-read-unlisted-by-name-per-model-skill-deferral-description-length-openai-docs-refresh-dec17
+    title: "Codex 0.179.0 lists skills from every enabled source by default and can load unlisted skills by exact name"
+    first_seen: 2026-12-18
+    digest: essential-skill-md-for-productivity-2026-Dec-18.html
+    urls:
+      - https://github.com/openai/codex/releases/tag/rust-v0.179.0
+      - https://www.npmjs.com/package/@openai/codex/v/0.179.0
+  - fingerprint: copilot-cli-1-0-129-3-agent-plugin-skills-unknown-frontmatter-warn-not-skip-mcp-auth-waiting-redirectpath-malformed-settings-errors-dec17
+    title: "Copilot CLI 1.0.129-3 stops skipping skills that carry unfamiliar frontmatter fields"
+    first_seen: 2026-12-18
+    digest: essential-skill-md-for-productivity-2026-Dec-18.html
+    urls:
+      - https://github.com/github/copilot-cli/releases
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.129-3
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.129-4
+  - fingerprint: qwen-code-0-30-6-sessionstart-initialusermessage-headless-extension-subagent-mcp-trust-stripped-mcp-oauth-cli-flags-rfc7009-dec17
+    title: "Qwen Code 0.30.6 lets a SessionStart hook write a headless run's first prompt"
+    first_seen: 2026-12-18
+    digest: essential-skill-md-for-productivity-2026-Dec-18.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/blob/main/CHANGELOG.md
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.30.6
+  - fingerprint: google-skills-dec17-finding-google-skills-save-before-read-data-analytics-migration-agent-plugin-ads-diagnostics-scope-bigquery-migration-armor-crs-dec17
+    title: "google/skills adds a data-analytics migration plugin and fixes its skill-finder skill"
+    first_seen: 2026-12-18
+    digest: essential-skill-md-for-productivity-2026-Dec-18.html
+    urls:
+      - https://github.com/google/skills/commits/main
+      - https://github.com/google/skills/commit/7cb819b
+      - https://github.com/google/skills/commit/722828d
+      - https://github.com/google/skills/commit/f3227f6
   - fingerprint: claude-code-2-1-349-claude-platform-builtin-plugin-mcp-event-subscriptions-context-fork-skill-output-additionaldirectories-skills-plugin-test-validate-dec16
     title: "Claude Code 2.1.349 bundles a Claude Platform docs plugin and fixes how forked skills and extra-directory skills load"
     first_seen: 2026-12-17
@@ -4619,6 +4658,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-18
+- **Claude Code 2.1.352 lets admins redirect users to vetted plugin copies and logs which skills fire** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-18.html)
+- **Codex 0.179.0 lists skills from every enabled source by default and can load unlisted skills by exact name** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-18.html)
+- **Copilot CLI 1.0.129-3 stops skipping skills that carry unfamiliar frontmatter fields** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-18.html)
+- **Qwen Code 0.30.6 lets a SessionStart hook write a headless run's first prompt** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-18.html)
+- **google/skills adds a data-analytics migration plugin and fixes its skill-finder skill** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-18.html)
 
 ## 2026-Dec-17
 - **Claude Code 2.1.349 bundles a Claude Platform docs plugin and fixes how forked skills and extra-directory skills load** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-17.html)
