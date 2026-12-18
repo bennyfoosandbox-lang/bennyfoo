@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-17
-run_count: 129
-digest_count: 126
+last_run: 2026-12-18
+run_count: 130
+digest_count: 127
 entries:
   - fingerprint: us-ed-ocr-ai-screens-civil-rights-complaints-kaizen-kaiva-107m-dec2026
     title: "The US Education Department will use AI to screen school civil-rights complaints"
@@ -4881,12 +4881,67 @@ entries:
       - https://www.ajupress.com/view/20261214171200849
       - https://en.sedaily.com/society/2026/12/17/student-indicted-for-using-ai-to-cheat-on-hanyang-essay-exam
       - https://en.sedaily.com/society/2026/12/18/student-charged-over-ai-cheating-failed-earlier
+  - fingerprint: ucsf-bmc-medicine-abcd-teens-educational-chatbots-lower-cognitive-scores-8-8-points-dec2026
+    title: "Teens who use “educational” AI chatbots score about 9 points lower on cognitive tests, a new US study finds"
+    first_seen: 2026-12-18
+    digest: ai-impact-on-education-2026-Dec-18.html
+    urls:
+      - https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/
+      - https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance
+      - https://technewsreel.com/artificial-intelligence/educational-ai-chatbots-linked-to-lower-cognitive-scores-in-teens
+      - https://theoutpost.ai/news-story/teens-who-used-educational-ai-chatbots-scored-lower-on-cognitive-tests-35780/
+  - fingerprint: springfield-sea-delivers-2000-signature-petition-two-year-ai-moratorium-school-committee-dec2026
+    title: "Update: Springfield teachers hand the school committee a 2,000-signature petition for a two-year pause on new classroom AI"
+    first_seen: 2026-12-18
+    digest: ai-impact-on-education-2026-Dec-18.html
+    urls:
+      - https://www.wamc.org/news/2026-12-18/springfield-mass-teachers-call-on-district-to-pause-classroom-ai-additions-for-two-years
+      - https://www.westernmassnews.com/2026/12/18/springfield-educators-voice-concern-with-ai-classrooms-school-committee-meeting/
+      - https://www.wwlp.com/news/local-news/hampden-county/springfield-educators-rally-for-two-year-moratorium-on-new-ai-tools-in-schools/
+      - https://www.yahoo.com/news/articles/springfield-educators-rally-two-moratorium-032847191.html
+      - https://www.wwlp.com/news/local-news/hampden-county/springfield-teachers-union-calls-for-two-year-pause-on-use-of-ai-in-schools/
+  - fingerprint: uva-chatgpt-edu-academic-division-all-students-faculty-staff-jan2027-dec2026
+    title: "The University of Virginia will give ChatGPT Edu to every student, faculty member and staff member in its Academic Division"
+    first_seen: 2026-12-18
+    digest: ai-impact-on-education-2026-Dec-18.html
+    urls:
+      - https://c-ville.com/uva-goes-all-in-on-ai-providing-universal-chatgpt-access/
+      - https://news.virginia.edu/content/uva-board-visitors-covers-ai-other-topics-across-grounds-december-meeting
+      - https://studentaffairs.virginia.edu/communications/2026/ai-teaching-learning-and-research-uva-what-comes-next
+      - https://www.cavalierdaily.com/article/2026/12/a-preview-of-the-board-of-visitors-december-meetings
+      - https://aiatuva.substack.com/p/five-days-in-january
+  - fingerprint: gates-foundation-ai-transformation-learning-grants-13-colleges-150k-dec2026
+    title: "The Gates Foundation gives 13 colleges $150,000 each to study how AI changes the institution itself"
+    first_seen: 2026-12-18
+    digest: ai-impact-on-education-2026-Dec-18.html
+    urls:
+      - https://www.forbes.com/sites/michaeltnietzel/2026/12/09/gates-foundation-awards-2-million-in-ai-grants-to-13-colleges-universities/
+      - https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/09/new-ai-philanthropists-fund-higher-eds-ai
+      - https://news.asu.edu/20261210-university-news-gates-foundation-grant-support-asu-initiative-exploring-responsible-ai
+      - https://www.dallascollege.edu/news/2026/dallas-college-selected-for-gates-foundation-ai-transformation-grant/
+      - https://casrai.org/news/gates-thirteen-colleges-ai-transformation-learning-grants-2026
+  - fingerprint: newlane-ai-agent-degree-flynn-curran-ihe-interview-oral-exam-overlay-dec2026
+    title: "Update: the professor named in the AI-agent degree story speaks, and details emerge on how the agent got through live oral exams"
+    first_seen: 2026-12-18
+    digest: ai-impact-on-education-2026-Dec-18.html
+    urls:
+      - https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her
+      - https://qz.com/newlane-university-review-degree-ai-agent-software-engineer-121526
+      - https://letsdatascience.com/news/ai-agent-earns-online-college-degree-passes-live-oral-exams-03d3df83
+      - https://yournews.com/2026/12/16/7310014/tech-engineer-enlists-ai-agent-to-earn-associates-degree
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-18 (5 items; item 1 from 16–18 Dec, item 3 from 15–18 Dec, item 4 is a 9 Dec 7–10 day fallback, items 2 and 5 are updates to the Springfield moratorium and Newlane AI-agent degree stories; Firecrawl skipped)
+- **Teens who use “educational” AI chatbots score about 9 points lower on cognitive tests, a new US study finds** — BMC Medicine (Nagata, UCSF), ~780 ABCD Study teens 2022–24: educational chatbot users ~8.8 pts lower overall; memory, comprehension, vocabulary; no significant link for companion or general chatbots; ~5% used educational bots vs ~18% any chatbot; association only, use measured only as yes/no. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-18.html)
+- **Update: Springfield teachers hand the school committee a 2,000-signature petition for a two-year pause on new classroom AI** — SEA (pres. Riley Hernandez) delivered the petition 17 Dec to the Springfield School Committee (Supt. Sonia Dinnall, Mayor Domenic Sarno); two-year moratorium on new student-facing or educator-replacing AI in PreK–12; triggered by the Kiley Prep Alpha School pilot (now on hold); not on the agenda, no decision; MTA seeking a statewide pause. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-18.html)
+- **The University of Virginia will give ChatGPT Edu to every student, faculty member and staff member in its Academic Division** — Interim Provost Brie Gertler told the Board of Visitors (Dec) that the OpenAI contract will expand; access from ~5 Jan / spring 2027; faculty training 19–27 Jan; framed as equity; one outlet reports ~$2.50/seat/month (~$1.23M/yr) and no training on UVA data. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-18.html)
+- **The Gates Foundation gives 13 colleges $150,000 each to study how AI changes the institution itself** — AI Transformation Learning Grants (9 Dec): 243 applications from 45 states, cohort expanded from 8 to 13; $150K each (~$2M); 2026–27; ASU, Dallas College, UNLV, GVSU, Bellevue, Huston-Tillotson, Voorhees, Arapahoe, Forsyth Tech, Johnston, Pikes Peak State, among others. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-18.html)
+- **Update: the professor named in the AI-agent degree story speaks, and details emerge on how the agent got through live oral exams** — IHE (18 Dec) interviews Newlane adjunct Amiee Flynn-Curran (the only faculty member named in Walz's NYT essay); agent showed text answers on screen 1–2s after oral-exam questions; 22 courses and 22 video calls; Newlane academic council reviewing the degree. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-18.html)
 
 ## 2026-Dec-17 (5 items; items 1, 2, 4 from 16–17 Dec, item 3 from 15–17 Dec AP syndication, item 5 from 14–17 Dec and is an update to the Hanyang AI-cheating case; Firecrawl skipped)
 - **South Korea drafts new AI ethics rules for education that would have students and teachers disclose AI use** — Korea Ministry of Education draft 'AI Ethics Principles for Education (2026)' (16 Dec): 3 core values, 9 principles (human agency, privacy, rights protection, fairness, inclusiveness, accountability, safety, reliability, transparency); disclose fact/extent of AI use in assignments, teaching materials, research; teachers pre-announce allowed uses; no per-use logging; voluntary, early childhood to lifelong learning; updates 2022 principles for generative/agentic/physical AI; finalise before March 2027 term. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-17.html)
