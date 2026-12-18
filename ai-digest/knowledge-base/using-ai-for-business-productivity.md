@@ -2,10 +2,53 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-17
-run_count: 140
-digest_count: 140
+last_run: 2026-12-18
+run_count: 141
+digest_count: 141
 entries:
+  - fingerprint: anthropic-claude-enterprise-auto-model-router-beta-haiku-sonnet-opus-5-5-analytics-dec2026
+    title: "Anthropic lets Claude Enterprise pick the model for each chat"
+    first_seen: 2026-12-18
+    digest: using-ai-for-business-productivity-2026-Dec-18.html
+    urls:
+      - https://claude.com/blog/auto-model-router
+      - https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise
+      - https://www.unite.ai/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/
+      - https://letsdatascience.com/news/anthropic-adds-auto-model-router-to-claude-enterprise-in-bet-d0241bb1
+      - https://fourweekmba.com/ai-claudes-auto-router-picks-haiku-or-opus-a-40x-price-gap/
+  - fingerprint: business-com-smb-employees-46pct-daily-ai-gusto-28pct-smb-agents-dec2026
+    title: "Daily AI use jumps at small businesses, and agents are next"
+    first_seen: 2026-12-18
+    digest: using-ai-for-business-productivity-2026-Dec-18.html
+    urls:
+      - https://www.business.com/articles/ai-usage-smb-workplace-study
+      - https://gusto.com/resources/gusto-insights/smb-ai-use-2026
+  - fingerprint: google-deepmind-mit-ai-in-science-8-hours-week-verification-tax-gemini-4-dec2026
+    title: "Google: AI saves scientists about a day a week, but checking its output eats into that"
+    first_seen: 2026-12-18
+    digest: using-ai-for-business-productivity-2026-Dec-18.html
+    urls:
+      - https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+      - https://i10x.ai/news/google-ai-in-science-report-scientists-save-8-hours-verification-antigravity-pilot
+      - https://dailyaibrief.com/news/scientists-ai-saves-eight-hours-week-google-study-dJgqEkJw
+      - https://letsdatascience.com/news/google-and-mit-futuretech-map-how-scientists-use-ai-df4b1037
+  - fingerprint: microsoft-365-copilot-federated-connectors-write-delete-planner-agent-basic-plans-excel-python-dec2026
+    title: "Copilot connectors can now change data in other apps"
+    first_seen: 2026-12-18
+    digest: using-ai-for-business-productivity-2026-Dec-18.html
+    urls:
+      - https://learn.microsoft.com/en-us/copilot/release-notes
+      - https://learn.microsoft.com/en-us/microsoft-365-copilot/release-notes
+      - https://windowsreport.com/microsoft-added-these-new-features-to-copilot-in-november-2026/
+  - fingerprint: scsp-nvidia-task-force-ai-future-of-work-final-report-19-recommendations-entry-level-residencies-dec2026
+    title: "SCSP–NVIDIA task force: no mass AI unemployment yet, but fund entry-level 'residencies' now"
+    first_seen: 2026-12-18
+    digest: using-ai-for-business-productivity-2026-Dec-18.html
+    urls:
+      - https://www.reveliolabs.com/blog/ai-and-the-future-of-work-task-force-report
+      - https://www.unite.ai/scsp-nvidia-task-force-issues-19-ai-workforce-recommendations/
+      - https://www.scsp.ai/taskforce/
+      - https://explainx.ai/blog/scsp-nvidia-task-force-ai-future-of-work-final-report-19-recommendations-december-2026
   - fingerprint: anthropic-institute-43000-internal-agents-5300-staff-8-to-1-permission-bottleneck-dec2026
     title: "Anthropic now runs about eight AI agents for every employee, and is hitting new bottlenecks"
     first_seen: 2026-12-17
@@ -5954,6 +5997,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-18
+- **Anthropic lets Claude Enterprise pick the model for each chat** — 14 Dec beta: Auto reads the first message and picks Haiku/Sonnet/Opus 5.5 plus effort level; router is free and each chat is billed at the chosen model's rate; roughly cost-neutral in Anthropic tests (firms that defaulted to small models pay a bit more); Analytics page shows model mix vs the prior 30 days and cost per member; overrides admin model/effort limits; 28-day routing retention; no ZDR/HIPAA/CMEK orgs; not in Claude Code. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-18.html)
+- **Daily AI use jumps at small businesses, and agents are next** — Business.com (upd. 15 Dec, 1,005 US employees at firms <250 staff): 46% use AI daily (29% a year ago), never-users 19%→12%; 35% say customers' preference for a human holds the firm back; 40% fear reputational harm (45% last yr). Gusto 2026 SMB AI report (15 Dec): ~67% use AI, 28% use agents (17% Jul 2025), 29% likely to; pace of new adoption slowed Jan–Aug 2026. Distinct from Gusto's Nov State of Small Business survey. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-18.html)
+- **Google: AI saves scientists about a day a week, but checking its output eats into that** — 15 Dec: Google/Google DeepMind/MIT FutureTech expanded AI in Science findings: ~8 h/week saved (self-reported, 1,600+ scientists; Sept paper said ~7 h, 637 respondents); half spend >25% of saved time verifying AI output; bottleneck shifts to lab work, validation and writing; paired with the Gemini 4 for science post (10,000-researcher free Antigravity pilot). Figures vary by outlet. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-18.html)
+- **Copilot connectors can now change data in other apps** — M365 Copilot release notes (17 Nov–1 Dec 2026): federated connectors gain create/update/delete in third-party services from Copilot Chat under the user's own permissions; explicit confirmation per action; admins can disable write/delete connectors in the M365 admin center; Planner Agent chat now in basic plans; Edit with Copilot in Excel runs Python. Distinct from the Dec-03 ChatGPTforce write-actions item. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-18.html)
+- **SCSP–NVIDIA task force: no mass AI unemployment yet, but fund entry-level 'residencies' now** — 2 Dec final report 'Realizing AI's Promise for All Americans' (SCSP + NVIDIA; co-chairs Rounds, Warner, Malachowsky, Bajraktari): no data supports mass AI unemployment; entry-level signals warrant preparation; 19 recs over 12–24 months incl. BLS-run AI Labor Market Data Partnership and DoL co-funded paid entry-level residencies that sunset when the gap closes; non-binding, much needs Congress. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-18.html)
 
 ## 2026-Dec-17
 - **Anthropic now runs about eight AI agents for every employee, and is hitting new bottlenecks** — 15 Dec Anthropic Institute report ‘Evidence from scaling agents at Anthropic’: ~43,000 simultaneous agents on main internal platform (Oct) vs ~5,300 staff (8:1), up from ~30,000 in Aug; 72% of agents in teams of 10+ (1% in Mar); ~200x human-equivalent work Oct vs Mar; >99% of open-channel messages to/from agents; one team sent 61,435 permission requests in a day then added 11 agents to triage; busywork side effects; self-reported. Update to Sept 30k-agent item. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-17.html)
