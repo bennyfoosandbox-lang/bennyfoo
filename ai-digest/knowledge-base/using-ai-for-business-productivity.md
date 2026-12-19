@@ -2,10 +2,51 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-18
-run_count: 141
-digest_count: 141
+last_run: 2026-12-19
+run_count: 142
+digest_count: 142
 entries:
+  - fingerprint: servicenow-mcdermott-9500-hires-avoided-1b-internal-ai-value-wsj-dec2026
+    title: "ServiceNow says AI spared it about 9,500 hires in 2026"
+    first_seen: 2026-12-19
+    digest: using-ai-for-business-productivity-2026-Dec-19.html
+    urls:
+      - https://www.hrkatha.com/news/ai-helped-avoid-hiring-9500-employees-in-2026-servicenow-ceo/
+      - https://www.peoplematters.in/news/ai-and-emerging-tech/servicenow-ceo-bill-mcdermott-says-ai-helped-company-avoid-adding-9500-employees-in-2026-53683
+      - https://www.sovereignmagazine.com/article/servicenow-ai-headcount-flat-9500-hires
+      - https://www.itpro.com/artificial-intelligence/agentic-ai/ai-let-servicenow-reduce-headcount-but-ceo-still-wants-a-kill-switch
+  - fingerprint: us-chamber-q4-2026-small-business-index-74pct-use-ai
+    title: "US Chamber Q4 2026 index: 74% of small businesses use AI"
+    first_seen: 2026-12-19
+    digest: using-ai-for-business-productivity-2026-Dec-19.html
+    urls:
+      - https://www.uschamber.com/small-business/ai-helps-fuel-small-business-optimism-heading-into-2027
+      - https://www.aol.com/articles/report-small-businesses-adopt-ai-140000000.html
+      - https://phillydaily.com/national-news/report-small-businesses-adopt-ai-fear-stubborn-inflation/
+  - fingerprint: geneva-association-agentic-ai-insurers-60pct-deploying-71pct-human-signoff-dec2026
+    title: "Geneva Association: six in ten insurers deploying AI agents, 71% keep human sign-off"
+    first_seen: 2026-12-19
+    digest: using-ai-for-business-productivity-2026-Dec-19.html
+    urls:
+      - https://www.reinsurancene.ws/agentic-ai-adoption-gathers-pace-across-insurance-sector-geneva-association-reports/
+      - https://internationalfinance.com/insurance/60-of-insurers-deploying-or-expanding-agentic-ai-use-says-survey/
+      - https://www.insurancebusinessmag.com/us/news/technology/carriers-automate-submission-triage-as-governance-scrutiny-grows-600790.aspx
+  - fingerprint: softswiss-ai-4000-hours-month-12-teams-cross-functional-20-30pct
+    title: "SOFTSWISS: AI saves 4,000 hours a month across 12 teams"
+    first_seen: 2026-12-19
+    digest: using-ai-for-business-productivity-2026-Dec-19.html
+    urls:
+      - https://igamingbusiness.com/company-news/ai-saves-softswiss-equivalent-of-500-workdays-every-month/
+      - https://focusgn.com/ai-saves-softswiss-the-equivalent-of-500-workdays-every-month
+      - https://next.io/news/b2b-news/ai-saves-softswiss-equivalent-of-500-workdays-every-month/
+  - fingerprint: anthropic-claude-tag-slack-ga-spend-limits-admin-dec2026
+    title: "Claude Tag leaves beta in Slack with spend limits and admin controls"
+    first_seen: 2026-12-19
+    digest: using-ai-for-business-productivity-2026-Dec-19.html
+    urls:
+      - https://claude.com/changelog/claude-tag-in-slack-is-generally-available
+      - https://claude.com/resources/articles/claude-tag-generally-available-in-slack
+      - https://www.unite.ai/anthropic-takes-claude-tag-out-of-beta-with-new-slack-controls/
   - fingerprint: anthropic-claude-enterprise-auto-model-router-beta-haiku-sonnet-opus-5-5-analytics-dec2026
     title: "Anthropic lets Claude Enterprise pick the model for each chat"
     first_seen: 2026-12-18
@@ -5997,6 +6038,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-19
+- **ServiceNow says AI spared it about 9,500 hires in 2026** — CEO McDermott at WSJ Leadership Institute: ~6,000 normal hires + ~3,500 from acquisitions avoided, ~$1B internal AI value; layoffs still ran in Jul/Nov; update to the earlier flat-headcount entry. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-19.html)
+- **US Chamber Q4 2026 index: 74% of small businesses use AI** — 751 owners surveyed 12–26 Oct; top uses marketing content 34%, research 29%, data analysis 25%, admin 24%; 13% no plans; index flat at 70.5. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-19.html)
+- **Geneva Association: six in ten insurers deploying AI agents, 71% keep human sign-off** — 53 insurers; 80%+ productivity gains, 50% lower costs, ~2/3 positive ROI, only ~half better decisions/CX; 42% expect core capability in 3 years. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-19.html)
+- **SOFTSWISS: AI saves 4,000 hours a month across 12 teams** — 500 workdays/month (~6,000/yr); small self-contained tasks gain most, cross-functional workflows only 20–30%; self-reported. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-19.html)
+- **Claude Tag leaves beta in Slack with spend limits and admin controls** — GA 8 Dec for Team/Enterprise; owner pairs workspace + spend limit; Enterprise delegated admin + beta API; off in Slack Connect by default; replaces old Claude app. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-19.html)
 
 ## 2026-Dec-18
 - **Anthropic lets Claude Enterprise pick the model for each chat** — 14 Dec beta: Auto reads the first message and picks Haiku/Sonnet/Opus 5.5 plus effort level; router is free and each chat is billed at the chosen model's rate; roughly cost-neutral in Anthropic tests (firms that defaulted to small models pay a bit more); Analytics page shows model mix vs the prior 30 days and cost per member; overrides admin model/effort limits; 28-day routing retention; no ZDR/HIPAA/CMEK orgs; not in Claude Code. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-18.html)
