@@ -2,9 +2,9 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-18
-run_count: 130
-digest_count: 127
+last_run: 2026-12-19
+run_count: 131
+digest_count: 128
 entries:
   - fingerprint: us-ed-ocr-ai-screens-civil-rights-complaints-kaizen-kaiva-107m-dec2026
     title: "The US Education Department will use AI to screen school civil-rights complaints"
@@ -4929,12 +4929,63 @@ entries:
       - https://qz.com/newlane-university-review-degree-ai-agent-software-engineer-121526
       - https://letsdatascience.com/news/ai-agent-earns-online-college-degree-passes-live-oral-exams-03d3df83
       - https://yournews.com/2026/12/16/7310014/tech-engineer-enlists-ai-agent-to-earn-associates-degree
+  - fingerprint: hkeaa-bans-smart-glasses-2027-dse-full-disqualification-cityu-reports-dec2026
+    title: "Hong Kong bans smart glasses from its university entrance exam, and anyone caught loses every result"
+    first_seen: 2026-12-19
+    digest: ai-impact-on-education-2026-Dec-19.html
+    urls:
+      - https://www.scmp.com/news/hong-kong/society/article/3378661/eye-exam-smart-glasses-banned-dse-violators-disqualified
+      - https://www.dimsumdaily.hk/hkeaa-bans-smart-glasses-from-2027-dse-exams-with-violators-facing-full-disqualification/
+      - https://www.scmp.com/news/hong-kong/education/article/3378522/hong-kongs-cityu-investigates-reports-students-using-smart-glasses-exams
+  - fingerprint: chalkbeat-alpha-school-linked-sgos-49-states-federal-scholarship-tax-credit-ai-schools-dec2026
+    title: "Alpha School insiders set up scholarship groups in nearly every state to channel the new federal tax credit toward AI-run schools"
+    first_seen: 2026-12-19
+    digest: ai-impact-on-education-2026-Dec-19.html
+    urls:
+      - https://www.chalkbeat.org/2026/12/16/alpha-school-linked-leaders-tap-federal-scholarship-tax-credits/
+      - https://www.yahoo.com/news/politics/articles/leaders-tied-ai-powered-alpha-193000832.html
+      - https://www.nationofchange.org/2026/12/17/leaders-linked-to-ai-powered-alpha-school-plan-expansion-using-trump-backed-education-tax-credits/
+      - https://pagosadailypost.com/2026/12/18/education-ai-powered-alpha-school-tied-to-scholarship-network/
+      - https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc
+  - fingerprint: georgetown-faculty-senate-endorses-six-ai-principles-43-0-productive-friction-dec2026
+    title: "Georgetown faculty back six AI principles, including “productive friction” and when not to use AI"
+    first_seen: 2026-12-19
+    digest: ai-impact-on-education-2026-Dec-19.html
+    urls:
+      - https://thehoya.com/news/faculty-senate-endorses-university-wide-ai-principles/
+      - https://superpowerdaily.com/posts/georgetown-publishes-six-ai-principles-with-detailed-guidance-to-follow-in-spring
+      - https://www.chronicle.com/article/professors-want-more-influence-on-ai-contracts-administrators-say-its-not-their-call
+  - fingerprint: ku-first-kansas-120-credit-ai-bachelors-proposal-regents-defer-kstate-94-credit-ai-clemson-dec2026
+    title: "Kansas’s flagship proposes the state’s first full AI bachelor’s degree, while regents hesitate over a shortened one"
+    first_seen: 2026-12-19
+    digest: ai-impact-on-education-2026-Dec-19.html
+    urls:
+      - https://www2.ljworld.com/news/ku/2026/dec/18/ku-pursues-first-ai-degree-citing-growing-market-demand/
+      - https://citizenportal.ai/articles/12568855/kansas/executive/organizations/departments/boards/and-commissions/board-of-regents/regents-defer-k-state-salina-ai-degree-proposal-for-further-review
+      - https://www.universityherald.com/articles/80816/20261218/clemson-university-launch-ai-bachelors-masters-doctoral-degrees-2027.htm
+      - https://news.clemson.edu/clemson-university-to-launch-three-new-degree-programs-in-artificial-intelligence/
+  - fingerprint: kira-35m-series-b-nea-solari-pearson-el-salvador-200k-learners-dec2026
+    title: "AI school platform Kira raises $35 million as El Salvador scales it from 20,000 to 200,000 students"
+    first_seen: 2026-12-19
+    digest: ai-impact-on-education-2026-Dec-19.html
+    urls:
+      - https://www.businesswire.com/news/home/20261217343069/en/Kira-Raises-$35M-in-New-Funding-With-Series-B-Led-by-NEA-and-Solari-Capital-as-AI-Adoption-in-Education-Accelerates
+      - https://finance.yahoo.com/technology/ai/articles/kira-raises-35m-funding-series-150000551.html
+      - https://pulse2.com/kira-raises-35-million-series-b-funding/
+      - https://www.aboutchromebooks.com/ai-learning-platform-kira-raises-35m-series-b-to-make-schoolwork-harder-again/
 ---
 
 # Knowledge Base — AI Impact on Education
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-19 (5 items; items 1, 3, 5 from 17–18 Dec, item 2 from a 16 Dec investigation syndicated 17–18 Dec, item 4 from 16–18 Dec; Firecrawl skipped)
+- **Hong Kong bans smart glasses from its university entrance exam, and anyone caught loses every result** — HKEAA (18 Dec): 2027 DSE bans smart glasses (AI/AR) and smart wearables in local and mainland centres; violators have all results cancelled; heavier phone penalties; self check-in replaced by invigilator checks; follows CityU reports of suspected smart-glasses cheating (penalties up to ending studies). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-19.html)
+- **Alpha School insiders set up scholarship groups in nearly every state to channel the new federal tax credit toward AI-run schools** — Chalkbeat (16 Dec): Alpha-linked SGOs in nearly every state (reported 49 + DC; not MA); federal credit up to $1,700/$3,400 from 1 Jan 2027; filings target 'schools that utilize AI' for personalized instruction, may fund Alpha software; organisers incl. Andrew Price (Trilogy CFO); McMahon has praised Alpha. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-19.html)
+- **Georgetown faculty back six AI principles, including “productive friction” and when not to use AI** — Georgetown Faculty Senate (17 Dec) endorses six AI principles 43-0 (6 abstentions): Care for the Mind, Honor Human Dignity and Worth, Seek Productive Friction, Foster Personal Integrity, Expand Human Understanding, Serve the Common Good; includes when not to use AI; guides Peñalver framework next semester; Claude licence still being finalised. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-19.html)
+- **Kansas’s flagship proposes the state’s first full AI bachelor’s degree, while regents hesitate over a shortened one** — KU submits 120-credit BS in AI (School of Engineering, start fall 2027 if approved; 75+ enrollees over 3 yrs; BA also considered) — would be Kansas's first; KBOR (16 Dec) defers K-State Salina 94-credit BSS in AI & Autonomous Systems to 20 Jan; reduced-credit task force; Clemson AI BS/MS/PhD fall 2027 as context. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-19.html)
+- **AI school platform Kira raises $35 million as El Salvador scales it from 20,000 to 200,000 students** — Kira (17 Dec): $35M Series B led by NEA + Solari Capital (Pearson Ventures, ECMC, AI Fund, Alumni Ventures, Quazzo); total $57.5M; ARR 5x in 8 months (company claim); El Salvador MoE 20k-student pilot → ~200k learners in 11 months; funds for sales/support, products, inference. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-19.html)
 
 ## 2026-Dec-18 (5 items; item 1 from 16–18 Dec, item 3 from 15–18 Dec, item 4 is a 9 Dec 7–10 day fallback, items 2 and 5 are updates to the Springfield moratorium and Newlane AI-agent degree stories; Firecrawl skipped)
 - **Teens who use “educational” AI chatbots score about 9 points lower on cognitive tests, a new US study finds** — BMC Medicine (Nagata, UCSF), ~780 ABCD Study teens 2022–24: educational chatbot users ~8.8 pts lower overall; memory, comprehension, vocabulary; no significant link for companion or general chatbots; ~5% used educational bots vs ~18% any chatbot; association only, use measured only as yes/no. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-18.html)
