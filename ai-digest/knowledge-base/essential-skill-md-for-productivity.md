@@ -2,10 +2,51 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-18
-run_count: 135
-digest_count: 135
+last_run: 2026-12-19
+run_count: 136
+digest_count: 136
 entries:
+  - fingerprint: claude-code-2-1-353-skills-from-mcp-servers-ga-earlier-results-json-find-prune-delete-refused-rewind-fixes-subagentstop-handback-dec18
+    title: "Claude Code 2.1.353 makes skills served by MCP servers generally available"
+    first_seen: 2026-12-19
+    digest: essential-skill-md-for-productivity-2026-Dec-19.html
+    urls:
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.353
+      - https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk/v/0.3.353
+  - fingerprint: copilot-cli-1-0-129-stable-add-dir-save-folder-access-computer-use-off-under-mcp-sandbox-sandbox-no-ssh-agent-blocked-host-named-dec18
+    title: "Copilot CLI 1.0.129 goes stable, remembering folder access across sessions"
+    first_seen: 2026-12-19
+    digest: essential-skill-md-for-productivity-2026-Dec-19.html
+    urls:
+      - https://github.com/github/copilot-cli/blob/main/changelog.md
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.129
+  - fingerprint: google-skills-dec18-artifact-registry-troubleshooting-assured-workloads-assessment-ios-skill-rename-google-ads-ios-app-promotion-urllib3-api-gateway-ref-dec18
+    title: "google/skills adds an Artifact Registry troubleshooting skill and a read-only compliance assessment skill"
+    first_seen: 2026-12-19
+    digest: essential-skill-md-for-productivity-2026-Dec-19.html
+    urls:
+      - https://github.com/google/skills/commits/main
+      - https://github.com/google/skills/commit/60948ba
+      - https://github.com/google/skills/commit/1e8630b
+      - https://github.com/google/skills/commit/b60d7c7
+  - fingerprint: openclaw-2026-12-15-stable-live-skill-menus-composer-library-skill-preview-mac-plugin-suggestions-compatible-older-plugin-release-dec18
+    title: "OpenClaw 2026.12.15 updates skill menus live and previews which Library skills your next message will use"
+    first_seen: 2026-12-19
+    digest: essential-skill-md-for-productivity-2026-Dec-19.html
+    urls:
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.15.md
+      - https://www.npmjs.com/package/openclaw/v/2026.12.15
+      - https://docs.openclaw.ai/releases
+  - fingerprint: awesome-copilot-receipts-skill-7204-azure-resiliency-agent-0-1-2-7316-searchplus-1-2-5-7269-dec18
+    title: "awesome-copilot adds a 'receipts' proof-of-work skill and updates Azure Resiliency and SearchPlus"
+    first_seen: 2026-12-19
+    digest: essential-skill-md-for-productivity-2026-Dec-19.html
+    urls:
+      - https://github.com/github/awesome-copilot/commits/main
+      - https://github.com/github/awesome-copilot/pull/7204
+      - https://github.com/github/awesome-copilot/pull/7316
+      - https://github.com/github/awesome-copilot/pull/7269
   - fingerprint: claude-code-2-1-352-pluginredirects-managed-setting-otel-skill-activated-names-claude-api-rust-synced-skills-unknown-skill-fix-code-review-stack-dec17
     title: "Claude Code 2.1.352 lets admins redirect users to vetted plugin copies and logs which skills fire"
     first_seen: 2026-12-18
@@ -4658,6 +4699,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-19
+- **Claude Code 2.1.353 makes skills served by MCP servers generally available** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-19.html)
+- **Copilot CLI 1.0.129 goes stable, remembering folder access across sessions** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-19.html)
+- **google/skills adds an Artifact Registry troubleshooting skill and a read-only compliance assessment skill** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-19.html)
+- **OpenClaw 2026.12.15 updates skill menus live and previews which Library skills your next message will use** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-19.html)
+- **awesome-copilot adds a "receipts" proof-of-work skill and updates Azure Resiliency and SearchPlus** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-19.html)
 
 ## 2026-Dec-18
 - **Claude Code 2.1.352 lets admins redirect users to vetted plugin copies and logs which skills fire** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-18.html)
