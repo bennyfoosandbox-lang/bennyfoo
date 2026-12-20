@@ -2,10 +2,53 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-19
-run_count: 142
-digest_count: 142
+last_run: 2026-12-20
+run_count: 143
+digest_count: 143
 entries:
+  - fingerprint: ey-servicenow-employeeworks-global-it-hr-50m-3yr-34-38pct-fewer-human-tickets-dec2026
+    title: "EY moves IT and HR help for its whole workforce onto ServiceNow's AI front door"
+    first_seen: 2026-12-20
+    digest: using-ai-for-business-productivity-2026-Dec-20.html
+    urls:
+      - https://newsroom.servicenow.com/press-releases/details/2026/EY-transforms-its-IT-and-HR-experience-with-ServiceNow-EmployeeWorks/default.aspx
+      - https://www.morningstar.com/news/business-wire/20261217777036/ey-transforms-its-it-and-hr-experience-with-servicenow-employeeworks
+      - https://investingnews.com/ey-transforms-its-it-and-hr-experience-with-servicenow-employeeworks/
+      - https://www.stock-world.de/servicenow-aktie-ausfuehrung-statt-intelligenz/
+  - fingerprint: nexos-ai-2026-survey-59pct-unapproved-ai-1-in-6-bring-own-agents-81pct-despite-approved-tools-dec2026
+    title: "Shadow AI hasn't shrunk: 59% of US workers use unapproved tools, and some now bring their own agents"
+    first_seen: 2026-12-20
+    digest: using-ai-for-business-productivity-2026-Dec-20.html
+    urls:
+      - https://www.unite.ai/nexos-ai-survey-personal-ai-agents-at-work/
+      - https://dailyaibrief.com/news/workers-unapproved-ai-tools-nexos-ai-survey-wTaJcw7X
+      - https://pivotnews.ai/five/vendor-survey-finds-59-of-employees-used-unapproved-ai
+  - fingerprint: sap-success-plan-2611-five-ai-services-17-total-futurum-joule-3-3pct-significant-value-dec2026
+    title: "SAP adds AI services to its success plans as buyers report little value from Joule agents"
+    first_seen: 2026-12-20
+    digest: using-ai-for-business-productivity-2026-Dec-20.html
+    urls:
+      - https://futurumgroup.com/insights/can-saps-success-plan-ai-services-close-its-agent-value-gap/
+      - https://news.sap.com/2026/11/ai-transformation-guidance-for-every-customer/
+  - fingerprint: servicenow-craft-sharing-protocol-csp-open-spec-agent-learnings-human-approval-dec2026
+    title: "ServiceNow open-sources a protocol for sharing what people and agents learn on the job"
+    first_seen: 2026-12-20
+    digest: using-ai-for-business-productivity-2026-Dec-20.html
+    urls:
+      - https://www.servicenow.com/workflow/news/announcing-craft-sharing-protocol-csp.html
+      - https://thenewstack.io/servicenow-craft-sharing-protocol/
+      - https://www.unite.ai/servicenow-craft-sharing-protocol-ai-agents/
+      - https://futurumgroup.com/insights/servicenows-craft-sharing-protocol-captures-human-workflow-knowledge/
+      - https://erp.today/servicenow-releases-open-protocol-for-sharing-what-ai-agents-learn
+  - fingerprint: lensing-erp-chat-seven-finance-agents-live-sandbox-mcp-dec2026
+    title: "Lensing puts seven finance agents into its ERP, with a sandbox that waits for human approval"
+    first_seen: 2026-12-20
+    digest: using-ai-for-business-productivity-2026-Dec-20.html
+    urls:
+      - https://siliconangle.com/2026/12/09/lensing-brings-ai-agents-to-erp-with-a-sandboxed-approach-to-automation/
+      - https://futurumgroup.com/insights/lensing-adds-chat-plain-language-dashboards-and-seven-finance-agents/
+      - https://letsdatascience.com/news/lensing-adds-seven-ai-agents-and-live-sandbox-to-erp-714bfe04
+      - https://erp.today/lensing-adds-chat-and-seven-ai-agents-to-its-finance-erp
   - fingerprint: servicenow-mcdermott-9500-hires-avoided-1b-internal-ai-value-wsj-dec2026
     title: "ServiceNow says AI spared it about 9,500 hires in 2026"
     first_seen: 2026-12-19
@@ -6038,6 +6081,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-20
+- **EY moves IT and HR help for its whole workforce onto ServiceNow's AI front door** — 17 Dec: EY expands ServiceNow EmployeeWorks firm-wide (Teams/web/mobile); largest partner deployment; joint assessment projects ~$50M over 3 yrs, 34% fewer IT and 38% fewer HR issues needing a human at full adoption; vendor projections. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-20.html)
+- **Shadow AI hasn't shrunk: 59% of US workers use unapproved tools, and some now bring their own agents** — 16 Dec: nexos.ai/Cint US survey; 59% used unapproved AI (flat vs 2025); ~1 in 6 bring own agents; 81% of those with approved tools still use unapproved ones (85% in 2025); execs most likely; vendor research. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-20.html)
+- **SAP adds AI services to its success plans as buyers report little value from Joule agents** — 17 Dec Futurum: SAP release 2611 adds 5 AI services (Joule migration, hybrid ECC agent activation, agent extensions, AI-unit consumption planning) → 17 in Advanced Success Plan; only 3.3% of Joule evaluators report significant value; AI units expire after 12 months. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-20.html)
+- **ServiceNow open-sources a protocol for sharing what people and agents learn on the job** — 9 Dec: ServiceNow open-sources Craft Sharing Protocol — 'crafts' capture scoped lessons from people/agents, human approval at each step; positioned alongside MCP and A2A; part of AI Agent/Action Fabric. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-20.html)
+- **Lensing puts seven finance agents into its ERP, with a sandbox that waits for human approval** — 9 Dec: Lensing finance ERP adds chat, plain-language dashboards, 7 agents (AP Bills Autopilot, Bank Matching, Bank Rules, Close Checklist, Financial Statement, Revenue Checklist, Report); Live Sandbox holds changes for approval; REST + MCP access. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-20.html)
 
 ## 2026-Dec-19
 - **ServiceNow says AI spared it about 9,500 hires in 2026** — CEO McDermott at WSJ Leadership Institute: ~6,000 normal hires + ~3,500 from acquisitions avoided, ~$1B internal AI value; layoffs still ran in Jul/Nov; update to the earlier flat-headcount entry. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-19.html)
