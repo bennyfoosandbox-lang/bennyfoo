@@ -2,10 +2,52 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-19
-run_count: 136
-digest_count: 136
+last_run: 2026-12-20
+run_count: 137
+digest_count: 137
 entries:
+  - fingerprint: qwen-code-0-30-8-nested-skill-md-bundled-assets-sequential-hook-groups-userpromptsubmit-exit2-blocks-shared-skill-watchers-dec19
+    title: "Qwen Code 0.30.8 treats nested SKILL.md files as bundled assets and lets separate sequential hook groups run at once"
+    first_seen: 2026-12-20
+    digest: essential-skill-md-for-productivity-2026-Dec-20.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/blob/main/CHANGELOG.md
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.30.8
+      - https://github.com/QwenLM/qwen-code/pull/20087
+      - https://github.com/QwenLM/qwen-code/pull/21287
+  - fingerprint: openclaw-2026-12-16-stable-skill-replacement-source-overlap-guard-scheduled-runs-keep-saved-skills-mcp-app-full-content-review-dec19
+    title: "OpenClaw 2026.12.16 stops skill and plugin replacements from overwriting the folder you install from"
+    first_seen: 2026-12-20
+    digest: essential-skill-md-for-productivity-2026-Dec-20.html
+    urls:
+      - https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.16.md
+      - https://docs.openclaw.ai/releases/2026.12.16
+      - https://www.npmjs.com/package/openclaw/v/2026.12.16
+      - https://github.com/openclaw/openclaw/pull/225946
+      - https://github.com/openclaw/openclaw/pull/223471
+  - fingerprint: kilo-code-cli-7-10-0-org-mcp-permissions-enforced-code-mode-scripts-plugin-project-tools-refusal-explanations-zsh-ansi-c-deny-dec18
+    title: "Kilo Code CLI 7.10.0 applies organization MCP permissions to tool calls made from code-mode scripts"
+    first_seen: 2026-12-20
+    digest: essential-skill-md-for-productivity-2026-Dec-20.html
+    urls:
+      - https://github.com/Kilo-Org/kilocode/releases
+      - https://www.npmjs.com/package/@kilocode/cli/v/7.10.0
+  - fingerprint: letta-code-0-34-109-0-34-110-forked-subagent-conversations-marked-sendagentmessage-external-only-secrets-refresh-dec19
+    title: "Letta Code 0.34.109 marks forked subagent conversations as subagents"
+    first_seen: 2026-12-20
+    digest: essential-skill-md-for-productivity-2026-Dec-20.html
+    urls:
+      - https://github.com/letta-ai/letta-code/releases
+      - https://www.npmjs.com/package/@letta-ai/letta-code/v/0.34.109
+      - https://www.npmjs.com/package/@letta-ai/letta-code/v/0.34.110
+  - fingerprint: google-skills-dec19-iam-helper-for-code-aware-access-0-1-1-uv-lock-refresh-4f45609-dec19
+    title: "google/skills updates its Code-Aware Access IAM helper skill to 0.1.1"
+    first_seen: 2026-12-20
+    digest: essential-skill-md-for-productivity-2026-Dec-20.html
+    urls:
+      - https://github.com/google/skills/commit/4f45609
+      - https://github.com/google/skills/commits/main
   - fingerprint: claude-code-2-1-353-skills-from-mcp-servers-ga-earlier-results-json-find-prune-delete-refused-rewind-fixes-subagentstop-handback-dec18
     title: "Claude Code 2.1.353 makes skills served by MCP servers generally available"
     first_seen: 2026-12-19
@@ -4699,6 +4741,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-20
+- **Qwen Code 0.30.8 treats nested SKILL.md files as bundled assets and lets separate sequential hook groups run at once** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-20.html)
+- **OpenClaw 2026.12.16 stops skill and plugin replacements from overwriting the folder you install from** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-20.html)
+- **Kilo Code CLI 7.10.0 applies organization MCP permissions to tool calls made from code-mode scripts** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-20.html)
+- **Letta Code 0.34.109 marks forked subagent conversations as subagents** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-20.html)
+- **google/skills updates its Code-Aware Access IAM helper skill to 0.1.1** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-20.html)
 
 ## 2026-Dec-19
 - **Claude Code 2.1.353 makes skills served by MCP servers generally available** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-19.html)
