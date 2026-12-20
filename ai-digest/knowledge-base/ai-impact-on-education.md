@@ -2,10 +2,49 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-19
-run_count: 131
-digest_count: 128
+last_run: 2026-12-20
+run_count: 132
+digest_count: 129
 entries:
+  - fingerprint: the-survey-12000-tertiary-ai-staff-students-doubt-own-abilities-78pct-detector-worry-dec2026
+    title: "A survey of 12,000 students and academics finds AI is shaking their confidence in their own abilities"
+    first_seen: 2026-12-20
+    digest: ai-impact-on-education-2026-Dec-20.html
+    urls:
+      - https://www.timeshighereducation.com/news/ai-making-staff-and-students-doubt-own-abilities
+      - https://www.studiosity.com/2026-global-student-wellbeing-report
+      - https://www.fenews.co.uk/education/uk-student-ai-use-hits-71-as-75-face-ai-detector-anxiety-new-2026-wellbeing-report-reveals-deepening-trust-gap
+  - fingerprint: our-futures-first-student-statement-brakes-ai-1500-students-148-universities-43pct-changed-plans-dec2026
+    title: "Over 1,500 students from 148 US universities sign a statement calling for limits on powerful AI"
+    first_seen: 2026-12-20
+    digest: ai-impact-on-education-2026-Dec-20.html
+    urls:
+      - https://www.yahoo.com/news/politics/articles/university-students-issue-statement-calling-183516211.html
+      - https://curmudgucation.substack.com/p/university-students-issue-statement
+  - fingerprint: kycir-kentucky-nearly-all-districts-ai-fewer-than-1-in-4-teacher-guidance-60-gemini-off-dec2026
+    title: "Nearly every Kentucky school district has AI, but fewer than one in four tell teachers how to use it"
+    first_seen: 2026-12-20
+    digest: ai-impact-on-education-2026-Dec-20.html
+    urls:
+      - https://www.wkms.org/education/2026-12-15/nearly-all-kentucky-school-districts-have-ai-fewer-than-1-in-4-are-telling-teachers-how-to-use-it
+      - https://epic.org/louisville-public-media-nearly-all-kentucky-school-districts-have-ai-fewer-than-1-in-4-are-telling-teachers-how-to-use-it/
+      - https://education.ky.gov/districts/tech/Pages/A.I.-in-Kentucky-Education.aspx
+  - fingerprint: anthropic-institute-490074-interviews-education-74pct-own-use-34pct-classmates-14pct-teachers-dec2026
+    title: "In 490,000 AI interviews, students rate their own AI use far more highly than their classmates’ or their teachers do"
+    first_seen: 2026-12-20
+    digest: ai-impact-on-education-2026-Dec-20.html
+    urls:
+      - https://www.edtechinnovationhub.com/news/students-praise-their-own-ai-use-more-often-than-their-classmates-anthropic-finds
+      - https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/what-half-a-million-people-want-from-ai.pdf
+      - https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+  - fingerprint: ithaka-sr-negotiating-ai-literacy-csu-123-faculty-115-students-quarter-never-heard-dec2026
+    title: "Cal State interviews show faculty and students do not agree on what “AI literacy” means"
+    first_seen: 2026-12-20
+    digest: ai-impact-on-education-2026-Dec-20.html
+    urls:
+      - https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean
+      - https://www.scholaro.com/db/News/Story/csu-faculty-students-differ-on-ai-literacy-definition-282
+      - https://sr.ithaka.org/tags/ai-literacy/
   - fingerprint: us-ed-ocr-ai-screens-civil-rights-complaints-kaizen-kaiva-107m-dec2026
     title: "The US Education Department will use AI to screen school civil-rights complaints"
     first_seen: 2026-12-12
@@ -4979,6 +5018,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-20 (5 items; item 1 from 19 Dec, item 2 from 18–19 Dec coverage of a 9 Dec statement, items 3 and 5 from 15 Dec, item 4 from 10–13 Dec — 7–11 day fallback for items 3–5; Firecrawl skipped)
+- **A survey of 12,000 students and academics finds AI is shaking their confidence in their own abilities** — Times Higher Education (19 Dec): international survey of 12,000+ tertiary students and staff (first year incl. ~1,300 academics in AU/CA/UK/US); about half of AI-using students at most moderately confident they're learning; 'learning confidence gap'; 78% of students fear false AI-detector flags, 25% very/extremely stressed; academics struggle to detect AI but feel trusted. Context: Studiosity 2026 student survey (10,330; 41% highly confident). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-20.html)
+- **Over 1,500 students from 148 US universities sign a statement calling for limits on powerful AI** — Student coalition statement (launched 9 Dec, started by MIT students; reported 18–19 Dec): 1,500+ students from 148 US universities; poll of first 717 signers: 43% changed post-grad plans because of AI, 62% mostly worried, 56% think loss of human control likely in lifetime (self-selected sample). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-20.html)
+- **Nearly every Kentucky school district has AI, but fewer than one in four tell teachers how to use it** — KyCIR / Louisville Public Media / WKMS (15 Dec): nearly all Kentucky districts have AI tools, fewer than 1 in 4 give teachers guidance; 60+ districts turn Gemini off for students but AI Overviews/AI Mode still reach them; KDE says 80% of districts report an 'intentional AI plan'. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-20.html)
+- **In 490,000 AI interviews, students rate their own AI use far more highly than their classmates’ or their teachers do** — Anthropic Institute (~10 Dec; reported 13–15 Dec): 490,074 Anthropic Interviewer conversations in 180 countries; 74% of students' own-use accounts positive vs 34% about classmates; parents 62% positive vs teachers 14% about students; polished homework then failed exams; education and work each 29% of 'want AI to improve' mentions; non-representative Claude users. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-20.html)
+- **Cal State interviews show faculty and students do not agree on what “AI literacy” means** — Ithaka S+R 'Negotiating AI Literacy' (Inside Higher Ed, 15 Dec): 123 faculty + 115 students across 15 CSU campuses (Nov 2025–May 2026); shared practical core but faculty go deeper (appropriateness, how outputs are produced); ~quarter of students never heard the term; neutrality questioned given CSU's $17M OpenAI deal; faculty say they can't teach it alone. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-20.html)
 
 ## 2026-Dec-19 (5 items; items 1, 3, 5 from 17–18 Dec, item 2 from a 16 Dec investigation syndicated 17–18 Dec, item 4 from 16–18 Dec; Firecrawl skipped)
 - **Hong Kong bans smart glasses from its university entrance exam, and anyone caught loses every result** — HKEAA (18 Dec): 2027 DSE bans smart glasses (AI/AR) and smart wearables in local and mainland centres; violators have all results cancelled; heavier phone penalties; self check-in replaced by invigilator checks; follows CityU reports of suspected smart-glasses cheating (penalties up to ending studies). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-19.html)
