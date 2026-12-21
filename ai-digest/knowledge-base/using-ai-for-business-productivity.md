@@ -2,10 +2,55 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-20
-run_count: 143
-digest_count: 143
+last_run: 2026-12-21
+run_count: 144
+digest_count: 144
 entries:
+  - fingerprint: morgan-stanley-claude-agents-reconciliation-18000-breaks-msfs-350-hedge-funds-dec2026
+    title: "Morgan Stanley puts Claude agents into finance reconciliation and hedge-fund administration"
+    first_seen: 2026-12-21
+    digest: using-ai-for-business-productivity-2026-Dec-21.html
+    urls:
+      - https://claude.com/resources/articles/morgan-stanley-works-with-claude
+      - https://blockchain.news/news/morgan-stanley-ai-agents-finance
+  - fingerprint: microsoft-dynamics-365-agents-complexity-based-copilot-credits-jan2027-copilot-studio-pack-250-dec2026
+    title: "Microsoft will meter Dynamics 365 agents by task complexity, and Copilot credit packs go up 25%"
+    first_seen: 2026-12-21
+    digest: using-ai-for-business-productivity-2026-Dec-21.html
+    urls:
+      - https://www.cio.com/article/4258893/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter.html
+      - https://erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january/
+      - https://www.channelinsider.com/channel-business/news-dynamics-365-copilot-credit-billing-partners/
+      - https://www.eweek.com/news/copilot-studio-credit-pack-price-increase-2027/
+      - https://www.dutchitchannel.nl/news/767346/microsoft-past-verbruik-copilot-credits-voor-dynamics-365-aan
+  - fingerprint: emburse-ai-index-employee-expensed-ai-spend-250pct-anthropic-4x-openai-halved-dec2026
+    title: "Emburse AI Index: AI spending that employees put on expense reports rose 250%"
+    first_seen: 2026-12-21
+    digest: using-ai-for-business-productivity-2026-Dec-21.html
+    urls:
+      - https://ffnews.com/news/emburse-employee-expensed-ai-spending-rises-250-raising-new-questions-for-2027-c-eb563850
+      - https://itbrief.com.au/story/ai-spending-nearly-doubled-tech-and-finance-leaders-need-to-understand-why
+      - https://www.emburse.com/insights/emburse-ai-index
+  - fingerprint: databricks-unity-ontology-open-source-mcp-governed-context-236b-valuation-dec2026
+    title: "Databricks opens Unity Ontology so any MCP agent can use governed business definitions"
+    first_seen: 2026-12-21
+    digest: using-ai-for-business-productivity-2026-Dec-21.html
+    urls:
+      - https://databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai
+      - https://unite.ai/databricks-opens-governed-business-context-to-mcp-compatible-agents
+      - https://letsdatascience.com/news/databricks-launches-unity-ontology-as-open-context-layer-for-1bf9cb3d
+      - https://www.constellationr.com/insights/news/databricks-passes-8-billion-revenue-run-rate-launches-unity-ontology
+      - https://latent.space/p/databricks-unity-ontology/
+  - fingerprint: google-gemini-helium-default-gemini-agent-business-40pct-fewer-tokens-dec2026
+    title: "Google makes low-cost Gemini Helium the default model for its Gemini business agent"
+    first_seen: 2026-12-21
+    digest: using-ai-for-business-productivity-2026-Dec-21.html
+    urls:
+      - https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+      - https://9to5google.com/2026/12/18/gemini-helium/
+      - https://venturebeat.com/ai/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second
+      - https://thenewstack.io/google-gemini-helium-model/
+      - https://www.constellationr.com/insights/news/google-launches-gemini-helium-steps-ai-model-cadence
   - fingerprint: ey-servicenow-employeeworks-global-it-hr-50m-3yr-34-38pct-fewer-human-tickets-dec2026
     title: "EY moves IT and HR help for its whole workforce onto ServiceNow's AI front door"
     first_seen: 2026-12-20
@@ -6081,6 +6126,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-21
+- **Morgan Stanley puts Claude agents into finance reconciliation and hedge-fund administration** — 18 Dec Anthropic case study: Sonnet 4.6 reconciliation-break agent in production, ~18,000 breaks in first month, controllers approve; MSFS embedding Opus 5.5 agents for 350+ hedge funds (~$1T AUA); no time-saved figure. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-21.html)
+- **Microsoft will meter Dynamics 365 agents by task complexity, and Copilot credit packs go up 25%** — Dec: Dynamics 365 agent Copilot Credits billed by task complexity — BC/ERP Jan 2027, CRM/Approvals Feb; Copilot Studio 25k-credit pack $200→$250 from 1 Jan 2027; PAYG $0.01 unchanged; per-task rates unpublished. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-21.html)
+- **Emburse AI Index: AI spending that employees put on expense reports rose 250%** — 18 Dec: Emburse AI Index — employee-expensed AI spend +250% YoY; ~$232M AI purchases tracked thru Nov; Anthropic spend 4x late 2026, OpenAI down >50%; vendor data, some figures inconsistent. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-21.html)
+- **Databricks opens Unity Ontology so any MCP agent can use governed business definitions** — 16 Dec: Genie Ontology renamed Unity Ontology, open-sourced in Unity Catalog OSS; MCP retrieval/contribution for any agent; human review of additions; Ontology Manager GA; $8B run rate, reported $4B raise at $236B. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-21.html)
+- **Google makes low-cost Gemini Helium the default model for its Gemini business agent** — 18 Dec: Gemini Helium replaces Gemini 4 Hydrogen at $1.50/$7.50; default model for Gemini agent incl. Workspace Business; Google claims >40% fewer output tokens at same top score; vendor benchmarks. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-21.html)
 
 ## 2026-Dec-20
 - **EY moves IT and HR help for its whole workforce onto ServiceNow's AI front door** — 17 Dec: EY expands ServiceNow EmployeeWorks firm-wide (Teams/web/mobile); largest partner deployment; joint assessment projects ~$50M over 3 yrs, 34% fewer IT and 38% fewer HR issues needing a human at full adoption; vendor projections. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-20.html)
