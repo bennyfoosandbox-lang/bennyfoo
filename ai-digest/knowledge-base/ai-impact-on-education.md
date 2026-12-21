@@ -2,10 +2,56 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-20
-run_count: 132
-digest_count: 129
+last_run: 2026-12-21
+run_count: 133
+digest_count: 130
 entries:
+  - fingerprint: california-sb1288-working-group-report-teacher-ai-training-lottery-adoption-outpacing-governance-dec2026
+    title: "California’s own AI working group says teacher training is still a “lottery”"
+    first_seen: 2026-12-21
+    digest: ai-impact-on-education-2026-Dec-21.html
+    urls:
+      - https://www.paloaltoonline.com/education/2026/12/21/california-wanted-to-get-ahead-of-the-curve-on-ai-for-teachers-training-is-still-a-lottery/
+      - https://www.almanacnews.com/education/2026/12/21/california-wanted-to-get-ahead-of-the-curve-on-ai-for-teachers-training-is-still-a-lottery/
+      - https://www.rwcpulse.com/education/2026/12/21/california-wanted-to-get-ahead-of-the-curve-on-ai-for-teachers-training-is-still-a-lottery/
+      - https://www.cde.ca.gov/ci/pl/aiineducationworkgroup.asp
+  - fingerprint: chung-ang-university-software-college-ai-cheating-finals-verification-retest-dec2026
+    title: "A Seoul university catches AI cheating in finals and makes suspected students sit a verification test"
+    first_seen: 2026-12-21
+    digest: ai-impact-on-education-2026-Dec-21.html
+    urls:
+      - https://en.sedaily.com/society/2026/12/21/chung-ang-university-finds-ai-cheating-in-final-exams
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008903260
+      - https://www.news1.kr/society/education/6394210
+      - https://view.asiae.co.kr/article/2026122117060221425
+  - fingerprint: hechinger-dont-look-at-us-district-ai-policies-decatur-clover-elma-dec2026
+    title: "“Don’t look at us”: US districts trying to write AI rules find there is no model to copy"
+    first_seen: 2026-12-21
+    digest: ai-impact-on-education-2026-Dec-21.html
+    urls:
+      - https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/
+      - https://www.seattletimes.com/education-lab/schools-are-grappling-with-ai-policies-everyone-has-a-different-viewpoint/
+      - https://www.yahoo.com/news/us/articles/don-t-look-us-schools-100000231.html
+      - https://www.seattleschild.com/ai-in-schools-students-want-limits/
+  - fingerprint: anthropic-submission-south-australia-royal-commission-ai-schools-protect-thinking-oral-exams-dec2026
+    title: "Anthropic tells a South Australian inquiry that schools should protect the thinking AI can erode"
+    first_seen: 2026-12-21
+    digest: ai-impact-on-education-2026-Dec-21.html
+    urls:
+      - https://econotimes.com/Anthropic-Urges-South-Australia-to-Require-Purpose-Built-School-AI-Tools-1787179
+      - https://www.digitaltoday.co.kr/en/view/142150/anthropic-warns-ai-could-weaken-students-thinking-calls-for-changes-to-school-assessments
+      - https://letsdatascience.com/news/anthropic-tells-south-australia-ai-inquiry-education-should-be064965
+      - https://theoutpost.ai/news-story/anthropic-warns-ai-can-erode-students-thinking-skills-in-submission-to-sa-inquiry-36460/
+  - fingerprint: netherlands-public-ai-service-kennisnet-ai-hub-primary-secondary-10-7m-2027-regieplan-dec2026
+    title: "The Netherlands will build a public AI service for its schools instead of banning the technology"
+    first_seen: 2026-12-21
+    digest: ai-impact-on-education-2026-Dec-21.html
+    urls:
+      - https://www.kennisnet.nl/artificial-intelligence/publieke-ai-voorziening-voor-het-funderend-onderwijs/
+      - https://sivon.nl/2026/12/brede-samenwerking-voor-publieke-ai-voorziening-funderend-onderwijs/
+      - https://www.kienict.nl/kabinet-maakt-107-miljoen-euro-vrij-voor-publieke-ai-voorziening-in-het-onderwijs/
+      - https://nos.nl/artikel/2642750-kabinet-wil-strengere-ai-regels-op-scholen-alleen-als-het-helpt-bij-leren
+      - https://dailyaibrief.com/news/dutch-schools-public-ai-service-lrJPmdlS
   - fingerprint: the-survey-12000-tertiary-ai-staff-students-doubt-own-abilities-78pct-detector-worry-dec2026
     title: "A survey of 12,000 students and academics finds AI is shaking their confidence in their own abilities"
     first_seen: 2026-12-20
@@ -5018,6 +5064,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-21 (5 items; items 1–2 from 21 Dec, item 3 ~21 Dec (exact day unconfirmed), item 4 from ~16 Dec, item 5 from 7 to mid-Dec fallback; Firecrawl skipped)
+- **California’s own AI working group says teacher training is still a “lottery”** — Palo Alto Online/Almanac (21 Dec) on the November report of the 50-member SB 1288 working group: many CA teachers have no AI training; survey sent to 2,375 on CDE lists (May), 10% of respondents report no AI use, 55% use it for admin; “adoption is outpacing governance”; asks for annual funded training, AI literacy in credentialing, AI never sole basis for grading/discipline/SPED decisions; group now disbanded. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-21.html)
+- **A Seoul university catches AI cheating in finals and makes suspected students sit a verification test** — Chung-Ang University, Seoul (21 Dec): AI cheating confirmed in a College of Software course (professor notice 18 Dec); small number of suspected students get a “verification test” (university denies random retests); AI logs/query times may be checked; self-reporters may retest; zero-tolerance rule = fail all semester courses + disciplinary committee. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-21.html)
+- **“Don’t look at us”: US districts trying to write AI rules find there is no model to copy** — Hechinger Report (Ariel Gilreath, Neal Morton; ~21 Dec, syndicated): Clover SC pauses chatbots to one approved platform while drafting policy; Decatur GA blocks most AI until board policy, teacher-by-teacher rules; Elma WA has no restrictions, relies on mastery-based teaching; Ohio and Tennessee mandate district policies, Washington State can only recommend. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-21.html)
+- **Anthropic tells a South Australian inquiry that schools should protect the thinking AI can erode** — Anthropic submission to SA Royal Commission into AI (reported from ~16 Dec): unsupervised school AI may erode thinking; recommends supervised work, oral exams, process checks, purpose-built supervised tools (Claude “not intended for children”); cites own study of 52 mostly junior engineers (50% vs 67% on skills test); commercial interest; commission reports by 1 Jul 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-21.html)
+- **The Netherlands will build a public AI service for its schools instead of banning the technology** — Netherlands (national plan 7 Dec, State Secretary Judith Tielen; service partnership mid-Dec): Kennisnet to build a public “AI hub” for primary/secondary schools with PO-Raad, VO-raad, SIVON, SURF, NOLAI; €10.7M in 2027, €7.4M/yr after; test 2027, use 2028–29, scale 2030–31; no general primary-school ban; national agreements incl. age limits early 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-21.html)
 
 ## 2026-Dec-20 (5 items; item 1 from 19 Dec, item 2 from 18–19 Dec coverage of a 9 Dec statement, items 3 and 5 from 15 Dec, item 4 from 10–13 Dec — 7–11 day fallback for items 3–5; Firecrawl skipped)
 - **A survey of 12,000 students and academics finds AI is shaking their confidence in their own abilities** — Times Higher Education (19 Dec): international survey of 12,000+ tertiary students and staff (first year incl. ~1,300 academics in AU/CA/UK/US); about half of AI-using students at most moderately confident they're learning; 'learning confidence gap'; 78% of students fear false AI-detector flags, 25% very/extremely stressed; academics struggle to detect AI but feel trusted. Context: Studiosity 2026 student survey (10,330; 41% highly confident). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-20.html)
