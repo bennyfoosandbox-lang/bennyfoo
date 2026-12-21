@@ -2,10 +2,49 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-20
-run_count: 137
-digest_count: 137
+last_run: 2026-12-21
+run_count: 138
+digest_count: 138
 entries:
+  - fingerprint: awesome-copilot-3d-printing-skill-gcode-stl-checkers-marlin-rrf-prusaslicer-octoprint-klipper-pr7300-dec20
+    title: "awesome-copilot adds a 3D-printing skill that checks G-code and STL files before you print"
+    first_seen: 2026-12-21
+    digest: essential-skill-md-for-productivity-2026-Dec-21.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/7300
+      - https://github.com/github/awesome-copilot/commit/a0fa740
+  - fingerprint: qwen-code-0-30-9-halves-startup-skill-listing-disabled-skill-hints-mcp-2026-07-28-negotiation-dec20
+    title: "Qwen Code 0.30.9 cuts its startup skill list roughly in half"
+    first_seen: 2026-12-21
+    digest: essential-skill-md-for-productivity-2026-Dec-21.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9
+      - https://github.com/QwenLM/qwen-code/pull/21633
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.30.9
+  - fingerprint: awesome-copilot-azure-skills-batch-c41c3ad-azure-mcp-4-0-0-beta14-allowlist-foundry-langchain-hosting-dec20
+    title: "Microsoft updates eight Azure skill plugins in awesome-copilot so their hooks allow Azure MCP 4.0.0-beta.14 tools"
+    first_seen: 2026-12-21
+    digest: essential-skill-md-for-productivity-2026-Dec-21.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/7337
+      - https://github.com/github/awesome-copilot/pull/7330
+      - https://github.com/microsoft/azure-skills
+  - fingerprint: auggie-1-3-1-folder-trust-only-with-project-resources-1-3-0-trust-gate-mcp-extensions-hooks-no-skills-bounded-discovery-dec20
+    title: "Auggie 1.3.1 asks about folder trust only when a workspace has something to run"
+    first_seen: 2026-12-21
+    digest: essential-skill-md-for-productivity-2026-Dec-21.html
+    urls:
+      - https://www.npmjs.com/package/@augmentcode/auggie/v/1.3.1
+      - https://www.npmjs.com/package/@augmentcode/auggie/v/1.3.0
+      - https://www.augmentcode.com/changelog
+  - fingerprint: awesome-copilot-webmcp-0-2-2-check-page-tools-before-clicking-rug-orchestrator-1-0-1-planning-order-work-hub-token-fix-dec20
+    title: "WebMCP skill 0.2.2 has agents check a page's own tools before clicking, and the RUG orchestrator's planning order is fixed"
+    first_seen: 2026-12-21
+    digest: essential-skill-md-for-productivity-2026-Dec-21.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/7321
+      - https://github.com/github/awesome-copilot/pull/7319
+      - https://github.com/github/awesome-copilot/pull/7352
   - fingerprint: qwen-code-0-30-8-nested-skill-md-bundled-assets-sequential-hook-groups-userpromptsubmit-exit2-blocks-shared-skill-watchers-dec19
     title: "Qwen Code 0.30.8 treats nested SKILL.md files as bundled assets and lets separate sequential hook groups run at once"
     first_seen: 2026-12-20
@@ -4741,6 +4780,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-21
+- **awesome-copilot adds a 3D-printing skill that checks G-code and STL files before you print** — PR #7300 (jhauga) merged 20 Dec: skills/3d-printing SKILL.md, scripts check-gcode.py/check-stl.py + tests, 7 references, ~15 STL assets; Marlin/RRF, PrusaSlicer (Orca/Bambu profiles), OctoPrint/Klipper-Moonraker; open high-severity review comments on checkers. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-21.html)
+- **Qwen Code 0.30.9 cuts its startup skill list roughly in half** — 0.30.9 (20 Dec): #21633 shorter default/bundled skill descriptions ~halve startup listing + size budgets; #21625 disabled-skill hints withheld on discovery read failure; #21463 MCP httpUrl versionNegotiation auto -> 2026-07-28 protocol; #21620 MCP OAuth retry waits for transport close; #21644 429 backoff fix. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-21.html)
+- **Microsoft updates eight Azure skill plugins in awesome-copilot so their hooks allow Azure MCP 4.0.0-beta.14 tools** — PRs #7330-#7338 (tmeschter) merged 20 Dec: aks-skills 1.0.27, azure-advisor 1.0.25, azure-cost 1.0.33, azure-kusto-graph-skills 1.0.49, azure-local-skills 1.0.38, azure-observability 1.0.10, azure 1.2.154, foundry-iq-skills 0.3.11; pin c41c3ad; @azure/mcp beta.12->beta.14 + hook allowlist; microsoft-foundry LangChain/LangGraph hosting Python-only, enable_auto_tracing only with opentelemetry extra. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-21.html)
+- **Auggie 1.3.1 asks about folder trust only when a workspace has something to run** — Auggie 1.3.0 (16 Dec): trust prompt before MCP servers/extensions/hooks, worktrees inherit trust, local MCP exec without shell; 1.3.1 (20 Dec 00:20Z): no trust prompt without project resources, cloud secret eligibility, prompt caching during MCP startup; changelog carries --no-skills, bounded skill discovery, ACP slash menu lists skills. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-21.html)
+- **WebMCP skill 0.2.2 has agents check a page's own tools before clicking, and the RUG orchestrator's planning order is fixed** — 20 Dec: #7321 webmcp 0.2.2 (hadarge) loads with browser-extension skill, check WebMCP tools before clicking; reviewer suggested treat page tools as content (not shipped); #7319 RUG orchestrator todo-list vs planning-subagent fix, rug-agentic-workflow 1.0.0->1.0.1; #7352 work-hub mixed-case owner token lookup, version not bumped (1.0.3). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-21.html)
 
 ## 2026-Dec-20
 - **Qwen Code 0.30.8 treats nested SKILL.md files as bundled assets and lets separate sequential hook groups run at once** — [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-20.html)
