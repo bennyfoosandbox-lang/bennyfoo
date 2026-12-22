@@ -2,10 +2,55 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-21
-run_count: 133
-digest_count: 130
+last_run: 2026-12-22
+run_count: 134
+digest_count: 131
 entries:
+  - fingerprint: korea-university-screening-trap-question-120-admit-164-flagged-956-online-final-dec2026
+    title: "A trap question at Korea University leads 120 students to admit using AI in an online final"
+    first_seen: 2026-12-22
+    digest: ai-impact-on-education-2026-Dec-22.html
+    urls:
+      - https://www.koreaherald.com/article/10977370
+      - https://www.koreajoongangdaily.com/korea/gotcha-trick-question-catches-120-korea-university-students-cheating-with-ai/13034856
+      - https://en.sedaily.com/society/2026/12/22/korea-university-catches-120-students-cheating-with-ai-on
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008905793
+      - https://en.nocutnews.co.kr/news/6625220
+  - fingerprint: nyc-ai-policy-little-change-high-schools-students-say-stuyvesant-francis-lewis-bronx-science-dec2026
+    title: "Update: New York City’s AI limits have changed little in high schools, students say"
+    first_seen: 2026-12-22
+    digest: ai-impact-on-education-2026-Dec-22.html
+    urls:
+      - https://www.chalkbeat.org/newyork/2026/12/21/high-school-students-respond-to-nyc-ai-policy/
+      - https://cbnewsletters.chalkbeat.org/p/newsletter-title-e2bb42d7dbc747cb
+      - https://www.chalkbeat.org/newyork/2026/09/02/what-to-know-about-nyc-public-schools-generative-ai-ban-screen-time-limits/
+  - fingerprint: korea-moe-10-year-ban-extend-university-transfer-exams-yonsei-two-suspects-dec19-retroactive-dec2026
+    title: "Update: South Korea plans to extend its 10-year exam ban to university transfer tests"
+    first_seen: 2026-12-22
+    digest: ai-impact-on-education-2026-Dec-22.html
+    urls:
+      - https://asiadaily.org/news/23459/
+      - https://supple.kr/news/cmxwtg5017ebjsz9u84d8o26y
+      - https://en.sedaily.com/society/2026/12/20/yonsei-hit-by-another-ai-cheating-case-this-time-in
+      - https://en.edaily.co.kr/news/eda202612195142/
+      - https://www.etnews.com/20261217000179
+  - fingerprint: penn-state-its-ok-because-23-rationalizations-student-ai-writing-aies-2026-dec2026
+    title: "Students find 23 ways to justify using AI in their writing, even against their own ethics"
+    first_seen: 2026-12-22
+    digest: ai-impact-on-education-2026-Dec-22.html
+    urls:
+      - https://www.psu.edu/news/information-sciences-and-technology/story/beliefs-versus-behavior-study-reveals-how-students-0
+      - https://phys.org/news/2026-12-beliefs-behavior-reveals-students-ai.html
+      - https://ojs.aaai.org/index.php/AIES/article/view/43245
+      - https://arxiv.org/abs/2605.29090
+  - fingerprint: iu-lernreport-2026-germany-ai-learning-57-9pct-superficial-56pct-unlearn-58pct-dec2026
+    title: "In Germany, most people now learn with AI, and more than half of them say it makes learning shallower"
+    first_seen: 2026-12-22
+    digest: ai-impact-on-education-2026-Dec-22.html
+    urls:
+      - https://www.iu.de/news/en/iu-learning-report-2026-significant-increase-in-the-use-of-ai-for-learning/
+      - https://www.openpr.de/news/1333614/IU-Lernreport-2026-KI-Erfahrung-beim-Lernen-deutlich-gestiegen-idw.html
+      - https://aktuell24.ch/2026/12/07/iu-lernreport-2026-ki-erfahrung-beim-lernen-deutlich-gestiegen/
   - fingerprint: california-sb1288-working-group-report-teacher-ai-training-lottery-adoption-outpacing-governance-dec2026
     title: "California’s own AI working group says teacher training is still a “lottery”"
     first_seen: 2026-12-21
@@ -5064,6 +5109,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-22 (5 items; items 1–2 from 21–22 Dec, item 3 from 19–21 Dec, item 4 from ~16 Dec, item 5 a 7 Dec fallback; items 2–3 are updates; Firecrawl skipped)
+- **A trap question at Korea University leads 120 students to admit using AI in an online final** — Korea University, Seoul (online final 17 Dec; reported 21–22 Dec): one out-of-syllabus “screening” question in “Human Relations and Mental Health”; 956 sat, 164 (17%) flagged, 120 admitted AI use, 44 asked to explain; professor apologised to any wrongly suspected; interviews then oral exams; professor’s own initiative, not campus policy. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-22.html)
+- **Update: New York City’s AI limits have changed little in high schools, students say** — Chalkbeat (21 Dec), update to the NYC AI policy story: students at Stuyvesant, Francis Lewis and Bronx Science report little change or enforcement; one junior unaware of the policy; English teachers stricter than maths; two 45-min AI literacy modules required; small number of interviews, not a survey. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-22.html)
+- **Update: South Korea plans to extend its 10-year exam ban to university transfer tests** — Korea MOE (reported 21 Dec): preparing law change to apply the 10-year ban (in force 16 Dec for CSAT and university-run entrance tests) to transfer exams, retroactive to this year; follows two suspects at Yonsei’s 19 Dec transfer exam (hidden phone/mini camera); six CSAT smart-device cheats already barred 10 years (17 Dec). Proposal, not law. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-22.html)
+- **Students find 23 ways to justify using AI in their writing, even against their own ethics** — Penn State IST (Jiyoon Kim et al., AAAI/ACM AIES 2026; publicised ~16 Dec): 20 US student interviews, 12 with chat logs/course materials; 23 rationalizations; 16 of 20 revised theirs mid-interview; clear policy alone not enough — explain the reason; small qualitative sample. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-22.html)
+- **In Germany, most people now learn with AI, and more than half of them say it makes learning shallower** — IU Internationale Hochschule Lernreport (7 Dec; 2,512 people aged 16–65, July 2026): AI use for learning 35.8% (2024) → 57.9% (2026), 87.1% of ≤25s; 77.2% of mostly-AI learners report better results; 58.3% fear losing basic skills; 56.0% learn more superficially; self-reported, private-university source. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-22.html)
 
 ## 2026-Dec-21 (5 items; items 1–2 from 21 Dec, item 3 ~21 Dec (exact day unconfirmed), item 4 from ~16 Dec, item 5 from 7 to mid-Dec fallback; Firecrawl skipped)
 - **California’s own AI working group says teacher training is still a “lottery”** — Palo Alto Online/Almanac (21 Dec) on the November report of the 50-member SB 1288 working group: many CA teachers have no AI training; survey sent to 2,375 on CDE lists (May), 10% of respondents report no AI use, 55% use it for admin; “adoption is outpacing governance”; asks for annual funded training, AI literacy in credentialing, AI never sole basis for grading/discipline/SPED decisions; group now disbanded. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-21.html)
