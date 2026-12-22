@@ -2,10 +2,51 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-21
-run_count: 138
-digest_count: 138
+last_run: 2026-12-22
+run_count: 139
+digest_count: 139
 entries:
+  - fingerprint: skills-sh-leaderboardcoup-9100-fake-skills-surge-sh-kit-repos-windows-infostealer-audits-safe-jfrog-dec21
+    title: "About 9,100 fake skills took over the skills.sh rankings to install a Windows password stealer"
+    first_seen: 2026-12-22
+    digest: essential-skill-md-for-productivity-2026-Dec-22.html
+    urls:
+      - https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+      - https://github.com/jfrog/research/blob/main/post/leaderboardcoup-skills-sh-campaign-windows-infostealer.md
+      - https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html
+      - https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261221/
+  - fingerprint: skills-cli-1-12-1-risk-tier-audit-blocks-critical-noninteractive-skills-migrate-universal-agents-dir-find-skills-confirm-dec21
+    title: "The skills CLI 1.12.1 blocks critical-risk skills in unattended installs and adds skills migrate"
+    first_seen: 2026-12-22
+    digest: essential-skill-md-for-productivity-2026-Dec-22.html
+    urls:
+      - https://github.com/vercel-labs/skills/releases/tag/v1.12.1
+      - https://www.npmjs.com/package/skills/v/1.12.1
+      - https://github.com/vercel-labs/skills
+  - fingerprint: claude-code-2-1-354-opus-5-6-sonnet-5-6-default-skill-model-alias-fixes-medium-effort-memory-md-limit-warning-dec21
+    title: "Claude Code 2.1.354 moves to Opus 5.6 and Sonnet 5.6 and fixes skills that run on the wrong model"
+    first_seen: 2026-12-22
+    digest: essential-skill-md-for-productivity-2026-Dec-22.html
+    urls:
+      - https://github.com/anthropics/claude-code/releases/tag/v2.1.354
+      - https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
+      - https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.354
+  - fingerprint: ui5-plugins-0-1-10-0-1-11-ui5-design-advisor-skill-fiori-review-codex-marketplace-awesome-copilot-7394-dec21
+    title: "SAP's UI5 plugins add a design-advisor skill that picks the right control and reviews apps against Fiori guidelines"
+    first_seen: 2026-12-22
+    digest: essential-skill-md-for-productivity-2026-Dec-22.html
+    urls:
+      - https://github.com/UI5/plugins-coding-agents/releases
+      - https://github.com/UI5/plugins-coding-agents/blob/main/plugins/ui5/skills/ui5-design-advisor/SKILL.md
+      - https://github.com/github/awesome-copilot/pull/7394
+  - fingerprint: copilot-cli-1-0-130-0-prerelease-stale-skill-capitalization-fix-hook-matcher-server-tool-rename-bundled-connector-skills-dec21
+    title: "Copilot CLI 1.0.130 pre-release stops running outdated skills and changes how hooks name MCP tools"
+    first_seen: 2026-12-22
+    digest: essential-skill-md-for-productivity-2026-Dec-22.html
+    urls:
+      - https://github.com/github/copilot-cli/releases
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.130-0
+      - https://www.npmjs.com/package/@github/copilot/v/1.0.130-2
   - fingerprint: awesome-copilot-3d-printing-skill-gcode-stl-checkers-marlin-rrf-prusaslicer-octoprint-klipper-pr7300-dec20
     title: "awesome-copilot adds a 3D-printing skill that checks G-code and STL files before you print"
     first_seen: 2026-12-21
@@ -4780,6 +4821,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-22
+- **About 9,100 fake skills took over the skills.sh rankings to install a Windows password stealer** — JFrog 21 Dec: 3,778 surge.sh skills/33 hosts + 5,327 in 448 GitHub -kit repos (4,164 confirmed loader), ~101M likely artificial installs, surge.sh skills unaudited, one confirmed-malicious skill Safe on all 3 scanners; Windows/WSL infostealer; ongoing. Earlier totals 4,000+/4,980/5,050. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-22.html)
+- **The skills CLI 1.12.1 blocks critical-risk skills in unattended installs and adds skills migrate** — 21 Dec 03:06Z: risk-tier audits on add/update/use (#3228), non-interactive runs block critical, find-skills needs confirmation (#3226), skills migrate + .agents/skills (#3126); audits public GitHub only, lockfile installs and DISABLE_TELEMETRY skip them. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-22.html)
+- **Claude Code 2.1.354 moves to Opus 5.6 and Sonnet 5.6 and fixes skills that run on the wrong model** — 21 Dec: Opus 5.6/Sonnet 5.6 defaults, effort starts at medium; skill model: opus/sonnet alias fix under availableModels, one-turn skill model no longer sticks on background/resume; 3P aliases use session version; MEMORY.md limit warning; /claude-api updated; reverts SubagentStop structured-output blocking. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-22.html)
+- **SAP's UI5 plugins add a design-advisor skill that picks the right control and reviews apps against Fiori guidelines** — 21 Dec: v0.1.10 adds ui5-design-advisor (#129; select + review modes), Claude Code/Copilot marketplace (#175), Codex support (#122), chrome-devtools-mcp pin (#176); v0.1.11 removes empty .mcp.json (#188); awesome-copilot #7394. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-22.html)
+- **Copilot CLI 1.0.130 pre-release stops running outdated skills and changes how hooks name MCP tools** — 1.0.130-0 (21 Dec 02:54Z): stale skill differing by capitalization fixed, bundled skills work with Connectors, permissionRequest matchers server/tool -> server-tool; 1.0.130-2 (22 Dec 00:09Z): Opus/Sonnet 5.6, one-time approvals not reused. Stable still 1.0.129. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-22.html)
 
 ## 2026-Dec-21
 - **awesome-copilot adds a 3D-printing skill that checks G-code and STL files before you print** — PR #7300 (jhauga) merged 20 Dec: skills/3d-printing SKILL.md, scripts check-gcode.py/check-stl.py + tests, 7 references, ~15 STL assets; Marlin/RRF, PrusaSlicer (Orca/Bambu profiles), OctoPrint/Klipper-Moonraker; open high-severity review comments on checkers. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-21.html)
