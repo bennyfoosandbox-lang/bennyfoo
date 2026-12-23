@@ -2,10 +2,53 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-22
-run_count: 139
-digest_count: 139
+last_run: 2026-12-23
+run_count: 140
+digest_count: 140
 entries:
+  - fingerprint: leaderboardcoup-update-vercel-bulletin-surge-sh-delisted-blocked-10000-skills-488-kit-repos-unscanned-banner-dec22
+    title: "Update: Vercel delists the fake skills.sh sources as the count reaches about 10,000"
+    first_seen: 2026-12-23
+    digest: essential-skill-md-for-productivity-2026-Dec-23.html
+    urls:
+      - https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh
+      - https://labs.cloudsecurityalliance.org/research/alt-ciso-briefing-2026-12-22/
+      - https://aicoder.com/news/news-20261222-jfrog-leaderboardcoup-skills-sh-malicious-skills
+      - https://xygeni.io/blog/malicious-agent-skills-skills-sh/
+      - https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/
+      - https://www.clawmessenger.com/blog/skills-sh-leaderboardcoup-malware-audit
+  - fingerprint: skills-cli-1-12-2-check-json-read-only-audit-install-copy-lockfile-agentids-frozen-well-known-verify-dec22
+    title: "The skills CLI 1.12.2 adds a scriptable check for outdated or edited skills"
+    first_seen: 2026-12-23
+    digest: essential-skill-md-for-productivity-2026-Dec-23.html
+    urls:
+      - https://www.npmjs.com/package/skills/v/1.12.2
+      - https://whatsnew.fyi/product/vercel-skills/releases/v1.12.2
+      - https://github.com/vercel-labs/skills/releases
+  - fingerprint: qwen-code-0-31-0-auto-mode-out-of-workspace-reads-approval-21673-experimental-mcp-events-dec22
+    title: "Qwen Code 0.31.0 stops AUTO mode from quietly reading files outside your project"
+    first_seen: 2026-12-23
+    digest: essential-skill-md-for-productivity-2026-Dec-23.html
+    urls:
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.31.0
+      - https://github.com/QwenLM/qwen-code/pull/21673
+      - https://redreamality.com/blog/qwen-code-0-31-auto-workspace-read-gate-sse-recovery-search/
+      - https://emergent.fm/news/579
+  - fingerprint: openclaw-2026-12-18-stable-automation-suggestions-toolsallow-clawhub-release-check-workspace-plugin-tools-dec22
+    title: "OpenClaw 2026.12.18 learns from past automation runs and checks what ClawHub sends it"
+    first_seen: 2026-12-23
+    digest: essential-skill-md-for-productivity-2026-Dec-23.html
+    urls:
+      - https://www.npmjs.com/package/openclaw/v/2026.12.18
+      - https://github.com/openclaw/openclaw/releases
+  - fingerprint: claude-projects-message-each-other-beta-pro-max-ultra-allow-once-always-allow-dec22
+    title: "Claude projects can now message each other"
+    first_seen: 2026-12-23
+    digest: essential-skill-md-for-productivity-2026-Dec-23.html
+    urls:
+      - https://claude.com/changelog/projects-can-message-each-other
+      - https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta
+      - https://adaptd.ai/updates/claude-projects-message-each-other-beta/
   - fingerprint: skills-sh-leaderboardcoup-9100-fake-skills-surge-sh-kit-repos-windows-infostealer-audits-safe-jfrog-dec21
     title: "About 9,100 fake skills took over the skills.sh rankings to install a Windows password stealer"
     first_seen: 2026-12-22
@@ -4821,6 +4864,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-23
+- **Update: Vercel delists the fake skills.sh sources as the count reaches about 10,000** — Update to 22 Dec item. Vercel bulletin 21 Dec: surge.sh delisted + blocked from indexing, GitHub-hosted skills under investigation, banner on unscanned skills; JFrog count ~10,000 (3,778 surge.sh + 6,247 in 488 GitHub repos, was 5,327/448); reports conflict on whether campaign has stopped. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-23.html)
+- **The skills CLI 1.12.2 adds a scriptable check for outdated or edited skills** — npm 22 Dec 08:11Z: skills check --json (read-only, exit 1 on update/missing/local change/failed source), install --copy from lockfile, agentIds in list --json, frozen well-known skills verified before writing (#3251). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-23.html)
+- **Qwen Code 0.31.0 stops AUTO mode from quietly reading files outside your project** — npm 22 Dec 05:54Z: AUTO mode out-of-workspace reads need approval, declined in non-interactive runs (#21673); experimental.mcpEvents subscriptions (off by default, interactive only, per-subscription approval); optional MySQL for managed serve. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-23.html)
+- **OpenClaw 2026.12.18 learns from past automation runs and checks what ClawHub sends it** — npm 22 Dec 17:30Z: suggestions from past automation runs (#224876), ClawHub verifies requested release (#225478), plugin tools from agent workspace (#229073), toolsAllow enforced for built-in tools in automation scripts (#228738), opus/sonnet aliases -> 5.6. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-23.html)
+- **Claude projects can now message each other** — 22 Dec beta, Pro/Max/Ultra: project-to-project messages, Allow once / Always allow, per-project off switch. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-23.html)
 
 ## 2026-Dec-22
 - **About 9,100 fake skills took over the skills.sh rankings to install a Windows password stealer** — JFrog 21 Dec: 3,778 surge.sh skills/33 hosts + 5,327 in 448 GitHub -kit repos (4,164 confirmed loader), ~101M likely artificial installs, surge.sh skills unaudited, one confirmed-malicious skill Safe on all 3 scanners; Windows/WSL infostealer; ongoing. Earlier totals 4,000+/4,980/5,050. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-22.html)
