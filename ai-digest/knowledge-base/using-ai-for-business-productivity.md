@@ -2,10 +2,57 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-22
-run_count: 145
-digest_count: 145
+last_run: 2026-12-23
+run_count: 146
+digest_count: 146
 entries:
+  - fingerprint: sap-pigment-exclusive-talks-acquisition-autonomous-planning-reported-3b-dec2026
+    title: "SAP moves to buy AI planning startup Pigment, two months after it was valued at $2.3 billion"
+    first_seen: 2026-12-23
+    digest: using-ai-for-business-productivity-2026-Dec-23.html
+    urls:
+      - https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/
+      - https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html
+      - https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/
+      - https://barc.com/sap-pigment-acquisition-enterprise-planning/
+      - https://www.constellationr.com/insights/news/sap-acquire-pigment-eyes-ai-first-enterprise-planning
+  - fingerprint: mollick-onet-tasks-opus-5-6-52pct-everyday-11pct-demanding-ai-graded-dec2026
+    title: "Mollick tests AI on 5,327 real job tasks: half the everyday work passed, but AI did the grading"
+    first_seen: 2026-12-23
+    digest: using-ai-for-business-productivity-2026-Dec-23.html
+    urls:
+      - https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep
+      - https://github.com/emollick/onet-tasks
+      - https://aiweekly.co/alerts/mollicks-ai-graders-pass-opus-56-on-52-of-5327-onet-tasks
+      - https://blog.pebblous.ai/report/mollick-onet-tasks-grader-2026-12/en/
+  - fingerprint: openai-voyager-gpt-ada-invite-only-unreleased-models-select-companies-dec2026
+    title: "OpenAI's Voyager sells hand-picked companies access to models nobody else can use"
+    first_seen: 2026-12-23
+    digest: using-ai-for-business-productivity-2026-Dec-23.html
+    urls:
+      - https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html
+      - https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/
+      - https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios
+      - https://www.datacamp.com/blog/openai-voyager-and-gpt-ada
+      - https://www.techtimes.com/articles/332845/20261222/openai-voyager-opens-gpt-ada-model-select-firms-may-take-share-their-revenue.htm
+  - fingerprint: jfrog-leaderboardcoup-9100-malicious-skills-skills-sh-windows-infostealer-dec2026
+    title: "About 9,100 fake AI agent skills reached a popular directory, and its safety checks did not stop them"
+    first_seen: 2026-12-23
+    digest: using-ai-for-business-productivity-2026-Dec-23.html
+    urls:
+      - https://bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials
+      - https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html
+      - https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/
+      - https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer
+  - fingerprint: deepmind-security-oversight-agent-allow-ask-deny-antigravity-gemini-dec2026
+    title: "Google puts a security checker between AI agents and the actions they take"
+    first_seen: 2026-12-23
+    digest: using-ai-for-business-productivity-2026-Dec-23.html
+    urls:
+      - https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+      - https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/
+      - https://news.sulat.com/2026/12/23/deepmind-security-oversight-agent/
+      - https://ai.info/news/google-deepmind-ai-agent-security-oversight-rollout
   - fingerprint: anthropic-claude-opus-5-6-sonnet-5-6-flat-prices-automationbench-63pct-dec2026
     title: "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at the same prices, with a big jump on business workflows"
     first_seen: 2026-12-22
@@ -6169,6 +6216,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-23
+- **SAP moves to buy AI planning startup Pigment, two months after it was valued at $2.3 billion** — 22 Dec (update to Oct funding entry): exclusive talks, not signed; price undisclosed, ~$3B per CNBC source; to become SAP's preferred planning platform, SAC and IBP stay; close expected H1 2027 after works council and regulators. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-23.html)
+- **Mollick tests AI on 5,327 real job tasks: half the everyday work passed, but AI did the grading** — 21 Dec: Opus 5.6 agents on 5,327 O*NET tasks/806 jobs; AI graders: 52% everyday and 11% demanding need no human work; 70%/33% after AI review rounds; other vendors' judges ~45% everyday; simulated, self-graded, no full human check. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-23.html)
+- **OpenAI's Voyager sells hand-picked companies access to models nobody else can use** — 21 Dec: invite-only access to unreleased models, first GPT-Ada; testers AMD, Shopify, Epic, Higgsfield, Diode; eligibility checks, stricter terms; no published price, revenue share possible (Brockman/Bloomberg); no wide release planned. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-23.html)
+- **About 9,100 fake AI agent skills reached a popular directory, and its safety checks did not stop them** — 21 Dec: JFrog 'LeaderboardCoup' — ~9,100 malicious skills on Vercel's skills.sh, inflated rankings, Windows/WSL infostealer; scans did not stop it; Vercel removed them; real infections unknown. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-23.html)
+- **Google puts a security checker between AI agents and the actions they take** — 21 Dec: pre-action allow/ask/deny review, rules first then AI judge; tens of millions of internal actions, ~99% routine pass; ~3x fewer prompt injections per Google (2.2x in paper per one review); weak on cross-session attacks; rolling out in Antigravity and Gemini app. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-23.html)
 
 ## 2026-Dec-22
 - **Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at the same prices, with a big jump on business workflows** — 21 Dec: same API prices ($4/$20, $2/$10); AutomationBench 1.5 Opus 27→63%, Sonnet 35→50% (vendor); below 5.5 on GDPval-AA per outside write-ups; ZDR available to enterprise; Sonnet ~10% more usage in Claude Code. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-22.html)
