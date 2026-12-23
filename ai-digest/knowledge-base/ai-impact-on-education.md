@@ -2,10 +2,57 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-22
-run_count: 134
-digest_count: 131
+last_run: 2026-12-23
+run_count: 135
+digest_count: 132
 entries:
+  - fingerprint: gujarat-ai-for-every-student-mission-compulsory-first-year-8-hour-audit-course-2027-28-dec2026
+    title: "Gujarat makes an AI foundation course compulsory for every first-year college student"
+    first_seen: 2026-12-23
+    digest: ai-impact-on-education-2026-Dec-23.html
+    urls:
+      - https://openthemagazine.com/india/gujarat-makes-ai-compulsory-for-college-students-should-the-rest-of-india-follow
+      - https://educationbytes.in/gujarat-makes-ai-foundation-course-mandatory-for-all-first-year-college-students/
+      - https://aifront-page.com/gujarat-ai-learning-compulsory-college-students-2027-28/
+      - https://www.collegesimplified.in/blogs/gujarat-makes-ai-foundation-learning-compulsory-for-first-year-college-students-what-the-new-policy
+  - fingerprint: andhra-pradesh-bodhan-ai-tutor-smart-boards-all-schools-june-2027-naidu-3000-teachers-dec2026
+    title: "Andhra Pradesh plans an AI tutor on classroom smart boards across the state from June 2027"
+    first_seen: 2026-12-23
+    digest: ai-impact-on-education-2026-Dec-23.html
+    urls:
+      - https://www.deccanchronicle.com/southern-states/andhra-pradesh/from-next-academic-year-ap-schools-will-have-ai-tutors-2016411
+      - https://www.thenewsminute.com/andhra-pradesh/andhra-pradesh-to-introduce-ai-tutors-in-government-schools-from-june-2027
+      - https://www.thehansindia.com/andhra-pradesh/govt-will-recruit-3000-more-teachers-cm-chandrababu-naidu-1154744
+      - https://www.nationpress.com/national/naidus-bodhan-ai-tutor-for-all-schools-by-2027
+      - https://educationpost.in/news/education/schools/andhra-pradesh-3000-teacher-recruitment-ai-tutors-schools-2027
+  - fingerprint: vermont-champlain-valley-36-teachers-vali-uvm-open-source-k12-ai-literacy-pilot-hechinger-dec2026
+    title: "Vermont schools pilot lessons that teach students to question AI, not just use it"
+    first_seen: 2026-12-23
+    digest: ai-impact-on-education-2026-Dec-23.html
+    urls:
+      - https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/
+      - https://www.vermontpublic.org/local-news/2026-12-22/vermont-teachers-pilot-ai-literacy-curriculum
+      - https://vermontcomplexsystems.org/projects/vali/
+  - fingerprint: pisa-2025-england-national-report-vol2-ai-schoolwork-below-oecd-10pct-daily-reading-gap-dec2026
+    title: "Update: England’s pupils use AI for schoolwork less than the OECD average, and those who avoid it read better"
+    first_seen: 2026-12-23
+    digest: ai-impact-on-education-2026-Dec-23.html
+    urls:
+      - https://schoolsweek.co.uk/pisa-englands-pupils-less-likely-to-use-ai-for-schoolwork-than-other-countries/
+      - https://assets.publishing.service.gov.uk/media/6b22a7f779d576f302ed27df/pisa-2025-national-report-for-england-vol-2.pdf
+      - https://www.education.ox.ac.uk/news/pisa-volume-2-provides-further-insights-into-education-system/
+      - https://www.tes.com/magazine/news/general/students-feel-significantly-less-safe-englands-schools
+      - https://scoonews.com/news/pisa-pupils-rarely-use-ai-reading-scores-higher/
+  - fingerprint: france-csp-draft-programme-intelligence-artificielle-et-informatique-seconde-replaces-snt-2027-dec2026
+    title: "France drafts an AI course for every general and technological student in the first year of lycée"
+    first_seen: 2026-12-23
+    digest: ai-impact-on-education-2026-Dec-23.html
+    urls:
+      - https://www.education.gouv.fr/sites/default/files/document/projet-de-revision-du-programme-de-sciences-numeriques-et-technologie-snt-de-la-classe-de-seconde.pdf
+      - https://next.ink/274137/classe-de-seconde-lia-prend-une-place-importante-dans-le-nouveau-projet-de-programme/
+      - https://www.lefilia.fr/article/6630898-le-conseil-superieur-des-programmes-propose-un-projet-de-programme-de-seconde-centre-sur-l-ia
+      - https://www.tice-education.fr/tous-les-articles-er-ressources/objets-connectes/1956-nouveau-programme-intelligence-artificielle-informatique-seconde-snt
+      - https://www.socinfo.fr/2026-09-enseignants-info-lycee/
   - fingerprint: korea-university-screening-trap-question-120-admit-164-flagged-956-online-final-dec2026
     title: "A trap question at Korea University leads 120 students to admit using AI in an online final"
     first_seen: 2026-12-22
@@ -5109,6 +5156,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-23 (5 items; items 1–3 from 21–23 Dec, item 4 ~17 Dec (update), item 5 an 11 Dec fallback; Firecrawl skipped)
+- **Gujarat makes an AI foundation course compulsory for every first-year college student** — Gujarat, India (government resolution 21 Dec; coverage 22–23 Dec): ‘Gujarat AI for Every Student Mission’ makes an 8-hour non-credit audit course compulsory for all first-years from 2027–28; levels 2–3 optional; targets 500,000 / 100,000 / 20,000 students; first delivery Jan–Apr 2027; Open magazine warns against vendor-led curricula. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-23.html)
+- **Andhra Pradesh plans an AI tutor on classroom smart boards across the state from June 2027** — Andhra Pradesh, India (22 Dec): CM Naidu launches the smart-board ‘Bodhan AI Tutor’ at Mega Parent-Teacher Meeting 5.0 in Yemmiganur; statewide from June 2027; 3,000 more teachers; reports differ on all vs government schools; rollout details not released; no learning evidence in coverage. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-23.html)
+- **Vermont schools pilot lessons that teach students to question AI, not just use it** — Hechinger Report / Vermont Public (22 Dec): Champlain Valley district has 36 teachers studying AI’s effect on skills this year; AI unit in Practical Writing, ‘Media, AI and Society’ course from January; UVM’s Vermont AI Literacy Initiative (VALI) pilots a free open-source K–12 curriculum; no results yet. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-23.html)
+- **Update: England’s pupils use AI for schoolwork less than the OECD average, and those who avoid it read better** — England PISA 2025 national report vol. 2 (~17 Dec; update to the Sept OECD PISA/AI story): AI schoolwork use significantly below OECD average; 10% daily/almost daily, 21% once or twice a week; never-users had highest reading scores for all four uses (40+ point gap on drafting/summarising per ScooNews); no significant disadvantage gap; correlation only; 5,500+ pupils, 183 schools, early 2025. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-23.html)
+- **France drafts an AI course for every general and technological student in the first year of lycée** — France (CSP draft published 11 Dec): ‘intelligence artificielle et informatique’ to replace SNT in seconde from Sept 2027; training data, bias, trust in generative AI; read/adapt short Python only; 1.5→2 hrs/week; SIF says ~1,100 qualified teachers needed, <15% of 2,100-strong pool trained in computing; draft, needs ministerial order; no separate vocational course. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-23.html)
 
 ## 2026-Dec-22 (5 items; items 1–2 from 21–22 Dec, item 3 from 19–21 Dec, item 4 from ~16 Dec, item 5 a 7 Dec fallback; items 2–3 are updates; Firecrawl skipped)
 - **A trap question at Korea University leads 120 students to admit using AI in an online final** — Korea University, Seoul (online final 17 Dec; reported 21–22 Dec): one out-of-syllabus “screening” question in “Human Relations and Mental Health”; 956 sat, 164 (17%) flagged, 120 admitted AI use, 44 asked to explain; professor apologised to any wrongly suspected; interviews then oral exams; professor’s own initiative, not campus policy. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-22.html)
