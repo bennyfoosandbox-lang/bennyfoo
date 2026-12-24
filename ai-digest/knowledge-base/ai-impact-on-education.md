@@ -2,10 +2,60 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-23
-run_count: 135
-digest_count: 132
+last_run: 2026-12-24
+run_count: 136
+digest_count: 133
 entries:
+  - fingerprint: google-smith-v-google-wdwa-minnesota-parents-gemini-workspace-student-data-class-actions-dec2026
+    title: "Update: parents in Washington and Minnesota sue Google over student data, days after its $1 billion settlement"
+    first_seen: 2026-12-24
+    digest: ai-impact-on-education-2026-Dec-24.html
+    urls:
+      - https://www.seattletimes.com/business/technology/wa-parent-sues-google-over-gemini-ai-chatbot-collecting-student-data/
+      - https://www.spokesman.com/stories/2026/dec/24/wa-parent-sues-google-over-gemini-ai-chatbot-colle/
+      - https://news.bloomberglaw.com/class-action/minnesota-parent-sues-google-after-historic-1-billion-ftc-fine
+      - https://www.law360.com/classaction/articles/2569083
+      - https://ppc.land/google-faces-gemini-student-data-suit-days-after-1bn-ftc-penalty/
+      - https://www.businesswire.com/news/home/20261218377407/en/Hagens-Berman-Parents-Sue-Google-Alleging-Privacy-Violations-From-in-School-Services-Including-Gemini-AI
+  - fingerprint: south-carolina-s197-smart-act-leber-h3743-erickson-k2-devices-genai-model-policy-dec2026
+    title: "South Carolina lawmakers file two bills to limit AI in the youngest classrooms"
+    first_seen: 2026-12-24
+    digest: ai-impact-on-education-2026-Dec-24.html
+    urls:
+      - https://wistv.com/2026/12/23/south-carolina-lawmakers-weighing-ais-role-classrooms
+      - https://www.live5news.com/2026/12/24/south-carolina-lawmakers-weigh-ais-role-classrooms-ahead-legislative-session/
+      - https://legiscan.com/SC/bill/S0197/2027?guid=2DPKzGnOiN4YXooT5MowTX
+      - https://legiscan.com/SC/bill/H3743/2027?guid=2NCkjpRrNrMb0dsPUWZo6v
+      - https://www.foxcarolina.com/2026/06/16/greenville-county-schools-rolls-out-new-limits-classroom-devices-ai-use/
+  - fingerprint: providence-ppsd-amira-ai-reading-tutor-parents-pause-interim-superintendent-edwards-rise-ai-dec2026
+    title: "Providence’s schools chief declines to pause an AI reading tutor that parents want stopped"
+    first_seen: 2026-12-24
+    digest: ai-impact-on-education-2026-Dec-24.html
+    urls:
+      - https://www.oceanstatemedia.org/education-news/2026-12-23/parent-group-continues-to-press-providence-public-schools-over-ai-reading-tutor
+      - https://www.browndailyherald.com/article/the-ppsd-introduced-an-ai-reading-tutor-in-its-schools-parents-and-educators-have-concerns-20261204
+      - https://upriseri.com/article/most-providence-students-barely-used-amira-reading-program-data-shows/
+      - https://www.change.org/p/pause-generative-a-i-in-providence-s-pre-k-8-classrooms
+      - https://ies.ed.gov/use-work/awards/rhode-island-students-excel-through-ai-rise-ai
+      - https://ride.ri.gov/press-releases/ride-secures-more-18-million-federal-grants-advance-literacy-achievement-and-strengthen-high-quality-teaching-and-learning
+  - fingerprint: india-rajya-sabha-chaudhary-ct-ai-curriculum-classes-3-8-without-computers-diksha-17500-teachers-dec2026
+    title: "India’s government says schools can teach its new AI curriculum without computers"
+    first_seen: 2026-12-24
+    digest: ai-impact-on-education-2026-Dec-24.html
+    urls:
+      - https://www.newsage.in/cbse-ai-curriculum-classes-3-to-8/
+      - https://digitallearning.eletsonline.com/2026/12/diksha-ai-education-618-crore-sessions/
+      - https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247963&reg=48&lang=2
+      - https://www.shikso.com/educational-news/cbse-ai-computational-thinking-curriculum-classes-3-to-8-2026
+  - fingerprint: google-org-gates-fab-ai-small-models-lab-offline-gemma-ghana-kenya-south-africa-6m-dec2026
+    title: "Google and the Gates Foundation put nearly $6 million into offline AI for African primary teachers"
+    first_seen: 2026-12-24
+    digest: ai-impact-on-education-2026-Dec-24.html
+    urls:
+      - https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082
+      - https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/empowering-educators-and-learners-in-sub-saharan-africa-2026/
+      - https://edugist.org/google-deepmind-fab-ai-google-org-and-gates-foundation-partner-to-advance-ai-powered-education-in-africa/
+      - https://www.fab-ai.org/research
   - fingerprint: gujarat-ai-for-every-student-mission-compulsory-first-year-8-hour-audit-course-2027-28-dec2026
     title: "Gujarat makes an AI foundation course compulsory for every first-year college student"
     first_seen: 2026-12-23
@@ -5156,6 +5206,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-24 (5 items; items 1–4 reported 23–24 Dec, item 5 a ~16 Dec fallback; item 1 is an update; Firecrawl skipped)
+- **Update: parents in Washington and Minnesota sue Google over student data, days after its $1 billion settlement** — Smith v. Google (W.D. Wash., filed 18 Dec; Spokesman-Review coverage 24 Dec) plus a similar Minnesota federal suit the same week; Workspace for Education, Chromebooks, Gemini on by default incl. under-13s; seeks verified parental consent, deletion, access to data and chats; follows $1bn FTC settlement; separate from 1 Dec Texas suit (injunction only); no class certified. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-24.html)
+- **South Carolina lawmakers file two bills to limit AI in the youngest classrooms** — South Carolina (coverage 23–24 Dec): S.197 ‘SMART Act’ (Sen. Matt Leber, to Senate Education 15 Dec) — grade-level AI restrictions, parental notice/consent, human oversight, privacy/vendor rules; H.3743 (Rep. Shannon Erickson, 17 Dec) — state model policy by 31 May 2027 cutting devices and genAI mainly in K–2; both in committee; related H.3593 covered 14 Dec; Greenville County bans AI use K–5. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-24.html)
+- **Providence’s schools chief declines to pause an AI reading tutor that parents want stopped** — Providence, RI (Ocean State Media, 23 Dec): parent group (School Beyond Screens chapter) met interim supt Lendozia Edwards 18 Dec; she is not ready to change course on Amira (K–5 since 2024); 500+ petition signatures; voice recordings/consent dispute; district says no AI training on recordings, opt-out available; most pupils used it 1–2 hours last year; $8.4m federal RISE-AI randomised trial in grades 4–8. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-24.html)
+- **India’s government says schools can teach its new AI curriculum without computers** — India (Rajya Sabha reply, 23 Dec): MoS Jayant Chaudhary says CT & AI curriculum for Classes 3–8 (from 2026–27) can be taught without computers; CT from Class 3, core AI from Class 6; ~17,500 teachers trained via DIKSHA; 24 AI courses; 618.86 crore DIKSHA sessions; concerns about device/connectivity gaps. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-24.html)
+- **Google and the Gates Foundation put nearly $6 million into offline AI for African primary teachers** — Ghana, Kenya, South Africa (Devex ~16 Dec; Google first announced 4 Nov): nearly $6m from Google.org and Gates Foundation; Fab AI ‘Small Models Lab’; offline Gemma-based apps on teachers’ phones for primary literacy; build/test to spring 2027, classroom trials later 2027 and 2028; no results yet. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-24.html)
 
 ## 2026-Dec-23 (5 items; items 1–3 from 21–23 Dec, item 4 ~17 Dec (update), item 5 an 11 Dec fallback; Firecrawl skipped)
 - **Gujarat makes an AI foundation course compulsory for every first-year college student** — Gujarat, India (government resolution 21 Dec; coverage 22–23 Dec): ‘Gujarat AI for Every Student Mission’ makes an 8-hour non-credit audit course compulsory for all first-years from 2027–28; levels 2–3 optional; targets 500,000 / 100,000 / 20,000 students; first delivery Jan–Apr 2027; Open magazine warns against vendor-led curricula. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-23.html)
