@@ -2,10 +2,58 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-23
-run_count: 146
-digest_count: 146
+last_run: 2026-12-24
+run_count: 147
+digest_count: 147
 entries:
+  - fingerprint: metr-anthropic-control-assessment-861-staged-attacks-none-flagged-dec2026
+    title: "Outside testers staged 861 rogue-agent attacks inside Anthropic, and its human reviewers flagged none"
+    first_seen: 2026-12-24
+    digest: using-ai-for-business-productivity-2026-Dec-24.html
+    urls:
+      - https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+      - https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/
+      - https://thenextweb.com/news/metr-anthropic-report-861-staged-rogue-ai-attacks
+      - https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226
+      - https://www.computerworld.com/article/4265136/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems.html
+  - fingerprint: openai-chatgpt-dot-meeting-notes-macos-business-enterprise-transcripts-kept-dec2026
+    title: "ChatGPT can now take notes in your meetings without joining the call, and keeps transcripts until an admin says otherwise"
+    first_seen: 2026-12-24
+    digest: using-ai-for-business-productivity-2026-Dec-24.html
+    urls:
+      - https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
+      - https://learn.chatgpt.com/docs/enterprise/dots-admin-guide
+      - https://www.digitalapplied.com/blog/chatgpt-dot-meeting-notes-plans-setup-permission
+      - https://www.beri.net/article/openai-chatgpt-dot-meetings-transcription-macos-business-enterprise-consent-reminder-user-only-transcripts-retained-indefinitely-admin-enable-january-14-billing-checklist
+      - https://www.okaynews.com/openai-chatgpt-dots-meeting-notes-macos-business-enterprise/
+  - fingerprint: nikkei-225-public-filings-ai-agents-production-18-genai-149-dec2026
+    title: "Only 18 of Japan's Nikkei 225 companies can be shown to run AI agents in daily operations"
+    first_seen: 2026-12-24
+    digest: using-ai-for-business-productivity-2026-Dec-24.html
+    urls:
+      - https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/
+      - https://prtimes.com/main/html/rd/p/000000009.000186517.html
+      - https://www.zaikei.co.jp/releases/3778549/
+      - https://news.microsoft.com/source/asia/features/nikkei-225-ai-agent-adoption-2026/?lang=ja
+  - fingerprint: cloudflare-react-3000pct-incident-calls-agentic-attacks-test-sites-dec2026
+    title: "Cloudflare says emergency calls are up 3,000% as AI-run attacks go after forgotten test sites"
+    first_seen: 2026-12-24
+    digest: using-ai-for-business-productivity-2026-Dec-24.html
+    urls:
+      - https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+      - https://aiweekly.co/alerts/cloudflare-react-calls-jump-3000-as-ai-hacking-tools-spread
+      - https://startupfortune.com/cloudflare-says-calls-to-its-incident-response-team-jumped-3000-as-ai-hacking-spreads/
+      - https://businessupturn.com/technology/cloudflare-says-ai-driven-attacks-lifted-incident-response-calls-3-000-in-december/
+  - fingerprint: openai-chatgpt-financial-services-update-gpt-6-3-astra-screeners-office-addins-dec2026
+    title: "OpenAI upgrades ChatGPT for Financial Services, but its own test shows the model scoring about 51% on banking tasks"
+    first_seen: 2026-12-24
+    digest: using-ai-for-business-productivity-2026-Dec-24.html
+    urls:
+      - https://openai.com/index/chatgpt-financial-services-updates/
+      - https://aiweekly.co/alerts/openai-puts-gpt-63-astra-inside-chatgpt-for-financial-services
+      - https://www.digit.in/news/general/openai-upgrades-chatgpt-for-financial-services-with-gpt-63-astra-company-screeners-and-more-here-is-whats-new.html
+      - https://letsdatascience.com/news/openai-updates-chatgpt-for-financial-services-with-gpt-63-as-e74bb323
+      - https://news.sulat.com/2026/12/23/chatgpt-financial-services/
   - fingerprint: sap-pigment-exclusive-talks-acquisition-autonomous-planning-reported-3b-dec2026
     title: "SAP moves to buy AI planning startup Pigment, two months after it was valued at $2.3 billion"
     first_seen: 2026-12-23
@@ -6216,6 +6264,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-24
+- **Outside testers staged 861 rogue-agent attacks inside Anthropic, and its human reviewers flagged none** — 22 Dec: METR embedded assessment (Oct–early Dec); 861 simulated rogue-deployment attacks: 15% blocked, ~2% shown to humans, 0 flagged; second 'sloppy' round 45% blocked, 5 flagged; no evidence of malicious intent; many mitigations shipped, many still adaptable. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-24.html)
+- **ChatGPT can now take notes in your meetings without joining the call, and keeps transcripts until an admin says otherwise** — 22 Dec: dots meeting notes on macOS for Business/Enterprise; no visible participant or notice, user must get consent; reportedly on by default for Business, off for Enterprise in preview; verbatim transcripts kept indefinitely unless admin changes it; no Windows/mobile date. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-24.html)
+- **Only 18 of Japan's Nikkei 225 companies can be shown to run AI agents in daily operations** — 22 Dec: Marketing Planner/AI Agent Navi review of 1,493 public documents; 149 of 225 (66%) genAI in production, 18 agents in production, 50 incl. trials/plans; finance 19/20, manufacturing 60%; contrasts with Microsoft Japan's 87% (July); disclosure-based. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-24.html)
+- **Cloudflare says emergency calls are up 3,000% as AI-run attacks go after forgotten test sites** — 22 Dec: REACT incident calls ~+3,000% since 1 Dec, tied to autonomous attack tools; staging/test/preview sites targeted; case with 4,200+ test reports and 141 sessions; no base numbers, vendor claim. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-24.html)
+- **OpenAI upgrades ChatGPT for Financial Services, but its own test shows the model scoring about 51% on banking tasks** — 22 Dec (update to Sep launch entry): GPT-6.3 Astra, company screeners, new search and data, shared Office add-ins, admin templates; OpenAI internal test 50.9% vs 46.8% Claude Fable 5.2 on 56 banking tasks, ~70% lower cost, unreproduced; no public price. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-24.html)
 
 ## 2026-Dec-23
 - **SAP moves to buy AI planning startup Pigment, two months after it was valued at $2.3 billion** — 22 Dec (update to Oct funding entry): exclusive talks, not signed; price undisclosed, ~$3B per CNBC source; to become SAP's preferred planning platform, SAC and IBP stay; close expected H1 2027 after works council and regulators. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-23.html)
