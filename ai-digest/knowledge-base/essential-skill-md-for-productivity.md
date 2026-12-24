@@ -2,10 +2,53 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-23
-run_count: 140
-digest_count: 140
+last_run: 2026-12-24
+run_count: 141
+digest_count: 141
 entries:
+  - fingerprint: skills-sh-update-audits-still-pass-five-hours-after-malware-3d-web-experience-github-change-no-rescan-hot-trending-removed-dec23
+    title: "Update: a skills.sh skill kept three passing audits for nearly five hours after malware was added"
+    first_seen: 2026-12-24
+    digest: essential-skill-md-for-productivity-2026-Dec-24.html
+    urls:
+      - https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added
+      - https://technspire.com/en/blog/a-malicious-skills-sh-skill-passed-all-three-safety-scans
+      - https://news.sulat.com/2026/12/23/skills-sh-malware/
+      - https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/
+  - fingerprint: codex-0-180-0-exec-effort-flags-auto-approval-review-default-cloud-skills-cache-review-skill-dedup-remote-plugin-reconcile-dec23
+    title: "Codex 0.180.0 sets effort per run and reviews approvals automatically by default"
+    first_seen: 2026-12-24
+    digest: essential-skill-md-for-productivity-2026-Dec-24.html
+    urls:
+      - https://www.npmjs.com/package/@openai/codex/v/0.180.0
+      - https://whatsnew.fyi/product/codex/releases/rust-v0.180.0
+      - https://releasebot.io/updates/openai/codex
+      - https://aicoder.com/news/news-20261223-openai-codex-cli-v0-180-0-exec-controls-mcp-tasks
+      - https://dev.to/paullovelace/codex-cli-0180-is-live-effort-flags-for-exec-auto-review-by-default-and-live-mcp-task-progress-55da
+  - fingerprint: openclaw-2026-12-19-stable-scheduled-jobs-read-installed-skills-without-file-access-restored-skills-keep-registry-dec23
+    title: "OpenClaw 2026.12.19 lets scheduled jobs read skills without full file access"
+    first_seen: 2026-12-24
+    digest: essential-skill-md-for-productivity-2026-Dec-24.html
+    urls:
+      - https://www.npmjs.com/package/openclaw/v/2026.12.19
+      - https://github.com/openclaw/openclaw/releases
+  - fingerprint: s1skills-arxiv-2612-33864-separate-selector-10000-skill-library-74-7-top1-31x-faster-llm-judge-dec21
+    title: "Study: a separate skill picker beats letting the agent search a 10,000-skill library"
+    first_seen: 2026-12-24
+    digest: essential-skill-md-for-productivity-2026-Dec-24.html
+    urls:
+      - https://arxiv.org/abs/2612.33864
+      - https://arxiv.org/html/2612.33864
+      - https://arxivsignals.io/papers/2612.33864
+  - fingerprint: deepagents-js-1-18-0-pinned-skills-follow-read-permissions-only-from-skill-sources-1174-1163-dec22
+    title: "Deep Agents 1.18.0 stops pinned skills from sidestepping file permissions"
+    first_seen: 2026-12-24
+    digest: essential-skill-md-for-productivity-2026-Dec-24.html
+    urls:
+      - https://www.npmjs.com/package/deepagents/v/1.18.0
+      - https://github.com/langchain-ai/deepagentsjs/pull/1174
+      - https://github.com/langchain-ai/deepagentsjs/pull/1163
+      - https://github.com/langchain-ai/deepagentsjs/pull/1150
   - fingerprint: leaderboardcoup-update-vercel-bulletin-surge-sh-delisted-blocked-10000-skills-488-kit-repos-unscanned-banner-dec22
     title: "Update: Vercel delists the fake skills.sh sources as the count reaches about 10,000"
     first_seen: 2026-12-23
@@ -4864,6 +4907,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-24
+- **Update: a skills.sh skill kept three passing audits for nearly five hours after malware was added** — Update to 21-22 Dec items. VentureBeat: 3d-web-experience kept 3 passing audits ~5h after malicious commit; GitHub changes don't directly trigger re-audit; Vercel temporarily removed Hot and Trending lists. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-24.html)
+- **Codex 0.180.0 sets effort per run and reviews approvals automatically by default** — npm 23 Dec 01:52Z: --effort on exec/review, automatic approval review default for eligible workspace-write, long-running MCP task progress, Cloud skills cached per connection (#68763), review-agent skills deduplicated (#69001), two-phase remote plugin reconciliation (#69031). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-24.html)
+- **OpenClaw 2026.12.19 lets scheduled jobs read skills without full file access** — npm 23 Dec 23:33Z: scheduled jobs read installed skills without general file access, daily automations honor new time after failure, managed plugins survive rollback, restored skills keep ClawHub registry; bundles Codex 0.180.0. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-24.html)
+- **Study: a separate skill picker beats letting the agent search a 10,000-skill library** — arXiv 2612.33864, preprint about 21 Dec: separate selector, 87 SkillsBench tasks, 10,000 skills, 74.7% top-1, 31x faster than LLM judge, +18%/+23% reward vs agent's own search. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-24.html)
+- **Deep Agents 1.18.0 stops pinned skills from sidestepping file permissions** — npm 22 Dec 15:16Z (JavaScript): read permissions apply to pinned skills (#1174), pins limited to skill sources (#1163), SKILLS_PERMISSIONS_CONFLICT error, ls/glob/grep results filtered, sandbox glob returns absolute paths. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-24.html)
 
 ## 2026-Dec-23
 - **Update: Vercel delists the fake skills.sh sources as the count reaches about 10,000** — Update to 22 Dec item. Vercel bulletin 21 Dec: surge.sh delisted + blocked from indexing, GitHub-hosted skills under investigation, banner on unscanned skills; JFrog count ~10,000 (3,778 surge.sh + 6,247 in 488 GitHub repos, was 5,327/448); reports conflict on whether campaign has stopped. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-23.html)
