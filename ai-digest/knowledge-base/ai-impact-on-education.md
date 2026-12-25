@@ -2,10 +2,51 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-24
-run_count: 136
-digest_count: 133
+last_run: 2026-12-25
+run_count: 137
+digest_count: 134
 entries:
+  - fingerprint: japan-mext-genai-guideline-revision-draft-ver-2-1-digital-learning-committee-dec23-ai-search-summaries-dec2026
+    title: "Japan drafts new AI guidance for schools as AI answers turn up in ordinary web searches"
+    first_seen: 2026-12-25
+    digest: ai-impact-on-education-2026-Dec-25.html
+    urls:
+      - https://project.nikkeibp.co.jp/pc/atcl/19/06/21/00003/122400753/
+      - https://www.kyobun.co.jp/article/2026122301
+      - https://www.mext.go.jp/content/20261223-mxt_shuukyo01-000054295_006_02.pdf
+      - https://reseed.resemom.jp/article/2026/11/24/14610.html
+  - fingerprint: pennsylvania-2027-session-schweyer-ai-schools-bills-ban-ai-charters-replace-educators-mental-health-dec2026
+    title: "Pennsylvania lawmakers plan to bring back bills to stop AI replacing teachers"
+    first_seen: 2026-12-25
+    digest: ai-impact-on-education-2026-Dec-25.html
+    urls:
+      - https://www.chalkbeat.org/philadelphia/2026/12/23/pennsylvania-legislative-previes-education-issues-2027/
+      - https://www.govtech.com/education/k-12/pennsylvania-lawmaker-proposes-ai-instructors-ban-in-charters
+      - https://www.palegis.us/legislation/bills/text/HTM/2025/0/HB2785/PN3917
+      - https://www.audacy.com/kywnewsradio/news/local/pa-house-ai-education-bills
+      - https://www.chalkbeat.org/philadelphia/2025/01/29/pennsylvania-rejects-ai-cyber-charter-school-unbound-academy-application/
+  - fingerprint: assistments-worden-heffernan-llm-hints-3861-wrong-answers-21692-students-two-rcts-arxiv-2612-21169-dec2026
+    title: "AI-written maths hints do about as well as teachers’ own in trials with 21,692 students"
+    first_seen: 2026-12-25
+    digest: ai-impact-on-education-2026-Dec-25.html
+    urls:
+      - https://arxiv.org/abs/2612.21169
+      - https://arxiv.org/html/2612.21169v1
+  - fingerprint: frontiers-zhao-henan-judicial-police-vocational-600-students-genai-dependency-metacognitive-monitoring-critical-thinking-dec2026
+    title: "Chinese college students who lean on AI more check their own thinking less, a survey finds"
+    first_seen: 2026-12-25
+    digest: ai-impact-on-education-2026-Dec-25.html
+    urls:
+      - https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2062483/pdf
+  - fingerprint: ghana-experience-ai-raspberry-pi-deepmind-stemaide-ges-launch-accra-dec9-dec2026
+    title: "Ghana launches a free AI course for schools, with teachers to be trained first"
+    first_seen: 2026-12-25
+    digest: ai-impact-on-education-2026-Dec-25.html
+    urls:
+      - https://www.myjoyonline.com/experience-ai-launched-in-ghana-to-equip-teachers-and-learners-with-artificial-intelligence-skills/
+      - https://www.ghanaweb.com/GhanaHomePage/NewsArchive/GES-urges-teachers-to-embrace-AI-without-abandoning-professional-judgment-2065268
+      - https://techlabari.com/stemaide-africa-launches-tool-which-explains-basics-of-ai-for-ghanas-teachers-and-students/
+      - https://blog.discoursechannel.com/ghana-has-the-ai-syllabus-the-classroom-will-be-the-test/
   - fingerprint: google-smith-v-google-wdwa-minnesota-parents-gemini-workspace-student-data-class-actions-dec2026
     title: "Update: parents in Washington and Minnesota sue Google over student data, days after its $1 billion settlement"
     first_seen: 2026-12-24
@@ -5206,6 +5247,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-25 (5 items; items 1, 2 and 4 from 23 Dec, item 3 a December preprint, item 5 a 9 Dec fallback; Firecrawl skipped)
+- **Japan drafts new AI guidance for schools as AI answers turn up in ordinary web searches** — Japan MEXT (23 Dec): draft revision (reported as Ver. 2.1; PDF cover says 2.01) of the school generative AI guidelines shown to the Central Council’s Digital Learning Infrastructure Special Committee (12th meeting); AI search summaries, per-lesson teacher decisions, subject-by-subject notes; no blanket ban or mandate; use 23/32/47% by school level (2024 survey); final due within FY2026; Ver. 2.0 stands until then. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-25.html)
+- **Pennsylvania lawmakers plan to bring back bills to stop AI replacing teachers** — Pennsylvania (Chalkbeat, 23 Dec): lawmakers signal reintroduction in the 2027 session of bills barring AI replacement of educators, AI-led charters and AI mental/behavioural health services; Rep. Peter Schweyer’s 2025–26 package incl. HB 2785 (vendor procurement, biometric ban, 90-day deletion) and HB 2786 (AI policy); Democratic control of both chambers and governor; not yet refiled. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-25.html)
+- **AI-written maths hints do about as well as teachers’ own in trials with 21,692 students** — Preprint (arXiv 2612.21169, Dec 2026; Eamon Worden, Neil Heffernan et al.): LLM-generated, LLM-screened hints for 3,861 common wrong answers in Grade 7 maths; two concurrent RCTs, 21,692 students on ASSISTments; beats correctness-only feedback short term, modest next-problem effect; no detected difference from teacher-written hints; teachers had covered 283 (7.3%); bigger transfer for partial understanding than slips. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-25.html)
+- **Chinese college students who lean on AI more check their own thinking less, a survey finds** — Frontiers in Psychology (23 Dec; Yi’ang Zhao): cross-sectional survey, 600 students, one judicial police vocational college in Henan; GenAI dependency vs metacognitive monitoring r=−0.22; monitoring vs critical thinking r=0.60; AI literacy vs dependency r=0.22; correlational, single site. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-25.html)
+- **Ghana launches a free AI course for schools, with teachers to be trained first** — Ghana (launched in Accra 9 Dec): Raspberry Pi Foundation/Google DeepMind Experience AI programme via STEMAIDE Africa, teacher training through the Ghana Education Service; free ready-made lessons; no published Ghana teacher or pupil target found; revised curriculum reportedly awaiting cabinet approval. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-25.html)
 
 ## 2026-Dec-24 (5 items; items 1–4 reported 23–24 Dec, item 5 a ~16 Dec fallback; item 1 is an update; Firecrawl skipped)
 - **Update: parents in Washington and Minnesota sue Google over student data, days after its $1 billion settlement** — Smith v. Google (W.D. Wash., filed 18 Dec; Spokesman-Review coverage 24 Dec) plus a similar Minnesota federal suit the same week; Workspace for Education, Chromebooks, Gemini on by default incl. under-13s; seeks verified parental consent, deletion, access to data and chats; follows $1bn FTC settlement; separate from 1 Dec Texas suit (injunction only); no class certified. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-24.html)
