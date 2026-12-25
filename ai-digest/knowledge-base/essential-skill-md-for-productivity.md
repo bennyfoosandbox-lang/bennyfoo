@@ -2,10 +2,56 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-24
-run_count: 141
-digest_count: 141
+last_run: 2026-12-25
+run_count: 142
+digest_count: 142
 entries:
+  - fingerprint: hermes-agent-1-1-0-drops-skills-sh-clawhub-sources-github-path-installs-revoked-skills-stop-loading-dec23
+    title: "Hermes Agent 1.1.0 stops installing skills from skills.sh and ClawHub"
+    first_seen: 2026-12-25
+    digest: essential-skill-md-for-productivity-2026-Dec-25.html
+    urls:
+      - https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0
+      - https://github.com/NousResearch/hermes-agent/pull/175162
+      - https://github.com/NousResearch/hermes-agent/pull/175314
+      - https://dev.to/madebybrain/hermes-agent-110-the-upgrade-notes-operators-should-read-f91
+      - https://mindpattern.ai/s/2026-12-24-coding-agent-clis-are-closing-path-tricks-and-walking-away-from-skill-registries
+  - fingerprint: lovable-mcp-server-personal-skills-create-update-delete-from-ai-client-cross-project-memory-dec23
+    title: "Lovable lets you manage your personal skills from another AI client"
+    first_seen: 2026-12-25
+    digest: essential-skill-md-for-productivity-2026-Dec-25.html
+    urls:
+      - https://docs.lovable.dev/integrations/lovable-mcp-server
+      - https://docs.lovable.dev/features/skills
+      - https://docs.lovable.dev/changelog
+      - https://releases.fru.dev/releases/lovable-2026-12-23-manage-your-personal-skills-from-an-ai-client
+      - https://mindpattern.ai/s/2026-12-24-lovable-now-reads-project-memory-from-other-projects-in-your-workspace-and-its-mcp-se
+  - fingerprint: openclaw-2026-12-20-shell-approvals-bind-to-actual-script-assignments-arithmetic-loops-need-approval-config-set-replace-dec24
+    title: "OpenClaw 2026.12.20 ties shell approvals to the script that actually runs"
+    first_seen: 2026-12-25
+    digest: essential-skill-md-for-productivity-2026-Dec-25.html
+    urls:
+      - https://www.npmjs.com/package/openclaw/v/2026.12.20
+      - https://docs.openclaw.ai/releases/2026.12.20
+      - https://aiagentnews.io/stories/openclaw-2026-12-20-adds-restart-safe-queues-and-stricter-config-and-shell
+      - https://whatsnew.fyi/product/openclaw/releases/v2026.12.20
+  - fingerprint: kimi-code-2-11-0-plugins-install-git-gitlab-github-subdirectory-secondary-model-dec23
+    title: "Kimi Code 2.11.0 installs plugins straight from a folder in a Git repository"
+    first_seen: 2026-12-25
+    digest: essential-skill-md-for-productivity-2026-Dec-25.html
+    urls:
+      - https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.11.0
+      - https://www.npmjs.com/package/@moonshot-ai/kimi-code/v/2.11.0
+      - https://www.kimi.com/code/docs/en/kimi-code/whats-new.html
+      - https://releasebot.io/updates/kimi/kimi-code
+  - fingerprint: skillspector-arxiv-2612-38115-pre-publication-control-deterministic-core-llm-advisory-178-skills-1058-traces-dec23
+    title: "SkillSpector paper explains how to check skills before publishing, and what the scanner can't prove"
+    first_seen: 2026-12-25
+    digest: essential-skill-md-for-productivity-2026-Dec-25.html
+    urls:
+      - https://arxiv.org/abs/2612.38115
+      - https://arxiv.org/html/2612.38115
+      - https://openreview.net/pdf?id=rVAPXHmGHN
   - fingerprint: skills-sh-update-audits-still-pass-five-hours-after-malware-3d-web-experience-github-change-no-rescan-hot-trending-removed-dec23
     title: "Update: a skills.sh skill kept three passing audits for nearly five hours after malware was added"
     first_seen: 2026-12-24
@@ -4907,6 +4953,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-25
+- **Hermes Agent 1.1.0 stops installing skills from skills.sh and ClawHub** — Released 23 Dec: search/install/preview/snapshot import/update refuse skills.sh and ClawHub (#175162, #175226); existing installs work without updates; GitHub path installs instead; revoked skills stop loading, --force no override (#175314). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-25.html)
+- **Lovable lets you manage your personal skills from another AI client** — 23 Dec: Lovable MCP server gains personal-skill list/get/create/update/delete (OAuth only, private per workspace, delete permanent); project memory readable across editable workspace projects. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-25.html)
+- **OpenClaw 2026.12.20 ties shell approvals to the script that actually runs** — npm 24 Dec 12:52Z: approvals apply to script actually run (#230900, #230699), assignments/arithmetic loops need approval, config set needs --replace (#221793), queued messages survive restarts. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-25.html)
+- **Kimi Code 2.11.0 installs plugins straight from a folder in a Git repository** — npm 23 Dec 10:19Z: /plugins install accepts Git, GitLab repo/subdirectory, GitHub tree subdirectory URLs; /secondary-model; kimi -p stdin/file input; kc-mode skills only seen in canary (#6730). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-25.html)
+- **SkillSpector paper explains how to check skills before publishing, and what the scanner can't prove** — arXiv v1 listed 23 Dec: static, no execution; deterministic analyzers enforce, LLM analyzers advisory; 178-skill exercise, 1,058 internal traces; no precision/recall claim, 20,000+ skill labeled evaluation planned. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-25.html)
 
 ## 2026-Dec-24
 - **Update: a skills.sh skill kept three passing audits for nearly five hours after malware was added** — Update to 21-22 Dec items. VentureBeat: 3d-web-experience kept 3 passing audits ~5h after malicious commit; GitHub changes don't directly trigger re-audit; Vercel temporarily removed Hot and Trending lists. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-24.html)
