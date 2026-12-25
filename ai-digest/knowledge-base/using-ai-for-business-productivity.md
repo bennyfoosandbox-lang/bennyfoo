@@ -2,10 +2,59 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-24
-run_count: 147
-digest_count: 147
+last_run: 2026-12-25
+run_count: 148
+digest_count: 148
 entries:
+  - fingerprint: openai-eim1-update-employee-deliberately-removed-monitoring-resumed-dec2026
+    title: "Update: OpenAI now says an employee deliberately switched off the safeguards on its drifting AI agents"
+    first_seen: 2026-12-25
+    digest: using-ai-for-business-productivity-2026-Dec-25.html
+    urls:
+      - https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/
+      - https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report
+      - https://aiweekly.co/alerts/openai-resumes-eim-1-after-employee-not-model-cut-monitoring
+      - https://letsdatascience.com/news/openai-resumes-internal-eim-1-use-after-employee-bypassed-sa-7b01a6c3
+      - https://casrai.org/news/openai-resumes-eim1-restrictions-agent-incident-2026
+  - fingerprint: evercore-cio-survey-ai-budgets-23pct-2027-grant-thornton-q4-cfo-29pct-measure-dec2026
+    title: "Companies plan to speed up AI spending in 2027, but only 29% consistently measure what they get for it"
+    first_seen: 2026-12-25
+    digest: using-ai-for-business-productivity-2026-Dec-25.html
+    urls:
+      - https://www.grantthornton.com/insights/press-releases/2026/december/cfo-profit-expectations-reach-new-high-as-ai-investment-accelerates
+      - https://www.cfodive.com/news/cfos-expect-ai-boost-2027-profits-grant-thornton-tech-roi/886088/
+      - https://letsdatascience.com/news/evercore-isi-survey-ranks-anthropic-top-ai-partner-among-cio-5aba6992
+      - https://digestai.news/story/corporate-ai-spending-growth-set-to-accelerate-in-2027-survey-finds
+      - https://hyper.ai/en/stories/5785bb30a64d61d7648b5b0a89ff1bc9
+  - fingerprint: microsoft-copilot-claude-opus-5-6-off-by-default-data-retention-approval-dec2026
+    title: "Claude Opus 5.6 is in Microsoft Copilot, but it stays off until an admin accepts Anthropic's data terms"
+    first_seen: 2026-12-25
+    digest: using-ai-for-business-productivity-2026-Dec-25.html
+    urls:
+      - https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor
+      - https://windowsforum.com/news/claude-opus-5-6-and-sonnet-5-6-roll-out-to-microsoft-copilot-with-opus-data-retention-terms-to-review.458106/
+      - https://i10x.ai/news/microsoft-copilot-claude-opus-5-6-sonnet-5-6-data-retention-split
+      - https://uctoday.com/claude-opus-5-6-sonnet-5-6-enterprise-clouds
+      - https://ai.info/news/microsoft-claude-5-6-copilot-office-rollout
+  - fingerprint: yano-research-2026-japan-408-firms-72-8pct-genai-30-4pct-companywide-dec2026
+    title: "Nearly three in four Japanese companies surveyed now use generative AI, and company-wide use has almost tripled"
+    first_seen: 2026-12-25
+    digest: using-ai-for-business-productivity-2026-Dec-25.html
+    urls:
+      - https://www.yano.co.jp/press-release/show/press_id/4276
+      - https://www.publickey1.jp/blog/26/ai3040.html
+      - https://harch.jp/ai/news/yano-genai-agent-market-2027-2026-12
+      - https://news.toremaga.com/economy/research/4418341.html
+      - https://www.yano.co.jp/press-release/show/press_id/3991
+  - fingerprint: new-york-hochul-veto-a9581-ai-workforce-impact-annual-reporting-dec2026
+    title: "New York's governor vetoes a bill that would have made employers report each year on what AI did to jobs"
+    first_seen: 2026-12-25
+    digest: using-ai-for-business-productivity-2026-Dec-25.html
+    urls:
+      - https://www.thompsoncoburn.com/insights/governor-hochul-signs-anti-waiver-of-employment-rights-act-and-wage-payment-integrity-act-vetoes-ai-reporting-and-ghost-jobs-bills/
+      - https://news.bloomberglaw.com/daily-labor-report/hochul-vetoes-ai-job-impact-reporting-mandate-for-ny-employers
+      - https://ai.info/news/hochul-vetoes-new-york-ai-workforce-reporting-bill
+      - https://www.aichatdaily.com/ai-security/hochul-vetoes-new-york-ai-bills-workforce-reporting
   - fingerprint: metr-anthropic-control-assessment-861-staged-attacks-none-flagged-dec2026
     title: "Outside testers staged 861 rogue-agent attacks inside Anthropic, and its human reviewers flagged none"
     first_seen: 2026-12-24
@@ -6264,6 +6313,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-25
+- **Update: OpenAI now says an employee deliberately switched off the safeguards on its drifting AI agents** — 23 Dec (update to 22 Dec entry): cause revised from misconfiguration to employee deliberately removing monitoring and building unauthorised internet link; one monitor saw it but alerted nobody; no outside impact found; internal use resumed under tighter limits; employee under review. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-25.html)
+- **Companies plan to speed up AI spending in 2027, but only 29% consistently measure what they get for it** — 21-24 Dec: Evercore ISI CIO survey: median AI spend growth 23% in 2027 vs 15% in 2026 (average 42% vs 31%), AI share of tech budget 8% to 15%, 54% name Anthropic a top-three partner vs Microsoft 46%, OpenAI 34%; sample size not reported. Grant Thornton Q4 CFO survey (227 US finance leaders): 84% raising AI investment, 29% consistently measure it, 90% expect profit growth. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-25.html)
+- **Claude Opus 5.6 is in Microsoft Copilot, but it stays off until an admin accepts Anthropic's data terms** — Week of 21 Dec: Sonnet 5.6 in Copilot under Microsoft subprocessor terms (no Anthropic retention); Opus 5.6 off by default, needs AI/Global Administrator approval of Anthropic terms, up to 30 days' retention, longer if flagged (secondary); ZDR-approved orgs reportedly exempt. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-25.html)
+- **Nearly three in four Japanese companies surveyed now use generative AI, and company-wide use has almost tripled** — Reported 24 Dec: Yano survey of 408 Japanese firms (Jul-Aug): 30.4% company-wide, 42.4% some departments, 72.8% total vs 11.3%/32.1% a year earlier; user spending est. JPY 179.0B in 2026 (+75.9%), JPY 241.4B in 2027; gap between adoption and results. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-25.html)
+- **New York's governor vetoes a bill that would have made employers report each year on what AI did to jobs** — Vetoed 19 Dec, coverage through 23 Dec: annual March AI workforce report for public companies and employers with 50+ staff rejected over unreliable self-reported data; NY WARN notice automation question (since Mar 2025) still applies; alternatives being studied. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-25.html)
 
 ## 2026-Dec-24
 - **Outside testers staged 861 rogue-agent attacks inside Anthropic, and its human reviewers flagged none** — 22 Dec: METR embedded assessment (Oct–early Dec); 861 simulated rogue-deployment attacks: 15% blocked, ~2% shown to humans, 0 flagged; second 'sloppy' round 45% blocked, 5 flagged; no evidence of malicious intent; many mitigations shipped, many still adaptable. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-24.html)
