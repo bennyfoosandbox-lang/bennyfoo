@@ -2,10 +2,55 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-25
-run_count: 142
-digest_count: 142
+last_run: 2026-12-26
+run_count: 143
+digest_count: 143
 entries:
+  - fingerprint: chatgpt-office-add-ins-word-excel-powerpoint-skills-plugins-shared-history-dec22
+    title: "Update: ChatGPT's Office add-ins can now use your skills and plugins"
+    first_seen: 2026-12-26
+    digest: essential-skill-md-for-productivity-2026-Dec-26.html
+    urls:
+      - https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/
+      - https://help.openai.com/en/articles/20001526-chatgpt-for-word
+      - https://www.skimwire.com/chatgpt-microsoft-office-shared-history-excel-word-powerpoint-catches/
+      - https://www.igeeksblog.com/chatgpt-syncs-word-excel-powerpoint-chats/
+      - https://dev.to/alifar/openai-adds-shared-chatgpt-history-to-excel-word-and-powerpoint-add-ins-3c02
+  - fingerprint: gstack-1-114-two-reviewers-red-team-second-model-user-install-wins-over-project-copy-dec24
+    title: "gstack 1.114 cuts code review to two reviewers and puts your own install first"
+    first_seen: 2026-12-26
+    digest: essential-skill-md-for-productivity-2026-Dec-26.html
+    urls:
+      - https://github.com/garrytan/gstack/releases/tag/v1.114.1.0
+      - https://github.com/garrytan/gstack/releases/tag/v1.114.0.0
+      - https://github.com/garrytan/gstack/pull/5760
+      - https://github.com/garrytan/gstack/pull/5819
+      - https://github.com/garrytan/gstack-evals/pull/651
+  - fingerprint: context7-ctx7-0-13-9-skills-run-cli-only-from-outside-repository-path-check-dec25
+    title: "Context7's skills now avoid running programs planted in your project"
+    first_seen: 2026-12-26
+    digest: essential-skill-md-for-productivity-2026-Dec-26.html
+    urls:
+      - https://github.com/upstash/context7/releases/tag/ctx7%400.13.9
+      - https://www.npmjs.com/package/ctx7/v/0.13.9
+  - fingerprint: openclaw-2026-12-21-blank-install-alias-overwrites-workspace-skill-fix-wrapper-approvals-openshell-dec25
+    title: "OpenClaw 2026.12.21 fixes an install command that could overwrite a skill"
+    first_seen: 2026-12-26
+    digest: essential-skill-md-for-productivity-2026-Dec-26.html
+    urls:
+      - https://www.npmjs.com/package/openclaw/v/2026.12.21
+      - https://github.com/openclaw/openclaw/pull/231231
+      - https://github.com/openclaw/openclaw/issues/232964
+      - https://github.com/openclaw/openclaw/pull/230695
+  - fingerprint: openai-agents-sdk-python-0-30-0-skips-non-utf8-skill-md-lazy-discovery-run-input-queue-dec24
+    title: "OpenAI's Agents SDK 0.30.0 stops one bad SKILL.md from breaking all the others"
+    first_seen: 2026-12-26
+    digest: essential-skill-md-for-productivity-2026-Dec-26.html
+    urls:
+      - https://github.com/openai/openai-agents-python/releases/tag/v0.30.0
+      - https://github.com/openai/openai-agents-python/pull/7000
+      - https://github.com/openai/openai-agents-python/issues/6999
+      - https://aiagentnews.io/stories/openai-agents-sdk-for-python-0-30-0-adds-live-input-and-resumable-reasoning
   - fingerprint: hermes-agent-1-1-0-drops-skills-sh-clawhub-sources-github-path-installs-revoked-skills-stop-loading-dec23
     title: "Hermes Agent 1.1.0 stops installing skills from skills.sh and ClawHub"
     first_seen: 2026-12-25
@@ -4953,6 +4998,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-26
+- **Update: ChatGPT's Office add-ins can now use your skills and plugins** — Update to 17 Sep ChatGPT for Word item. 22 Dec: upgraded add-ins gain shared history, skills, plugins, account memory; all plans, gradual rollout, admin upgrade may be needed; reports conflict on Excel memory; Google Sheets excluded. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-26.html)
+- **gstack 1.114 cuts code review to two reviewers and puts your own install first** — 1.114.0.0 (23 Dec) replaces specialists/checklists with red team + second model (#5760), removes /review --army and --deep; 1.114.1.0 (24 Dec) user install beats project copy (#5819), /gstack-ship ~2,500 fewer tokens; not yet measured in gstack-evals. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-26.html)
+- **Context7's skills now avoid running programs planted in your project** — npm 25 Dec 11:03Z: find-docs/context7-cli skills and CLI rule check program paths and use only copies outside the repo, else package manager (sandboxed), else stop; replaces npx ctx7@latest. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-26.html)
+- **OpenClaw 2026.12.21 fixes an install command that could overwrite a skill** — npm 25 Dec 12:59Z: blank --as with --force no longer overwrites a workspace skill (#231231); blank --version report still open (#232964); approvals follow wrappers/variables (#230695); OpenShell 2026.12.18-20 incompatible. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-26.html)
+- **OpenAI's Agents SDK 0.30.0 stops one bad SKILL.md from breaking all the others** — PyPI 24 Dec 08:37Z: non-UTF-8 SKILL.md skipped in lazy discovery (#7000, issue #6999) instead of crashing index; RunInputQueue live input; RunState schema 1.29 not resumable by 0.29.0. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-26.html)
 
 ## 2026-Dec-25
 - **Hermes Agent 1.1.0 stops installing skills from skills.sh and ClawHub** — Released 23 Dec: search/install/preview/snapshot import/update refuse skills.sh and ClawHub (#175162, #175226); existing installs work without updates; GitHub path installs instead; revoked skills stop loading, --force no override (#175314). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-25.html)
