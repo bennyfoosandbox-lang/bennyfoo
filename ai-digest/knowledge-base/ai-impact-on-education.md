@@ -2,10 +2,58 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-25
-run_count: 137
-digest_count: 134
+last_run: 2026-12-26
+run_count: 138
+digest_count: 135
 entries:
+  - fingerprint: russia-draft-education-strategy-2036-ai-cognitive-harm-kravtsov-ege-ai-marking-252000-teachers-dec2026
+    title: "Russia’s draft education plan to 2036 backs AI in class but warns it must not weaken thinking"
+    first_seen: 2026-12-26
+    digest: ai-impact-on-education-2026-Dec-26.html
+    urls:
+      - https://www.pnp.ru/social/v-rossii-podgotovili-strategiyu-razvitiya-obrazovaniya-do-2036-goda.html
+      - https://tass.ru/obschestvo/28455111
+      - https://www.interfax.ru/russia/1138998
+      - https://www.vedomosti.ru/technology/news/2026/12/25/1423961-ii-dlya-ege
+      - https://www.vedomosti.ru/society/articles/2026/12/25/1423985-itogi-raboti-minprosvescheniya
+  - fingerprint: madrid-modo14-alma-ai-assistant-pau-30000-bachillerato-teacher-strike-unions-technological-strikebreaking-dec2026
+    title: "Madrid launches an AI study assistant during a teachers’ strike, and unions call it strike-breaking"
+    first_seen: 2026-12-26
+    digest: ai-impact-on-education-2026-Dec-26.html
+    urls:
+      - https://www.comunidad.madrid/noticias/2026/12/23/comunidad-madrid-lanza-modo14-plataforma-educativa-ayudar-alumnos-2o-bachillerato-preparar-pau
+      - https://www.telemadrid.es/noticias/madrid/madrid-lanza-modo14-plataforma-ia_1_2891920.html
+      - https://www.publico.es/sociedad/educacion/ayuso-lleva-ia-aulas-plena-huelga-docente-pretenden-sustituir-profesorado-maquinas.html
+      - https://www.vozpopuli.com/espana/madrid/ayuso-lanza-una-academia-virtual-con-ia-para-rescatar-la-selectividad-de-la-guerra-con-los-sindicatos-educativos.html
+      - https://www.eleconomista.es/tecnologia/noticias/14039395/12/26/madrid-lanza-una-ia-para-ayudar-a-los-estudiantes-a-prepararse-selectividad-por-las-huelgas-de-profesores.html
+  - fingerprint: hong-kong-edb-edcity-teaching-llm-2027-subject-ai-assistants-science-pilot-april2026-dec23-dec2026
+    title: "Hong Kong will release its own teaching AI model for all its schools in 2027"
+    first_seen: 2026-12-26
+    digest: ai-impact-on-education-2026-Dec-26.html
+    urls:
+      - https://www.am730.com.hk/%E6%9C%AC%E5%9C%B0/1070710/%E6%96%BD%E4%BF%8A%E8%BC%9D-%E6%95%B8%E5%AD%97%E6%95%99%E8%82%B2%E5%B7%B2%E5%8C%96%E4%BD%9C%E8%AA%B2%E5%A0%82%E6%97%A5%E5%B8%B8%E9%A2%A8%E6%99%AF-%E4%BE%86%E5%B9%B4%E7%99%BC%E5%B8%83%E6%95%99%E5%AD%B8%E5%B0%88%E5%B1%AC%E5%A4%A7%E8%AA%9E%E8%A8%80%E6%A8%A1%E5%9E%8B
+      - https://hk.on.cc/hk/bkn/cnt/news/20261223/bkn-20261223215520663-1223_00822_001.html
+      - https://www.newmobilelife.com/2026/12/23/hk-education-digital-blueprint-2026/
+      - https://www.techritual.com/ai/news/hk-926713394/
+      - https://www.info.gov.hk/gia/general/202607/15/P2026071500646.htm
+  - fingerprint: germany-bmk-digital-education-annual-report-2025-26-ai-exam-formats-three-options-ais-chat-16-states-dec2026
+    title: "German states test exams that allow AI, and all 16 are adopting one shared school chatbot"
+    first_seen: 2026-12-26
+    digest: ai-impact-on-education-2026-Dec-26.html
+    urls:
+      - https://www.pcgameshardware.de/Kuenstliche-Intelligenz-Hardware-279517/News/KI-in-der-Schule-Schulpruefungen-Deutschland-1563164/
+      - https://www.kmk.org/aktuelles/pressemitteilungen.html
+      - https://digitalschulen.com/digitale-leistungsbewertung-schulen-2026/
+      - https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2026/2026_06_18-Grundsaetze-Digit-Unterricht_DAS.pdf
+  - fingerprint: new-zealand-smart-tests-ministry-confirms-ai-drafted-texts-questions-nz177m-marking-concerns-dec2026
+    title: "New Zealand admits AI helped write its new national school tests"
+    first_seen: 2026-12-26
+    digest: ai-impact-on-education-2026-Dec-26.html
+    urls:
+      - https://newsroom.co.nz/2026/12/08/govt-confirms-use-of-ai-to-write-new-177m-school-tests/
+      - https://www.rnz.co.nz/news/education/3124443/ai-written-texts-for-english-tests-called-out-for-being-too-hard
+      - https://b2bnews.co.nz/news/ministry-admits-ai-wrote-content-for-177m-smart-school-tests/
+      - https://www.nzeiteriuroa.org.nz/about-us/media-releases/parents-urged-to-check-school-use-of-inaccurate-government-ai-tool
   - fingerprint: japan-mext-genai-guideline-revision-draft-ver-2-1-digital-learning-committee-dec23-ai-search-summaries-dec2026
     title: "Japan drafts new AI guidance for schools as AI answers turn up in ordinary web searches"
     first_seen: 2026-12-25
@@ -5247,6 +5295,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-26 (5 items; item 1 from 25 Dec, items 2–3 from 23 Dec, item 4 a 17 Dec report, item 5 an 8 Dec fallback; Firecrawl skipped)
+- **Russia’s draft education plan to 2036 backs AI in class but warns it must not weaken thinking** — Russia (25 Dec): education ministry publishes draft presidential decree for an education strategy to 2036 (stages 2026–30, 2031–36); AI in teaching a key direction, with wording against cognitive decline and academic dishonesty; Kravtsov open to AI helping mark the creative part of the EGE, teachers to keep marking at first, appeals kept; 252,000+ teachers AI-trained; draft, not approved; no date for AI marking. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-26.html)
+- **Madrid launches an AI study assistant during a teachers’ strike, and unions call it strike-breaking** — Madrid, Spain (23 Dec): regional government launches Modo14 with AI assistant ALMA via EducaMadrid for ~30,000 public-school 2º Bachillerato students preparing for PAU 2027; launched during an indefinite teachers’ strike (since 14 Oct); unions allege ‘technological strike-breaking’, lawyers studying it; Zarzalejo says no teacher or teaching hour replaced; no cost or efficacy data found. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-26.html)
+- **Hong Kong will release its own teaching AI model for all its schools in 2027** — Hong Kong (23 Dec): EDB’s Sze Chun-fai says a teaching-specific LLM built with Hong Kong Education City launches in 2027, with subject AI assistants; science assistant on trial since April 2026; HK$500,000 per publicly funded school (June); 30 hours’ training per teacher every 3 years, 50,000+ places a year; no learning results or release month. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-26.html)
+- **German states test exams that allow AI, and all 16 are adopting one shared school chatbot** — Germany (report 17 Dec; coverage 23 Dec): education ministers’ 2025–26 digital education report; three options for AI in exams (exclude, allow if documented, or examine AI use itself), states testing formats that allow AI, notably in STEM; shared chatbot AIS.chat (formerly telli) being introduced in all 16 states; June rules for schools abroad say AI text is hard to detect reliably; trials, not a national rule. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-26.html)
+- **New Zealand admits AI helped write its new national school tests** — New Zealand (Newsroom, 8 Dec): Ministry of Education confirms AI helped create and refine SMART assessment content, incl. first drafts of some texts and questions, as well as assisting marking; English teachers criticise texts; ministry says every question is reviewed and trialled; unions earlier said marking rewarded length; NZ$177m over 10 years; AI share undisclosed. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-26.html)
 
 ## 2026-Dec-25 (5 items; items 1, 2 and 4 from 23 Dec, item 3 a December preprint, item 5 a 9 Dec fallback; Firecrawl skipped)
 - **Japan drafts new AI guidance for schools as AI answers turn up in ordinary web searches** — Japan MEXT (23 Dec): draft revision (reported as Ver. 2.1; PDF cover says 2.01) of the school generative AI guidelines shown to the Central Council’s Digital Learning Infrastructure Special Committee (12th meeting); AI search summaries, per-lesson teacher decisions, subject-by-subject notes; no blanket ban or mandate; use 23/32/47% by school level (2024 survey); final due within FY2026; Ver. 2.0 stands until then. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-25.html)
