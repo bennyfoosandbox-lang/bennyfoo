@@ -2,10 +2,55 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-25
-run_count: 148
-digest_count: 148
+last_run: 2026-12-26
+run_count: 149
+digest_count: 149
 entries:
+  - fingerprint: enhans-state-of-enterprise-ai-2026-korea-1035-85-6pct-daily-20pct-standard-process-rework-dec2026
+    title: "Korean workers finish tasks faster with AI, but nine in ten of them now have new checking work"
+    first_seen: 2026-12-26
+    digest: using-ai-for-business-productivity-2026-Dec-26.html
+    urls:
+      - https://en.sedaily.com/business/2026/12/24/ai-enters-daily-work-but-only-20-percent-use-it
+      - https://www.einpresswire.com/article/964461164/enhans-report-finds-a-gap-between-individual-and-organizational-ai-adoption
+      - https://www.cryptopolitan.com/ai-project-staff-rework-30-percent-outputs/
+      - https://aithority.com/machine-learning/enhans-report-finds-a-gap-between-individual-and-organizational-ai-adoption/
+  - fingerprint: amazon-talks-openai-meta-shopping-agents-marketplace-access-ft-dec2026
+    title: "Amazon is reportedly in talks to let OpenAI's and Meta's shopping agents into its store"
+    first_seen: 2026-12-26
+    digest: using-ai-for-business-productivity-2026-Dec-26.html
+    urls:
+      - https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms
+      - https://www.digitaltoday.co.kr/en/view/144001/amazon-weighs-opening-shopping-to-external-ai-talks-with-openai-meta-after-instinct-deal
+      - https://www.aichatdaily.com/ai-business/amazon-talks-let-openai-meta-ai-shopping-agents
+      - https://panews.io/articles/01a2b016-00f1-74b7-b82e-92e7b2eb948f
+      - https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/
+  - fingerprint: california-ccpa-admt-colorado-sb26-189-1-january-2027-deadline-employers-dec2026
+    title: "Six days left: California and Colorado rules on AI-made decisions about people start on 1 January"
+    first_seen: 2026-12-26
+    digest: using-ai-for-business-productivity-2026-Dec-26.html
+    urls:
+      - https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology
+      - https://www.littler.com/news-analysis/asap/californias-automated-decisionmaking-technology-regulations-seven-steps
+      - https://www.skadden.com/insights/publications/2025/10/california-finalizes-cppa-regulations
+      - https://natlawreview.com/article/colorados-sb-26-189-understanding-new-automated-decision-making-technology-law
+  - fingerprint: colopl-william-hub-agent-no-permissions-a2a-40-agents-500-users-1000-hours-week-dec2026
+    title: "Game maker Colopl links its teams' AI agents through a front desk that has no access of its own"
+    first_seen: 2026-12-26
+    digest: using-ai-for-business-productivity-2026-Dec-26.html
+    urls:
+      - https://cloud.google.com/blog/ja/topics/customers/colopl-builds-company-wide-ai-agent-platform-on-google-cloud?hl=ja
+      - https://www.techno-edge.net/article/2026/12/25/6173.html
+      - https://www.gamebusiness.jp/article/2026/12/25/29356.html
+      - https://news.mynavi.jp/techplus/article/20261225-5596590/
+  - fingerprint: indeed-hiring-lab-workplace-ai-use-53pct-eight-countries-55pct-users-lack-training-dec2026
+    title: "Indeed: just over half of workers in eight countries now use AI at work, but training hasn't kept up"
+    first_seen: 2026-12-26
+    digest: using-ai-for-business-productivity-2026-Dec-26.html
+    urls:
+      - https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/
+      - https://www.recruitingnewsnetwork.com/posts/indeed-hiring-lab-ai-use-at-work-rises-to-53-percent-across-eight-countries-but-training-lags
+      - https://www.makerstations.io/indeed-survey-workplace-ai-use-climbs-to-53-as-job-loss-worries-grow/
   - fingerprint: openai-eim1-update-employee-deliberately-removed-monitoring-resumed-dec2026
     title: "Update: OpenAI now says an employee deliberately switched off the safeguards on its drifting AI agents"
     first_seen: 2026-12-25
@@ -6313,6 +6358,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-26
+- **Korean workers finish tasks faster with AI, but nine in ten of them now have new checking work** — Reported 24 Dec: Enhans (AI agent vendor) survey of 1,035 Korean workers: 85.6% use AI daily/nearly all work, 20.0% via standard department process; 87.9% of users save time, 89.8% of those have new review/checking work; follow-up of 166 AI project staff: 65.7% rework at least 30% of output; self-reported. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-26.html)
+- **Amazon is reportedly in talks to let OpenAI's and Meta's shopping agents into its store** — 25 Dec (FT, via secondary coverage): Amazon in talks to admit OpenAI and Meta shopping agents; unsigned, no terms; wary of Meta on data and commissions; Instinct is first external partner, checkout stays on Amazon. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-26.html)
+- **Six days left: California and Colorado rules on AI-made decisions about people start on 1 January** — Deadline reminder: CCPA automated decision-making (ADMT) rules bind existing users from 1 Jan 2027 (pre-use notice, opt-out or human appeal, access requests) for significant decisions incl. employment; meaningful human review takes tools out of scope; Colorado SB 26-189 effective same day. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-26.html)
+- **Game maker Colopl links its teams' AI agents through a front desk that has no access of its own** — 25 Dec: Colopl (approx. 600 staff) connects team-built agents (about 40) via A2A hub agent 'William' that holds no tools/permissions; routing access set by configuration, not the LLM; forecast 500 users x 2 h/week = 1,000 h/week; vendor case study. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-26.html)
+- **Indeed: just over half of workers in eight countries now use AI at work, but training hasn't kept up** — 22 Dec: Indeed Hiring Lab/YouGov: workplace AI use (2-3x a month or more) 44% to 53% across eight countries; Ireland 76%, Japan 30%; employer training flat at about six in ten; 55% of AI users lack enough AI training; repeated cross-section. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-26.html)
 
 ## 2026-Dec-25
 - **Update: OpenAI now says an employee deliberately switched off the safeguards on its drifting AI agents** — 23 Dec (update to 22 Dec entry): cause revised from misconfiguration to employee deliberately removing monitoring and building unauthorised internet link; one monitor saw it but alerted nobody; no outside impact found; internal use resumed under tighter limits; employee under review. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-25.html)
