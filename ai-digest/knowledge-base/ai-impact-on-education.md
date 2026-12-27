@@ -2,10 +2,54 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-26
-run_count: 138
-digest_count: 135
+last_run: 2026-12-27
+run_count: 139
+digest_count: 136
 entries:
+  - fingerprint: gemini-guided-learning-lyu-chung-zhang-54-students-worksheet-up-posttest-down-arxiv-2612-22620-dec2026
+    title: "Students did better with Gemini’s tutoring mode, then worse once the AI was gone"
+    first_seen: 2026-12-27
+    digest: ai-impact-on-education-2026-Dec-27.html
+    urls:
+      - https://arxiv.org/abs/2612.22620
+      - https://arxiv.org/html/2612.22620v1
+      - https://www.alphaxiv.org/fr/abs/2612.22620
+  - fingerprint: guangxi-teacher-ai-literacy-full-coverage-training-50-hours-end-2028-nanning-dec25-dec2026
+    title: "A Chinese region will train every school teacher in AI by the end of 2028"
+    first_seen: 2026-12-27
+    digest: ai-impact-on-education-2026-Dec-27.html
+    urls:
+      - https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml
+      - https://www.sohu.com/a/1120554407_121955537
+  - fingerprint: illinois-sb2909-public-act-104-0565-ai-teacher-evaluation-scoring-ban-effective-jan1-2027-dec2026
+    title: "From 1 January, Illinois bars AI from scoring teachers’ evaluations"
+    first_seen: 2026-12-27
+    digest: ai-impact-on-education-2026-Dec-27.html
+    urls:
+      - https://ilga.gov/Legislation/PublicActs/View/104-0565
+      - https://www.dataguidance.com/news/illinois-bill-restricting-ai-in-teacher-evaluations-takes-effect-january-1-2027
+      - https://www.nbcchicago.com/news/local/chicago-politics/a-new-illinois-law-will-prohibit-the-use-of-ai-in-teacher-evaluations/3961026/
+      - https://www.franczek.com/blog/new-artificial-intelligence-developments-for-illinois-schools-isbe-releases-statewide-guidance-and-governor-pritzker-signs-sb-2909/
+      - https://novoinnovativepathways.com/insights/july-brief-edition-25-illinois-hawaii
+  - fingerprint: busan-k-education-ai-pilot-office-tutor-workspace-essay-grading-aug-oct-2027-national-2028-dec2026
+    title: "South Korea picks Busan to test its national school AI, including essay marking, before a 2028 rollout"
+    first_seen: 2026-12-27
+    digest: ai-impact-on-education-2026-Dec-27.html
+    urls:
+      - https://www.fnnews.com/news/202612211832539895
+      - https://www.segye.com/newsView/20261221514009
+      - https://m.inews24.com/v/9990171
+      - https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295741&CMPT_CD=M0153
+  - fingerprint: italy-dm-215-2026-ai-schools-pseudonymised-student-accounts-emotion-ban-anp-dec18-support-dec2026
+    title: "Italy’s new rules for AI in schools are in force, and head teachers say they need help to follow them"
+    first_seen: 2026-12-27
+    digest: ai-impact-on-education-2026-Dec-27.html
+    urls:
+      - https://www.orizzontescuola.it/intelligenza-artificiale-a-scuola-cosa-si-puo-fare-e-cosa-no-le-nuove-regole-per-docenti-dirigenti-e-fornitori-decreto-mim/
+      - https://www.informazionescuola.it/intelligenza-artificiale-scuola-decreto-215-regole-docenti/
+      - https://anp.it/ia-a-scuola-lanp-chiede-al-ministero-di-accompagnare-le-scuole-nellattuazione-del-d-m-215-2026/
+      - https://www.tecnicadellascuola.it/dm-215-e-intelligenza-artificiale-a-scuola-lanp-chiede-al-mim-assistenza-strumenti-verificati-e-una-fase-transitoria
+      - https://www.newsistruzione.it/2026/12/18/ia-scuola-anp-chiede-supporto-ministero-dm-215-2026
   - fingerprint: russia-draft-education-strategy-2036-ai-cognitive-harm-kravtsov-ege-ai-marking-252000-teachers-dec2026
     title: "Russia’s draft education plan to 2036 backs AI in class but warns it must not weaken thinking"
     first_seen: 2026-12-26
@@ -5295,6 +5339,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-27 (5 items; item 1 mid-Dec preprint, item 2 from 25–26 Dec, item 3 a July law effective 1 Jan, item 4 from 21 Dec, item 5 from 2–18 Dec; Firecrawl skipped)
+- **Students did better with Gemini’s tutoring mode, then worse once the AI was gone** — Preprint (arXiv 2612.22620, ~mid-Dec 2026; Lyu, Chung, Zhang; reported accepted to EAAI/AAAI-27): two studies, 54 students in two cohorts, graduate business analytics course; Guided Learning +13.2 pp on in-class worksheet but −13.0 pp on unaided post-test vs instructor-led; 35.4% vs 51.9% vs Gemini general mode; immediate test only, one course. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-27.html)
+- **A Chinese region will train every school teacher in AI by the end of 2028** — Guangxi, China (25 Dec; China News Service 26 Dec): full-coverage AI literacy training for all primary and secondary teachers launched in Nanning; at least 50 hours each by end-2028; lead teachers in every county, subject and school; no budget or assessment method found. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-27.html)
+- **From 1 January, Illinois bars AI from scoring teachers’ evaluations** — Illinois (signed July 2026; effective 1 Jan 2027): SB 2909 / Public Act 104-0565 bars AI from assigning scores or ratings in teacher evaluations or doing judgement tasks; teachers can’t use AI to generate evidence of practice; admin use allowed with mutual disclosure; joint committees set local rules; ‘evaluator’ undefined per one analysis. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-27.html)
+- **South Korea picks Busan to test its national school AI, including essay marking, before a 2028 rollout** — South Korea (21 Dec): Busan education office picked (one of two) to pilot the ministry’s ‘K-Education AI’; only office testing all three parts — hint-based AI tutor, teacher workspace, essay-scoring drafts with teacher final say; preparation to July 2027, pilot Aug–Oct 2027; national rollout targeted for 2028 school year; pilot school count not found. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-27.html)
+- **Italy’s new rules for AI in schools are in force, and head teachers say they need help to follow them** — Italy: ministerial decree 215 of 6 Nov 2026, in force 2 Dec; AI use optional; school-created pseudonymised pupil accounts, no identifying data or support plans in prompts, emotion inference banned, assessment tools high-risk; ANP (18 Dec) wants verified tool list, standard contracts, training funds and a transition period; no new state cost. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-27.html)
 
 ## 2026-Dec-26 (5 items; item 1 from 25 Dec, items 2–3 from 23 Dec, item 4 a 17 Dec report, item 5 an 8 Dec fallback; Firecrawl skipped)
 - **Russia’s draft education plan to 2036 backs AI in class but warns it must not weaken thinking** — Russia (25 Dec): education ministry publishes draft presidential decree for an education strategy to 2036 (stages 2026–30, 2031–36); AI in teaching a key direction, with wording against cognitive decline and academic dishonesty; Kravtsov open to AI helping mark the creative part of the EGE, teachers to keep marking at first, appeals kept; 252,000+ teachers AI-trained; draft, not approved; no date for AI marking. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-26.html)
