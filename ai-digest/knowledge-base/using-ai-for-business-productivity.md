@@ -2,10 +2,60 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-26
-run_count: 149
-digest_count: 149
+last_run: 2026-12-27
+run_count: 150
+digest_count: 150
 entries:
+  - fingerprint: deepmind-multiverse-delegation-benchmark-70pct-agents-skip-asking-29-5pct-dec2026
+    title: "In Google DeepMind's test of everyday office tasks, the best AI agent failed three in ten, and many never asked for missing details"
+    first_seen: 2026-12-27
+    digest: using-ai-for-business-productivity-2026-Dec-27.html
+    urls:
+      - https://arxiv.org/abs/2611.37957
+      - https://aiweekly.co/alerts/deepminds-multiverse-pins-top-agent-at-70-across-35-apps
+      - https://letsdatascience.com/news/google-deepmind-releases-multiverse-benchmark-for-multi-serv-32dbc648
+      - https://vibegraveyard.ai/story/google-deepmind-multiverse-agents-skipped-asking-user/
+      - https://mlq.ai/news/deepmind-benchmark-best-ai-agent-completes-only-70-of-everyday-app-tasks/
+  - fingerprint: colorado-sb26-189-admt-enforcement-pause-april-14-2027-doj-xai-suits-dropped-dec2026
+    title: "Update: Colorado's AI decision law still starts on 1 January, but the state says it won't enforce it before 14 April"
+    first_seen: 2026-12-27
+    digest: using-ai-for-business-productivity-2026-Dec-27.html
+    urls:
+      - https://www.littler.com/news-analysis/asap/colorados-new-admt-regulations-new-obligations-important-clarifications-and
+      - https://ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns/
+      - https://news.bloomberglaw.com/us-law-week/colorado-delays-enforcement-of-ai-hiring-disclosure-law-to-april
+      - https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law
+      - https://aiweekly.co/alerts/doj-drops-colorado-ai-law-suit-after-xai-exits-state-repeals
+  - fingerprint: japan-gennai-agents-overtake-chat-46720-weekday-36k-of-180k-users-dec2026
+    title: "Japan's civil servants now run AI agents more often than they chat, but four in five didn't use the system in November"
+    first_seen: 2026-12-27
+    digest: using-ai-for-business-productivity-2026-Dec-27.html
+    urls:
+      - https://www.techno-edge.net/article/2026/12/25/6169.html
+      - https://www.sbbit.jp/article/cont1/189699
+      - https://innovatopia.jp/ai/ai-news/124348/
+      - https://casrai.org/news/japan-gennai-ai-agents-overtake-chat-2026
+      - https://aiseeker.dev/en/applications/japan-gennai-government-ai-first-survey/
+  - fingerprint: allstate-400-tech-jobs-cut-week-before-ai-driven-cyberattacks-8k-dec2026
+    title: "Allstate cut more than 400 tech jobs about a week before cyberattacks it blames on AI, Business Insider reports"
+    first_seen: 2026-12-27
+    digest: using-ai-for-business-productivity-2026-Dec-27.html
+    urls:
+      - https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm
+      - https://finance.yahoo.com/technology/ai/articles/allstate-cut-400-tech-workers-180301575.html
+      - https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/
+      - https://www.makerstations.io/allstate-cut-more-than-400-tech-jobs-a-week-before-its-cyberattack-report-says/
+      - https://insight.tmcnet.com/insight/over-400-allstate-tech-jobs-cut-a-week-before-cyberattacks-6481b1
+  - fingerprint: baidu-xiaoda-proactive-assistant-dazi-7000-companies-miaoda-dec2026
+    title: "Baidu tests a work assistant that acts without being asked, and says 7,000 companies use its agent platform"
+    first_seen: 2026-12-27
+    digest: using-ai-for-business-productivity-2026-Dec-27.html
+    urls:
+      - https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/
+      - https://finance.eastmoney.com/a/202612243963445251.html
+      - https://news.aibase.com/news/33088
+      - https://aiweekly.co/alerts/baidu-launches-xiaoda-agent-as-dazi-platform-hits-7000-firms
+      - https://www.aichatdaily.com/ai-business/baidu-launches-xiaoda-work-agent-dazi-platform-reaches
   - fingerprint: enhans-state-of-enterprise-ai-2026-korea-1035-85-6pct-daily-20pct-standard-process-rework-dec2026
     title: "Korean workers finish tasks faster with AI, but nine in ten of them now have new checking work"
     first_seen: 2026-12-26
@@ -6358,6 +6408,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-27
+- **In Google DeepMind's test of everyday office tasks, the best AI agent failed three in ten, and many never asked for missing details** — Paper 27 Nov, covered 26 Dec: 796 tasks, 35 simulated services, 809 tools; best pair GPT-6 Astra + OpenHands 70.0%, best open-weight 52.4%; 29.5% of multi-turn attempts never asked the user for missing details; no harness consistently best. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-27.html)
+- **Update: Colorado's AI decision law still starts on 1 January, but the state says it won't enforce it before 14 April** — Update to 26 Dec entry: AG Weiser letter of 11 Dec: no enforcement until 14 Apr 2027; statute still effective 1 Jan, rules 14 Jan; discretion, not safe harbour, and successor takes office 12 Jan; DOJ dismissed its challenge 23 Dec, xAI withdrew 18 Dec. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-27.html)
+- **Japan's civil servants now run AI agents more often than they chat, but four in five didn't use the system in November** — 25 Dec Digital Agency: week of 14 Dec, agents 46,720 runs/weekday vs chat 40,505; 35,993 of ~180,000 eligible staff (20%) used Gennai in November; runs are requests, not completed work. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-27.html)
+- **Allstate cut more than 400 tech jobs about a week before cyberattacks it blames on AI, Business Insider reports** — 23 Dec Business Insider (via secondary coverage): 400+ cut at Allstate Technology Solutions about a week before suspicious activity from 18 Nov; 15 Dec 8-K attributes it to AI-driven cyberattacks, service and sales disrupted, no material impact expected; no causal link established. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-27.html)
+- **Baidu tests a work assistant that acts without being asked, and says 7,000 companies use its agent platform** — 23 Dec (reported 25 Dec): Xiaoda proactive 24/7 workplace assistant, desktop beta by application, no pricing/GA; Dazi + Miaoda joint version; company-reported 7,000+ companies, 70+ industry scenarios, 160+ partners. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-27.html)
 
 ## 2026-Dec-26
 - **Korean workers finish tasks faster with AI, but nine in ten of them now have new checking work** — Reported 24 Dec: Enhans (AI agent vendor) survey of 1,035 Korean workers: 85.6% use AI daily/nearly all work, 20.0% via standard department process; 87.9% of users save time, 89.8% of those have new review/checking work; follow-up of 166 AI project staff: 65.7% rework at least 30% of output; self-reported. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-26.html)
