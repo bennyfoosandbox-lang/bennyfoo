@@ -2,10 +2,53 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-26
-run_count: 143
-digest_count: 143
+last_run: 2026-12-27
+run_count: 144
+digest_count: 144
 entries:
+  - fingerprint: qwen-code-0-32-0-serve-runs-skills-in-place-pinskills-removed-22323-mcp-frontmatter-warnings-17323-dec26
+    title: "Qwen Code 0.32.0 warns when a skill needs a tool server you haven't set up"
+    first_seen: 2026-12-27
+    digest: essential-skill-md-for-productivity-2026-Dec-27.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0
+      - https://github.com/QwenLM/qwen-code/pull/22323
+      - https://github.com/QwenLM/qwen-code/pull/17323
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.32.0
+      - https://emergent.fm/news/847
+  - fingerprint: oh-my-claudecode-5-29-2-compress-file-skill-5701-194-registered-skills-curate-skills-dec26
+    title: "oh-my-claudecode 5.29.2 adds a skill that shortens your other skills"
+    first_seen: 2026-12-27
+    digest: essential-skill-md-for-productivity-2026-Dec-27.html
+    urls:
+      - https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.29.2
+      - https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5701
+      - https://www.npmjs.com/package/oh-my-claude-sisyphus/v/5.29.2
+  - fingerprint: letta-code-0-34-124-stop-re-announcing-skills-when-install-path-changes-6513-dec26
+    title: "Letta Code stops repeating its whole skill list after every upgrade"
+    first_seen: 2026-12-27
+    digest: essential-skill-md-for-productivity-2026-Dec-27.html
+    urls:
+      - https://github.com/letta-ai/letta-code/releases/tag/v0.34.124
+      - https://github.com/letta-ai/letta-code/pull/6513
+      - https://www.npmjs.com/package/@letta-ai/letta-code/v/0.34.124
+  - fingerprint: claude-mem-17-20-9-new-sessions-ahead-of-background-work-mem-search-opens-session-summaries-dec26
+    title: "claude-mem 17.20.9 stops new sessions from starting without their memory"
+    first_seen: 2026-12-27
+    digest: essential-skill-md-for-productivity-2026-Dec-27.html
+    urls:
+      - https://github.com/thedotmack/claude-mem/releases/tag/v17.20.9
+      - https://github.com/thedotmack/claude-mem/blob/main/docs/CHANGELOG.md
+      - https://www.npmjs.com/package/claude-mem/v/17.20.9
+  - fingerprint: agent-sprite-forge-1-0-0-playable-browser-games-claude-code-plugin-1-0-2-safari-fix-dec24
+    title: "Agent Sprite Forge 1.0 goes from game art to small playable games"
+    first_seen: 2026-12-27
+    digest: essential-skill-md-for-productivity-2026-Dec-27.html
+    urls:
+      - https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0
+      - https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.2
+      - https://github.com/0x0funky/agent-sprite-forge/blob/main/CHANGELOG.md
+      - https://theindependentai.com/news/2026-12-27/agent-sprite-forge-2d-game-art
   - fingerprint: chatgpt-office-add-ins-word-excel-powerpoint-skills-plugins-shared-history-dec22
     title: "Update: ChatGPT's Office add-ins can now use your skills and plugins"
     first_seen: 2026-12-26
@@ -4998,6 +5041,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-27
+- **Qwen Code 0.32.0 warns when a skill needs a tool server you haven't set up** — npm 26 Dec 07:35Z: optional mcp: frontmatter warns on missing/excluded/disabled servers (#17323); breaking: qwen serve runs skills from installed paths, pinSkills/expectedSkillDigest/requireSessionSkillEffects return HTTP 400 (#22323), pinExtensions remains. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-27.html)
+- **oh-my-claudecode 5.29.2 adds a skill that shortens your other skills** — npm 26 Dec 13:17Z (oh-my-claude-sisyphus): manual compress-file skill with structural checker, backup, approval before apply (#5701); plugin manifest skills 108 -> 194 since 5.29.0. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-27.html)
+- **Letta Code stops repeating its whole skill list after every upgrade** — npm 26 Dec 19:52Z: skill diff compares description only, not install path (#6513); previously ~10.7 KB for 24 bundled skills after each upgrade; same-name same-description replacement no longer announced. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-27.html)
+- **claude-mem 17.20.9 stops new sessions from starting without their memory** — npm 26 Dec 15:52Z: new sessions go ahead of background refreshes, no repeat of billed unusable requests, mem-search opens #S summaries; many-worktree rebuild issue #8154 still open. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-27.html)
+- **Agent Sprite Forge 1.0 goes from game art to small playable games** — 1.0.0 dated 24 Dec: three playable single-file browser games, Claude Code plugin, forge_doctor; Codex/Grok/Antigravity support; tested on one Windows PC; 1.0.1 (25 Dec), 1.0.2 Safari black-house fix. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-27.html)
 
 ## 2026-Dec-26
 - **Update: ChatGPT's Office add-ins can now use your skills and plugins** — Update to 17 Sep ChatGPT for Word item. 22 Dec: upgraded add-ins gain shared history, skills, plugins, account memory; all plans, gradual rollout, admin upgrade may be needed; reports conflict on Excel memory; Google Sheets excluded. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-26.html)
