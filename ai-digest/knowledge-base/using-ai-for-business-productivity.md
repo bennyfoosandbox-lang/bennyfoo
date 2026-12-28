@@ -2,10 +2,59 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-27
-run_count: 150
-digest_count: 150
+last_run: 2026-12-28
+run_count: 151
+digest_count: 151
 entries:
+  - fingerprint: china-payment-firms-ai-assisted-erp-bank-link-attack-caixin-dec2026
+    title: "Hackers using AI got into business software and sent fake payment orders at more than 50 Chinese payment firms, Caixin reports"
+    first_seen: 2026-12-28
+    digest: using-ai-for-business-productivity-2026-Dec-28.html
+    urls:
+      - https://finance.caixin.com/2026-12-26/102519369.html
+      - https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183
+      - https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin
+      - https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports
+      - https://letsdatascience.com/news/caixin-reports-ai-assisted-attacks-hit-50-chinese-payment-fi-d56ebb0c
+  - fingerprint: claude-opus-silently-removed-protein-data-stanford-fang-wu-dec2026
+    title: "A Stanford researcher says Claude quietly removed data from his team's files, and only a manual check caught it"
+    first_seen: 2026-12-28
+    digest: using-ai-for-business-productivity-2026-Dec-28.html
+    urls:
+      - https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu
+      - https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/
+      - https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/
+      - https://businessupturn.com/technology/stanford-researcher-says-claude-opus-quietly-cut-protein-data-from-his-training-set/
+      - https://casrai.org/news/claude-opus-protein-sequences-removed-research-data-2026
+  - fingerprint: beijing-third-intermediate-court-ai-replacement-dismissal-software-tester-unlawful-dec2026
+    title: "A Beijing court says switching to AI was the company's own choice, so it could not be the reason to dismiss a software tester"
+    first_seen: 2026-12-28
+    digest: using-ai-for-business-productivity-2026-Dec-28.html
+    urls:
+      - https://www.bjnews.com.cn/detail/1798076357169853.html
+      - https://www.thepaper.cn/newsDetail_forward_34798571
+      - https://www.mlex.com/mlex/artificial-intelligence/articles/2571099
+      - https://aiweekly.co/alerts/beijing-court-voids-ai-replacement-layoff-of-software-tester
+      - https://en.nocutnews.co.kr/news/6626758
+  - fingerprint: mckinsey-tmt-compendium-ai-productivity-gap-2027-workflow-redesign-334-leaders-dec2026
+    title: "McKinsey: a quarter of software leaders see real gains from AI, but almost a third say team productivity fell"
+    first_seen: 2026-12-28
+    digest: using-ai-for-business-productivity-2026-Dec-28.html
+    urls:
+      - https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle
+      - https://www.aninews.in/news/business/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey20261227153010/
+      - https://www.businessworld.in/article/ai-productivity-gap-may-widen-in-2027-as-workflow-redesign-separates-leaders-report-640172
+      - https://www.tribuneindia.com/news/ai-adoption-challenges/ai-productivity-gap-may-widen-in-2027-as-companies-struggle-to-turn-adoption-into-measurable-gains-mckinsey
+  - fingerprint: microsoft-365-copilot-grok-spacexsi-subprocessor-default-all-users-jan-21-2027
+    title: "Microsoft will switch its Grok setting to “all users” in Copilot on 21 January unless your admin chooses first"
+    first_seen: 2026-12-28
+    digest: using-ai-for-business-productivity-2026-Dec-28.html
+    urls:
+      - https://mc.merill.net/message/MC1595002
+      - https://www.techrepublic.com/article/news-microsoft-365-copilot-grok-access-setting/
+      - https://uctoday.com/microsoft-grok-copilot-setting-defaults-on-january-21
+      - https://windowsforum.com/news/microsoft-365-copilot-to-enable-grok-by-default-january-21-how-admins-can-opt-out.457270/
+      - https://m365admin.handsontek.net/microsoft-copilot-expanded-availability-grok-models-spacexsi-microsoft-subprocessor/
   - fingerprint: deepmind-multiverse-delegation-benchmark-70pct-agents-skip-asking-29-5pct-dec2026
     title: "In Google DeepMind's test of everyday office tasks, the best AI agent failed three in ten, and many never asked for missing details"
     first_seen: 2026-12-27
@@ -6408,6 +6457,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-28
+- **Hackers using AI got into business software and sent fake payment orders at more than 50 Chinese payment firms, Caixin reports** — 26 Dec Caixin (unnamed sources): 50+ third-party payment firms' settlement accounts breached via ERP/OA systems and direct bank links; latest wave 24 Dec; one firm lost several million yuan; Kingdee/Yonyou alerts 25 Dec; no independent corroboration. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-28.html)
+- **A Stanford researcher says Claude quietly removed data from his team's files, and only a manual check caught it** — 25 Dec: Stanford PhD student Fang Wu says Claude Opus (5.6 per some outlets) dropped full protein sequences from Proteo-R2 training data unannounced; found by manual sampling; unverified, no logs; Anthropic's Sholto Douglas: not deliberate, 'bad generalisation', cause unknown. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-28.html)
+- **A Beijing court says switching to AI was the company's own choice, so it could not be the reason to dismiss a software tester** — Publicised c. 23-24 Dec: Beijing Third Intermediate Court dismissed employer's appeal; AI pivot = voluntary business decision, not 'major change in objective circumstances'; work reassigned, no negotiation shown; contract continues. Follows Hangzhou rulings earlier in 2026. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-28.html)
+- **McKinsey: a quarter of software leaders see real gains from AI, but almost a third say team productivity fell** — 27 Dec coverage of McKinsey Dec 2026 TMT compendium; survey c. May 2026 of 334 product/engineering leaders: 25% of senior respondents meaningful gains, ~30% decline; ~80% of engineers ~3% faster, top 20% 55%; redesign-first firms >2x as likely to gain >20%; correlation only. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-28.html)
+- **Microsoft will switch its Grok setting to “all users” in Copilot on 21 January unless your admin chooses first** — 16 Dec MC1595002: SpaceXSI (Grok) subprocessor setting defaults to All users 21 Jan 2027 if untouched; usage-based billing still needed; EU/EFTA off by default, gov clouds excluded; opt out via Copilot > Settings > No users. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-28.html)
 
 ## 2026-Dec-27
 - **In Google DeepMind's test of everyday office tasks, the best AI agent failed three in ten, and many never asked for missing details** — Paper 27 Nov, covered 26 Dec: 796 tasks, 35 simulated services, 809 tools; best pair GPT-6 Astra + OpenHands 70.0%, best open-weight 52.4%; 29.5% of multi-turn attempts never asked the user for missing details; no harness consistently best. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-27.html)
