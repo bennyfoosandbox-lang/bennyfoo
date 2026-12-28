@@ -2,10 +2,57 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-27
-run_count: 139
-digest_count: 136
+last_run: 2026-12-28
+run_count: 140
+digest_count: 137
 entries:
+  - fingerprint: china-tc260-draft-ai-application-security-education-technical-guidance-integrity-checks-lead-only-dec25-dec2026
+    title: "China’s draft guidance says an AI check alone should not prove academic misconduct"
+    first_seen: 2026-12-28
+    digest: ai-impact-on-education-2026-Dec-28.html
+    urls:
+      - https://casrai.org/news/china-draft-ai-guidance-research-misconduct-image-checks-2026
+      - https://www.lexiscn.com/law/content.php?provider_id=1&isEnglish=N&origin_id=6760575
+      - https://dailyaibrief.com/news/china-draft-guidance-ai-checks-research-misconduct-emyinDCm
+      - https://www.tc260.org.cn/tc260/tzgg/202609/ec149159dcb246268eda751eee89967d.shtml
+      - https://www.globaltimes.cn/page/202611/1374835.shtml
+  - fingerprint: seoul-education-office-teacher-developer-guide-vibe-coding-seven-ethics-principles-dec28-dec2026
+    title: "Seoul gives every school a safety guide for teachers who build their own apps with AI"
+    first_seen: 2026-12-28
+    digest: ai-impact-on-education-2026-Dec-28.html
+    urls:
+      - http://enews.sen.go.kr/news/view.do?bbsSn=192887&step1=3&step2=1
+      - https://www.fnnews.com/news/202612271022011915
+      - https://www.inews24.com/view/9992243
+      - https://www.news1.kr/society/education/6398202
+      - https://news.unn.net/news/articleView.html?idxno=603293
+  - fingerprint: california-ab1159-student-data-ai-training-ban-kopipa-jan1-2027-hesipa-july-2027-dec2026
+    title: "From 1 January, California bars school software firms from training AI on student data"
+    first_seen: 2026-12-28
+    digest: ai-impact-on-education-2026-Dec-28.html
+    urls:
+      - https://www.aalrr.com/newsroom-alerts-AB-1559-Expands-Student-Data-Privacy-Protections
+      - https://www.lcwlegal.com/news/ab-1159-expands-student-data-privacy-protections-and-restricts-the-use-of-student-information-for-artificial-intelligence/
+      - https://www.f3law.com/insights/new-california-law-limits-technology-companies-use-of-student-data-in-ai-systems-102o16i/
+      - https://privacyrights.org/resources-tools/articles/governor-signs-prc-sponsored-ab-1159-law-strengthening-privacy-protections
+      - https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1159
+  - fingerprint: north-carolina-s257-dpi-model-ai-policy-due-dec31-2026-districts-adopt-june30-2027-dec2026
+    title: "North Carolina’s model AI policy for schools is due this week, and every district must follow with its own"
+    first_seen: 2026-12-28
+    digest: ai-impact-on-education-2026-Dec-28.html
+    urls:
+      - https://www.ncleg.gov/Legislation/SummariesPublication/Summary/2026/9/S257-SMBN-93(sl)-v-3
+      - https://ncnewsline.com/2026/06/30/the-fine-print-ncs-34m-budget-includes-dei-cuts-ferry-tolls-ai-prison-funds-and-more/
+      - https://www.johnlocke.org/how-ncs-state-budget-affects-ai-literacy-in-public-schools/
+      - https://www.ncforum.org/budget26/2026/
+  - fingerprint: onetes-tokyo-area-private-junior-high-genai-survey-75-schools-72pct-lessons-dec2026
+    title: "AI is now used in lessons at 72% of Tokyo-area schools with junior high entrance exams, a survey finds"
+    first_seen: 2026-12-28
+    digest: ai-impact-on-education-2026-Dec-28.html
+    urls:
+      - https://prtimes.com/main/html/rd/p/000000006.000130888.html
+      - https://edu.watch.impress.co.jp/docs/news/2166354.html
+      - https://www.kknews.co.jp/news/20261223o01
   - fingerprint: gemini-guided-learning-lyu-chung-zhang-54-students-worksheet-up-posttest-down-arxiv-2612-22620-dec2026
     title: "Students did better with Gemini’s tutoring mode, then worse once the AI was gone"
     first_seen: 2026-12-27
@@ -5339,6 +5386,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-28 (5 items; item 1 from 25 Dec, item 2 from 27–28 Dec, items 3–4 earlier laws with deadlines on 1 Jan and 31 Dec, item 5 from mid-Dec; Firecrawl skipped)
+- **China’s draft guidance says an AI check alone should not prove academic misconduct** — China (25 Dec): TC260 opens draft technical guidance on AI application security in education; comments to 24 Jan 2027; all school levels incl. universities; AI integrity checks on images/data a lead only, then manual review and author defence; does not name text ‘AI rate’ scores; per CASRAI drops September ban on AI evaluation of people as basis for discipline; advisory, follows Sept 2026 practice guide. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-28.html)
+- **Seoul gives every school a safety guide for teachers who build their own apps with AI** — Seoul, South Korea (announced 27 Dec, distributed 28 Dec): education office guide for ‘teacher developers’ using vibe coding; three parts, seven ethics principles, nine technical chapters, school committee review and consent steps, leak response, AI self-check tool; billed as first in the country; no sign it is compulsory. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-28.html)
+- **From 1 January, California bars school software firms from training AI on student data** — California (signed 10 Sept 2026; KOPIPA/ELPIPA changes effective 1 Jan 2027, higher-ed HESIPA operative 1 July 2027): AB 1159 bars edtech operators from using student information to train/develop AI; private right of action, 60-day notice, greater of $500 per violation or actual damages per one summary; deidentified data still usable per a bill analysis; College Board opposed. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-28.html)
+- **North Carolina’s model AI policy for schools is due this week, and every district must follow with its own** — North Carolina (S257, 2026 budget): DPI model AI policy due 31 Dec 2026, available to schools by 15 Jan 2027; all districts/charters adopt own policy by 30 June 2027; public list of genAI tools in use; teacher training by 30 June 2028 per several reports; annual review of K–12 AI literacy standards; no report found that the model policy is out. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-28.html)
+- **AI is now used in lessons at 72% of Tokyo-area schools with junior high entrance exams, a survey finds** — Japan (ONETES survey, published 16–18 Dec; coverage 23 Dec): 75 Tokyo-area schools with junior high entrance exams; a teacher has used genAI in lessons at 72.0% (54/75) vs 21.5% in 2023; 86.7% for admin work; training held at 57.3%; own guidelines 46.7% vs 11.8%; 61.3% want some limits on pupils, none a ban; ~70% worry on accuracy, fairness, thinking; small, changing sample. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-28.html)
 
 ## 2026-Dec-27 (5 items; item 1 mid-Dec preprint, item 2 from 25–26 Dec, item 3 a July law effective 1 Jan, item 4 from 21 Dec, item 5 from 2–18 Dec; Firecrawl skipped)
 - **Students did better with Gemini’s tutoring mode, then worse once the AI was gone** — Preprint (arXiv 2612.22620, ~mid-Dec 2026; Lyu, Chung, Zhang; reported accepted to EAAI/AAAI-27): two studies, 54 students in two cohorts, graduate business analytics course; Guided Learning +13.2 pp on in-class worksheet but −13.0 pp on unaided post-test vs instructor-led; 35.4% vs 51.9% vs Gemini general mode; immediate test only, one course. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-27.html)
