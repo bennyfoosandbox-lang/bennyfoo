@@ -2,10 +2,54 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-27
-run_count: 144
-digest_count: 144
+last_run: 2026-12-28
+run_count: 145
+digest_count: 145
 entries:
+  - fingerprint: claude-mem-17-21-0-endless-mode-opt-in-wire-gateway-codex-8222-dec27
+    title: "claude-mem 17.21.0 adds an opt-in mode that trims finished tool calls from long sessions"
+    first_seen: 2026-12-28
+    digest: essential-skill-md-for-productivity-2026-Dec-28.html
+    urls:
+      - https://github.com/thedotmack/claude-mem/releases/tag/v17.21.0
+      - https://github.com/thedotmack/claude-mem/pull/8222
+      - https://geekiki.com/blog/claude-mem-17-21-0-endless-mode-wire-gateway?lang=en
+      - https://www.npmjs.com/package/claude-mem/v/17.21.0
+  - fingerprint: openclaw-2026-12-22-per-agent-skill-settings-keys-232121-blank-version-fixed-232964-forced-replace-git-checkout-dec27
+    title: "OpenClaw 2026.12.22 gives each agent its own skill settings and keys"
+    first_seen: 2026-12-28
+    digest: essential-skill-md-for-productivity-2026-Dec-28.html
+    urls:
+      - https://www.npmjs.com/package/openclaw/v/2026.12.22
+      - https://github.com/openclaw/openclaw/pull/232121
+      - https://github.com/openclaw/openclaw/pull/232967
+  - fingerprint: gsd-core-1-26-0-masked-api-keys-config-get-all-7480-gsd-quick-resume-7004-dec26
+    title: "GSD Core 1.26.0 keeps your API keys out of the agent's view and makes paused tasks resume properly"
+    first_seen: 2026-12-28
+    digest: essential-skill-md-for-productivity-2026-Dec-28.html
+    urls:
+      - https://github.com/open-gsd/gsd-core/releases/tag/v1.26.0
+      - https://github.com/open-gsd/gsd-core/pull/7480
+      - https://github.com/open-gsd/gsd-core/pull/7004
+      - https://docs.opengsd.net/core/configuration/integrations
+      - https://www.npmjs.com/package/@opengsd/gsd-core/v/1.26.0
+  - fingerprint: fallow-4-1-0-skill-md-42kb-to-19kb-single-pass-default-unused-file-warn-dec27
+    title: "Fallow 4.1.0 cuts its main skill file by more than half"
+    first_seen: 2026-12-28
+    digest: essential-skill-md-for-productivity-2026-Dec-28.html
+    urls:
+      - https://github.com/fallow-rs/fallow/releases/tag/v4.1.0
+      - https://github.com/Homebrew/homebrew-core/pull/335180
+      - https://www.npmjs.com/package/fallow/v/4.1.0
+  - fingerprint: ffmpeg-skill-5-5-0-single-edit-call-one-encode-5-5-1-fix-dec26
+    title: "ffmpeg-skill 5.5 makes several video edits in one go"
+    first_seen: 2026-12-28
+    digest: essential-skill-md-for-productivity-2026-Dec-28.html
+    urls:
+      - https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.5.0
+      - https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.5.1
+      - https://github.com/kajisho5/ffmpeg-skill/blob/main/README.md
+      - https://www.npmjs.com/package/ffmpeg-skill/v/5.5.2
   - fingerprint: qwen-code-0-32-0-serve-runs-skills-in-place-pinskills-removed-22323-mcp-frontmatter-warnings-17323-dec26
     title: "Qwen Code 0.32.0 warns when a skill needs a tool server you haven't set up"
     first_seen: 2026-12-27
@@ -5041,6 +5085,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-28
+- **claude-mem 17.21.0 adds an opt-in mode that trims finished tool calls from long sessions** — npm 27 Dec 05:26Z: opt-in Endless Mode folds finished tool calls into one-line entries (#8222), maintainer benchmark $0.42 vs $1.28 per session, some short Codex runs cost more; needs Claude Code 2.1.347+; Wire Gateway relay for Codex. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-28.html)
+- **OpenClaw 2026.12.22 gives each agent its own skill settings and keys** — npm 27 Dec 13:53Z: per-agent skill settings/keys and same-name --as installs (#232121, #231853, #232382), skills load on first turn (#233029, #233045), forced replace stops before overwriting source Git checkout, blank --version fixed (#232964 closed). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-28.html)
+- **GSD Core 1.26.0 keeps your API keys out of the agent's view and makes paused tasks resume properly** — npm 26 Dec 18:36Z: graphify and both mempalace skills use config-get --all with masked keys instead of reading config.json (#7480, #7525); keys still plaintext on disk; /gsd-quick resume keeps id, folder, branch (#7004); 73 skills. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-28.html)
+- **Fallow 4.1.0 cuts its main skill file by more than half** — npm 27 Dec 15:28Z: SKILL.md 42,328 -> 18,966 bytes, detail moved to references (new workflows.md), single-pass fallow default, unused-file now defaults to warn, caches rebuild on first run. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-28.html)
+- **ffmpeg-skill 5.5 makes several video edits in one go** — 5.5.0 (npm 26 Dec 11:36Z): one edit call for cut + frame + title, one encode; own benchmark 19.7 s (5 calls, 4.40) -> 2.1 s; 5.5.1 (26 Dec) fixes combined edits that differed from separate steps; 5.5.2 npm 28 Dec 01:26Z. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-28.html)
 
 ## 2026-Dec-27
 - **Qwen Code 0.32.0 warns when a skill needs a tool server you haven't set up** — npm 26 Dec 07:35Z: optional mcp: frontmatter warns on missing/excluded/disabled servers (#17323); breaking: qwen serve runs skills from installed paths, pinSkills/expectedSkillDigest/requireSessionSkillEffects return HTTP 400 (#22323), pinExtensions remains. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-27.html)
