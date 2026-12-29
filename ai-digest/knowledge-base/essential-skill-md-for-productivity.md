@@ -2,10 +2,52 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-28
-run_count: 145
-digest_count: 145
+last_run: 2026-12-29
+run_count: 146
+digest_count: 146
 entries:
+  - fingerprint: oh-my-claudecode-5-30-1-plugin-installs-shipped-stale-5-24-0-build-5-30-0-mem-search-fork-agent-mailbox-memory-review-dec28
+    title: "oh-my-claudecode 5.30.1 fixes plugin installs that were running an old build"
+    first_seen: 2026-12-29
+    digest: essential-skill-md-for-productivity-2026-Dec-29.html
+    urls:
+      - https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.30.1
+      - https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.30.0
+      - https://www.npmjs.com/package/oh-my-claude-sisyphus/v/5.30.1
+  - fingerprint: qwen-code-0-34-0-hidden-shell-command-approval-22821-22875-plan-full-access-text-only-skills-22820-plan-model-choice-22839-0-33-1-live-skill-reload-22623-dec28-29
+    title: "Qwen Code 0.34.0 closes a gap that let hidden commands run without asking"
+    first_seen: 2026-12-29
+    digest: essential-skill-md-for-productivity-2026-Dec-29.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0
+      - https://github.com/QwenLM/qwen-code/pull/22821
+      - https://github.com/QwenLM/qwen-code/pull/22820
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.34.0
+  - fingerprint: claude-mem-18-0-0-me-personal-memory-skill-8320-top-of-mind-how-to-graph-18-0-1-macos-keychain-8325-dec28
+    title: "claude-mem 18 adds a personal memory skill, and 18.0.1 fixes a Mac bug that stopped saving"
+    first_seen: 2026-12-29
+    digest: essential-skill-md-for-productivity-2026-Dec-29.html
+    urls:
+      - https://github.com/thedotmack/claude-mem/releases/tag/v18.0.0
+      - https://github.com/thedotmack/claude-mem/releases/tag/v18.0.1
+      - https://github.com/thedotmack/claude-mem/pull/8320
+      - https://www.npmjs.com/package/claude-mem/v/18.0.1
+  - fingerprint: hasna-skills-cli-1-3-skills-md-run-own-skills-quote-before-run-ask-first-dec28
+    title: "The skills.md command-line tool can now quote and run your own skills"
+    first_seen: 2026-12-29
+    digest: essential-skill-md-for-productivity-2026-Dec-29.html
+    urls:
+      - https://www.npmjs.com/package/@hasna/skills/v/1.3.2
+      - https://skills.md
+  - fingerprint: google-skills-portable-no-agent-specific-tool-names-filestore-autoscale-1-0-5-ml-diagnostics-hardening-bigquery-migration-validator-1-1-0-dec28
+    title: "Google makes three cloud skills work with any agent, and tightens four others"
+    first_seen: 2026-12-29
+    digest: essential-skill-md-for-productivity-2026-Dec-29.html
+    urls:
+      - https://github.com/google/skills/commit/ab81e79
+      - https://github.com/google/skills/commit/c1e53fe
+      - https://github.com/google/skills/commit/2b9f949
   - fingerprint: claude-mem-17-21-0-endless-mode-opt-in-wire-gateway-codex-8222-dec27
     title: "claude-mem 17.21.0 adds an opt-in mode that trims finished tool calls from long sessions"
     first_seen: 2026-12-28
@@ -5085,6 +5127,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-29
+- **oh-my-claudecode 5.30.1 fixes plugin installs that were running an old build** — 28 Dec 12:29: plugin/marketplace installs had shipped dist/ and bridge/ from the v5.24.0 build, now rebuilt from v5.30.0 source; npm users unaffected; 5.30.0 (27 Dec) mem-search runs in forked context, new manual memory-review and agent-mailbox skills. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-29.html)
+- **Qwen Code 0.34.0 closes a gap that let hidden commands run without asking** — npm 29 Dec 01:19Z: shell commands the parser may misread now need approval in Ask/Plan, Auto scans full text (#22821, #22875); Plan + Full Access loads text-only skills without prompts (#22820); 0.33.1 (28 Dec 03:53Z) live refresh of skills/extensions over ACP (#22623). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-29.html)
+- **claude-mem 18 adds a personal memory skill, and 18.0.1 fixes a Mac bug that stopped saving** — 18.0.0 npm 28 Dec 04:44Z: /me skill (#8320), 35 opt-in areas, local ~/personal-ai folder but notes follow Cloud Sync; top-of-mind gains how-to steps; 18.0.1 (06:08Z) fixes macOS worker losing keychain access and not saving (#8325, #5250), outage work not resent. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-29.html)
+- **The skills.md command-line tool can now quote and run your own skills** — npm 28 Dec: 1.3.0 (06:34Z) quote/run accept own/ skills, starts nothing where hosting is unavailable; 1.3.1 agent must state price and data sent and wait for yes before every run; 1.3.2 (07:58Z) Grok Build rename; quotes also send options and files. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-29.html)
+- **Google makes three cloud skills work with any agent, and tightens four others** — 28 Dec: agent-specific tool names removed from filestore-autoscale 1.0.5, cloud-run-alert-configuration, n-tier-serverless-web-app (ab81e79, 546c3af, 4918efa); four mldiagnostics skills hardened (c1e53fe); bigquery-migration-validator 1.1.0 dedups column_history (2b9f949). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-29.html)
 
 ## 2026-Dec-28
 - **claude-mem 17.21.0 adds an opt-in mode that trims finished tool calls from long sessions** — npm 27 Dec 05:26Z: opt-in Endless Mode folds finished tool calls into one-line entries (#8222), maintainer benchmark $0.42 vs $1.28 per session, some short Codex runs cost more; needs Claude Code 2.1.347+; Wire Gateway relay for Codex. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-28.html)
