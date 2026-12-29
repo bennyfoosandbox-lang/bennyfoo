@@ -2,10 +2,56 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-28
-run_count: 140
-digest_count: 137
+last_run: 2026-12-29
+run_count: 141
+digest_count: 138
 entries:
+  - fingerprint: korea-moe-msit-three-school-generative-ai-guides-core-assessment-without-ai-teacher-final-score-dec29-dec2026
+    title: "South Korea tells schools that AI can help with marking, but the teacher must set the grade"
+    first_seen: 2026-12-29
+    digest: ai-impact-on-education-2026-Dec-29.html
+    urls:
+      - https://casrai.org/news/south-korea-school-generative-ai-guides-grading-2026
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008914806
+      - https://www.khan.co.kr/article/202612291222001/
+      - https://www.etoday.co.kr/news/view/2666301
+      - https://www.fnnews.com/news/202612291526373234
+      - https://zdnet.co.kr/view/?no=20261229182020
+  - fingerprint: china-moe-national-smart-higher-education-platform-2-0-gao-xiaozhi-ai-assistant-dec29-dec2026
+    title: "China adds an AI study assistant to its national platform for university courses"
+    first_seen: 2026-12-29
+    digest: ai-impact-on-education-2026-Dec-29.html
+    urls:
+      - https://www.thepaper.cn/newsDetail_forward_34811167
+      - https://china.qianlong.com/2026/1230/8769146.shtml
+      - https://www.jiemian.com/article/15502479.html
+      - https://www.thepaper.cn/newsDetail_forward_34810990
+  - fingerprint: frontiers-psychology-socratic-interlocutor-vs-assistant-71-arts-students-beijing-rct-dec28-dec2026
+    title: "An AI that asks questions beat one that gives answers, in a small trial with arts students"
+    first_seen: 2026-12-29
+    digest: ai-impact-on-education-2026-Dec-29.html
+    urls:
+      - https://scienmag.com/socratic-ai-role-outperformed-assistant-in-arts-students-disposition-scores/
+  - fingerprint: tripura-iit-madras-vidya-shakti-google-ai-educator-series-90-day-review-dec28-dec2026
+    title: "An Indian state signs up Google to train its teachers in AI, with a 90-day review before expanding"
+    first_seen: 2026-12-29
+    digest: ai-impact-on-education-2026-Dec-29.html
+    urls:
+      - https://www.dqindia.com/upskilling/tripura-taps-google-and-iit-madras-to-bring-ai-into-government-schools-12960780
+      - https://digitallearning.eletsonline.com/2026/12/tripura-vidya-shakti-iit-madras-google/
+      - https://www.nationpress.com/national/tripura-bets-on-ai-with-iit-madras-google
+      - https://thenewsmill.com/2026/12/tripura-partners-with-iit-madras-and-google-to-expand-ai-learning/
+      - https://enewstime.in/tripura-news/tripura-iit-madras-google-ai-based-education-schools-112385.html
+  - fingerprint: turkey-meb-ethical-use-guide-ai-applications-education-seven-risks-ten-scenarios-dec2026
+    title: "Turkey gives teachers ten classroom scenarios showing where AI use goes wrong"
+    first_seen: 2026-12-29
+    digest: ai-impact-on-education-2026-Dec-29.html
+    urls:
+      - https://www.meb.gov.tr/egitimde-yapay-zeka-uygulamalari-etik-kullanim-rehberi-yayimlandi/haber/42983/tr
+      - https://mansethaber.com/haber/okullarda-yapay-zek-kullanimi-meb-rehberi-10-senaryoyla-riskleri-anlatti
+      - https://www.haber71.net/meb-egitimde-yapay-zeka-etik-kullanim-rehberi-2026/
+      - https://www.bolgegundemi.com/egitim/meb-egitimde-yapay-zeka-rehberini-yayinladi-sorumluluk-ogretmende-263256.html
+      - https://yazek.meb.gov.tr/
   - fingerprint: china-tc260-draft-ai-application-security-education-technical-guidance-integrity-checks-lead-only-dec25-dec2026
     title: "China’s draft guidance says an AI check alone should not prove academic misconduct"
     first_seen: 2026-12-28
@@ -5386,6 +5432,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-29 (5 items; items 1–4 from 28–29 Dec, item 5 from 18 or 27 Dec as reports differ; Firecrawl skipped)
+- **South Korea tells schools that AI can help with marking, but the teacher must set the grade** — South Korea (published 29 Dec; some reports give 30 Dec as release day): education and science ministries’ three genAI guides (primary, secondary, teachers); core of assessed tasks without AI, devices can be collected; disclose tool, prompts and edits; teacher sets final score; no personal data; primary pupils with an adult, under-14s need guardian consent to sign up; no legal force per CASRAI, but student assessment is ‘high-impact’ under the AI Basic Act; subject examples promised for the new school year. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-29.html)
+- **China adds an AI study assistant to its national platform for university courses** — China (29 Dec): Ministry of Education launches national smart higher-education platform 2.0 with AI study assistant ‘Gao Xiaozhi’ (高小智): resource matching, in-course Q&A, related knowledge; AI search and recommendations; six modules incl. AI literacy; 100+ subject models/teaching agents, 1,000+ virtual labs, tens of thousands of courses; no user or learning-effect data found. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-29.html)
+- **An AI that asks questions beat one that gives answers, in a small trial with arts students** — Frontiers in Psychology (dated 28 Dec, via Scienmag; paper itself not located): ‘From generative assistant to critical interlocutor’, RCT, 71 arts/design undergraduates, public university in Beijing, 36 vs 35, four sessions over two weeks; questioning AI +3.53 on a 75-point self-reported critical-thinking disposition scale; gains in open-mindedness and confidence, none significant in analyticity/systematicity; unblinded, no performance test, no follow-up. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-29.html)
+- **An Indian state signs up Google to train its teachers in AI, with a 90-day review before expanding** — Tripura, India (28 Dec): statement of intent with Google (free AI Educator Series training, Gemini for Education, NotebookLM, no state cost) and MoU with IIT Madras (Vidya Shakti live online lessons in maths, science, English, critical thinking); starts with PM SHRI and Vidyajyoti schools; 90-day review before expansion; no school, teacher or pupil counts disclosed. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-29.html)
+- **Turkey gives teachers ten classroom scenarios showing where AI use goes wrong** — Turkey (reports give 18 or 27 Dec): Ministry of National Education ‘Ethical Use Guide for AI Applications in Education’ for teachers and school leaders; seven risk areas, ten middle/high school scenarios (three good, seven breaches); teacher keeps final responsibility; suspected breaches stop pending the school AI ethics team; linked to YAZEK declarations for use with pupils or pupil data. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-29.html)
 
 ## 2026-Dec-28 (5 items; item 1 from 25 Dec, item 2 from 27–28 Dec, items 3–4 earlier laws with deadlines on 1 Jan and 31 Dec, item 5 from mid-Dec; Firecrawl skipped)
 - **China’s draft guidance says an AI check alone should not prove academic misconduct** — China (25 Dec): TC260 opens draft technical guidance on AI application security in education; comments to 24 Jan 2027; all school levels incl. universities; AI integrity checks on images/data a lead only, then manual review and author defence; does not name text ‘AI rate’ scores; per CASRAI drops September ban on AI evaluation of people as basis for discipline; advisory, follows Sept 2026 practice guide. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-28.html)
