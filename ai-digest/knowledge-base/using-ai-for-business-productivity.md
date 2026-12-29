@@ -2,10 +2,54 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-28
-run_count: 151
-digest_count: 151
+last_run: 2026-12-29
+run_count: 152
+digest_count: 152
 entries:
+  - fingerprint: mistral-vibe-sandbox-breach-nov-3-4-disclosed-dec-24-2026
+    title: "Mistral says an intruder got into customers' AI coding workspaces, and it can't say what was copied"
+    first_seen: 2026-12-29
+    digest: using-ai-for-business-productivity-2026-Dec-29.html
+    urls:
+      - https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
+      - https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/
+      - https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
+      - https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes
+      - https://thenextweb.com/news/mistral-vibe-sandbox-security-incident
+  - fingerprint: github-copilot-adoption-junior-hiring-minus-40pct-raymond-dillon-wsj-dec2026
+    title: "Companies that adopted GitHub Copilot hired about 40% fewer junior software engineers, study finds"
+    first_seen: 2026-12-29
+    digest: using-ai-for-business-productivity-2026-Dec-29.html
+    urls:
+      - https://arxiv.org/pdf/2611.31083
+      - https://www.pymnts.com/news/artificial-intelligence/2026/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-managers/
+      - https://dailyaibrief.com/news/wsj-ai-cuts-junior-programmer-hiring-BMsWp5ra
+      - https://aiweekly.co/alerts/copilot-adopters-cut-junior-dev-hiring-40-study-finds
+  - fingerprint: openai-dots-chatgpt-enterprise-billing-starts-14-jan-2027
+    title: "ChatGPT Enterprise starts charging for dots on 14 January, and they are on by default"
+    first_seen: 2026-12-29
+    digest: using-ai-for-business-productivity-2026-Dec-29.html
+    urls:
+      - https://help.openai.com/en/articles/20001641-pricing-and-billing-for-dots-in-chatgpt-enterprise
+      - https://www.1aym.com/news/chatgpt-dots-uk-eea-enterprise-billing
+      - https://salesprofessor.substack.com/p/openai-dots-are-on-by-default-in
+  - fingerprint: axios-the-know-worker-sentiment-blame-ai-agent-failures-q3-dec2026
+    title: "Office workers now talk less about losing their jobs to AI, and more about being blamed for its mistakes"
+    first_seen: 2026-12-29
+    digest: using-ai-for-business-productivity-2026-Dec-29.html
+    urls:
+      - https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility
+      - https://finance.yahoo.com/technology/ai/articles/white-collar-workers-becoming-more-200204659.html
+      - https://mezha.net/eng/news/mezha-188252b490232557a919a91b_workers_worry_about
+  - fingerprint: singapore-mom-q3-2026-ai-adoption-26-6pct-reduced-hiring-19-9pct
+    title: "Singapore: one in five firms using AI has cut hiring, more than double the share at the start of the year"
+    first_seen: 2026-12-29
+    digest: using-ai-for-business-productivity-2026-Dec-29.html
+    urls:
+      - https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026
+      - https://www.ntuc.org.sg/uportal/news/Labour-Market-Report-Retrenchments-rise-in-Q3-2026-more-firms-report-reduced-hiring-due-to-AI
+      - https://www.asiaone.com/singapore/job-cuts-ai-manpower-ministry-survey
+      - https://theindependent.sg/mom-singapore-labour-market-grows-in-q3-2026-but-ai-adopting-firms-report-more-job-cuts-and-reduced-hiring-as-pmet-vacancies-fall
   - fingerprint: china-payment-firms-ai-assisted-erp-bank-link-attack-caixin-dec2026
     title: "Hackers using AI got into business software and sent fake payment orders at more than 50 Chinese payment firms, Caixin reports"
     first_seen: 2026-12-28
@@ -6457,6 +6501,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-29
+- **Mistral says an intruder got into customers' AI coding workspaces, and it can't say what was copied** — Emailed 24 Dec, confirmed publicly 27 Dec: unidentified intruder reached a limited number of Vibe sandboxes created 3-4 Nov; may have held GitHub source, uploads, session history; contained within hours; customer count and what was copied undisclosed; rotate secrets. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-29.html)
+- **Companies that adopted GitHub Copilot hired about 40% fewer junior software engineers, study finds** — 28 Dec WSJ (via secondary coverage) on Raymond (MIT)/Dillon (Microsoft Research) paper, arXiv 2611.31083, 5,414 firms: Copilot adoption cut junior software engineer hiring ~40% after a year, no detectable change for experienced engineers or separations; technical hiring overall -29%. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-29.html)
+- **ChatGPT Enterprise starts charging for dots on 14 January, and they are on by default** — Deadline item: OpenAI help centre says Enterprise dots free through 13 Jan 2027, billing for all enabled dots from 14 Jan; on by default since 18 Nov unless admin opted out; no public Enterprise price; Codex/ChatGPT Work handoffs billed separately; earlier OpenAI note had cited 18 Nov. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-29.html)
+- **Office workers now talk less about losing their jobs to AI, and more about being blamed for its mistakes** — 26 Dec Axios on data from The Know (social/forum scanning): Q2 to Q3 2026 job-replacement discussion -47.4%, AI agent accountability discussion +40.6%; measures conversation volume, not a survey; anxiety said to slow adoption. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-29.html)
+- **Singapore: one in five firms using AI has cut hiring, more than double the share at the start of the year** — 21 Dec MOM Labour Market Report 3Q 2026: firms using AI 26.6% (21.1% in 1Q); among adopters reduced hiring 19.9% (8.5%), lower headcount 16.1% (6.2%), job redesign 23.5%, new AI roles 17.5%; 67% of firms >500 staff vs 24.8% of 10-24; self-reported. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-29.html)
 
 ## 2026-Dec-28
 - **Hackers using AI got into business software and sent fake payment orders at more than 50 Chinese payment firms, Caixin reports** — 26 Dec Caixin (unnamed sources): 50+ third-party payment firms' settlement accounts breached via ERP/OA systems and direct bank links; latest wave 24 Dec; one firm lost several million yuan; Kingdee/Yonyou alerts 25 Dec; no independent corroboration. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-28.html)
