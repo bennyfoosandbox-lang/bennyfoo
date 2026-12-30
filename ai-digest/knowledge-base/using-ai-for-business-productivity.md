@@ -2,10 +2,57 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-29
-run_count: 152
-digest_count: 152
+last_run: 2026-12-30
+run_count: 153
+digest_count: 153
 entries:
+  - fingerprint: anthropic-umber-finch-claude-desktop-hidden-device-check-dec-2026
+    title: "Anthropic apologises for a hidden check that collected device details from some Claude users' computers"
+    first_seen: 2026-12-30
+    digest: using-ai-for-business-productivity-2026-Dec-30.html
+    urls:
+      - https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/
+      - https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic
+      - https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/
+      - https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/
+      - https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/
+  - fingerprint: dongwon-group-200-ai-agents-350000-hours-innopiade-dec-2026
+    title: "Korea's Dongwon Group says about 200 AI agents saved 350,000 work hours this year, and it pays the staff who build them"
+    first_seen: 2026-12-30
+    digest: using-ai-for-business-productivity-2026-Dec-30.html
+    urls:
+      - https://www.hankyung.com/article/202612309917i
+      - https://www.news1.kr/industry/distribution/6402530
+      - https://www.etoday.co.kr/news/view/2666766
+      - https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050036.html
+      - https://www.m-i.kr/news/articleView.html?idxno=2036625
+  - fingerprint: aws-bedrock-managed-agents-for-openai-preview-codex-loop-dec-28-2026
+    title: "Amazon details a service that runs OpenAI-powered agents for you, but in the preview colleagues can see each other's sessions"
+    first_seen: 2026-12-30
+    digest: using-ai-for-business-productivity-2026-Dec-30.html
+    urls:
+      - https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/
+      - https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html
+      - https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview
+      - https://www.beri.net/article/amazon-bedrock-managed-agents-for-openai-preview-codex-harness-no-per-user-isolation-four-regions-no-eu-31-day-erasure-pricing-pilot-checklist
+  - fingerprint: reed-ceo-uk-graduate-job-ads-180000-to-40000-ai-dec-2026
+    title: "UK recruiter Reed says graduate job ads on its site fell nearly 80% in four years and blames AI, but employers' own numbers disagree"
+    first_seen: 2026-12-30
+    digest: using-ai-for-business-productivity-2026-Dec-30.html
+    urls:
+      - https://thenextweb.com/news/ai-uk-jobs-reed-graduate-ads-fall-40000
+      - https://startupfortune.com/reed-boss-says-ai-is-devouring-uk-jobs-as-graduate-ads-fall-nearly-80/
+      - https://www.infrastructure-now.co.uk/article/515171/reed-boss-warns-uk-jobs-are-being-devoured-by-ai
+  - fingerprint: google-gemini-4-hydrogen-carbon-code-stolen-8k-dec-29-2026
+    title: "Google says a hacker copied code from two Gemini 4 models, but sees no sign that customer data was touched"
+    first_seen: 2026-12-30
+    digest: using-ai-for-business-productivity-2026-Dec-30.html
+    urls:
+      - https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm
+      - https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
+      - https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach
+      - https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach
+      - https://itdaily.com/blogs/security/google-stolen-gemini-code-model-weights
   - fingerprint: mistral-vibe-sandbox-breach-nov-3-4-disclosed-dec-24-2026
     title: "Mistral says an intruder got into customers' AI coding workspaces, and it can't say what was copied"
     first_seen: 2026-12-29
@@ -6501,6 +6548,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-30
+- **Anthropic apologises for a hidden check that collected device details from some Claude users' computers** — 28-29 Dec: 'Umber Finch' device check ran 15-27 Dec in Claude Desktop on <10% of Free/Pro/Max/Ultra accounts (anti-abuse); hardware IDs, VPN, managed-device status; similar mobile test; Team/Enterprise/API reportedly excluded; off, data being deleted; Addy Osmani apologised; removed in 20.3155.2. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-30.html)
+- **Korea's Dongwon Group says about 200 AI agents saved 350,000 work hours this year, and it pays the staff who build them** — 30 Dec: Dongwon Group (Korea) says ~200 AI agents saved ~350,000 hours in 2026; agents get staff numbers/ID cards; builders earn up to 10m won a year by results; Dongwon Loex won third AI Innopiad (29 Dec); company count, method not explained. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-30.html)
+- **Amazon details a service that runs OpenAI-powered agents for you, but in the preview colleagues can see each other's sessions** — 28 Dec AWS blog on preview (public preview announced 29 Sep): AWS runs Codex agent loop and session state, tools on customer compute; no extra preview fee beyond inference/AWS resources; reviews: no per-user session isolation, no EU region. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-30.html)
+- **UK recruiter Reed says graduate job ads on its site fell nearly 80% in four years and blames AI, but employers' own numbers disagree** — c. 29 Dec: James Reed (BBC Today): graduate ads on Reed's site 180,000 to 40,000 in four years, blames AI plus taxes; ISE counters: graduate hiring +4% in 2025/26 after -8%, cites economic uncertainty. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-30.html)
+- **Google says a hacker copied code from two Gemini 4 models, but sees no sign that customer data was touched** — 29 Dec Alphabet 8-K: 24-25 Dec intrusion into standalone cloud test environment via employee credential weakness; code of Gemini 4 Hydrogen and Carbon copied; no sign of customer/user/training data access or tampering; weights not addressed. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-30.html)
 
 ## 2026-Dec-29
 - **Mistral says an intruder got into customers' AI coding workspaces, and it can't say what was copied** — Emailed 24 Dec, confirmed publicly 27 Dec: unidentified intruder reached a limited number of Vibe sandboxes created 3-4 Nov; may have held GitHub source, uploads, session history; contained within hours; customer count and what was copied undisclosed; rotate secrets. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-29.html)
