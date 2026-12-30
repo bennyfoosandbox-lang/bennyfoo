@@ -2,10 +2,51 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-29
-run_count: 146
-digest_count: 146
+last_run: 2026-12-30
+run_count: 147
+digest_count: 147
 entries:
+  - fingerprint: skills-cli-1-13-0-git-minimumage-verifiedonly-commit-policy-3301-archive-hardening-1-13-1-dec29
+    title: "The skills installer can now refuse brand-new or unverified code"
+    first_seen: 2026-12-30
+    digest: essential-skill-md-for-productivity-2026-Dec-30.html
+    urls:
+      - https://github.com/vercel-labs/skills/releases/tag/v1.13.0
+      - https://github.com/vercel-labs/skills/pull/3301
+      - https://www.npmjs.com/package/skills/v/1.13.1
+  - fingerprint: openspec-2-5-0-skills-halved-apply-1900-to-850-words-trackingfiles-2485-evals-dec29
+    title: "OpenSpec cuts most of its skills roughly in half, and shows the test results"
+    first_seen: 2026-12-30
+    digest: essential-skill-md-for-productivity-2026-Dec-30.html
+    urls:
+      - https://github.com/Fission-AI/OpenSpec/releases/tag/v2.5.0
+      - https://github.com/Fission-AI/OpenSpec/pull/2485
+      - https://www.npmjs.com/package/@fission-ai/openspec/v/2.5.0
+  - fingerprint: repomix-1-20-0-ignores-repo-git-settings-ghsa-w3v3-47c6-65hm-gitignore-style-patterns-faster-packing-dec29
+    title: "Repomix 1.20.0 is safer to run on other people's code, and faster"
+    first_seen: 2026-12-30
+    digest: essential-skill-md-for-productivity-2026-Dec-30.html
+    urls:
+      - https://github.com/yamadashy/repomix/releases/tag/v1.20.0
+      - https://www.npmjs.com/package/repomix/v/1.20.0
+  - fingerprint: claude-mem-18-1-2-large-history-worker-freeze-8430-8455-8473-18-1-0-me-story-sharing-film-8363-8377-dec29
+    title: "Update: claude-mem 18.1.2 fixes a freeze that stopped it saving your work"
+    first_seen: 2026-12-30
+    digest: essential-skill-md-for-productivity-2026-Dec-30.html
+    urls:
+      - https://github.com/thedotmack/claude-mem/releases/tag/v18.1.2
+      - https://github.com/thedotmack/claude-mem/issues/8430
+      - https://github.com/thedotmack/claude-mem/pull/8363
+      - https://github.com/thedotmack/claude-mem/pull/8377
+      - https://www.npmjs.com/package/claude-mem/v/18.1.2
+  - fingerprint: ffmpeg-skill-5-6-0-takes-workflow-video-use-rust-19-specialist-skills-contract-json-dec29
+    title: "Update: ffmpeg-skill 5.6 helps your agent pick the best takes"
+    first_seen: 2026-12-30
+    digest: essential-skill-md-for-productivity-2026-Dec-30.html
+    urls:
+      - https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.6.0
+      - https://github.com/kajisho5/ffmpeg-skill/blob/main/docs/changes-5.6.md
+      - https://www.npmjs.com/package/ffmpeg-skill/v/5.6.0
   - fingerprint: oh-my-claudecode-5-30-1-plugin-installs-shipped-stale-5-24-0-build-5-30-0-mem-search-fork-agent-mailbox-memory-review-dec28
     title: "oh-my-claudecode 5.30.1 fixes plugin installs that were running an old build"
     first_seen: 2026-12-29
@@ -5127,6 +5168,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-30
+- **The skills installer can now refuse brand-new or unverified code** — npm 29 Dec 05:05Z (1.13.1 at 10:16Z): global git.minimumAge/git.verifiedOnly settings (#3301), off by default, apply to add/use/install/sync/update from Git, not npm/local/direct downloads/well-known catalogs; archive path fixes (#3323, #3344). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-30.html)
+- **OpenSpec cuts most of its skills roughly in half, and shows the test results** — npm 29 Dec 04:27Z: apply skill ~1,900 -> ~850 words (#2485), archive/propose/update/verify about half or less, bulk archive -40% and now confirms; 60/60 builds pass before and after on Claude Code and Codex; cost $0.38 -> $0.36 per Claude Code run; run openspec update. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-30.html)
+- **Repomix 1.20.0 is safer to run on other people's code, and faster** — npm 29 Dec 15:35Z: ignores more Git settings of packed repos that could start programs (GHSA-w3v3-47c6-65hm, GHSA-j24f-4498-g4v3, GHSA-gq32-p975-mcv2); custom ignore patterns follow .gitignore rules; default packs 16-61% faster in maintainer benchmark on one Mac setup; --skill-generate is an existing feature. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-30.html)
+- **Update: claude-mem 18.1.2 fixes a freeze that stopped it saving your work** — Update to 29 Dec item. 18.1.2 (npm 29 Dec 18:10Z) removes automatic past-turn count that froze worker on large histories (#8430, #8473; partial fix 18.1.1 #8455), ~5% handoffs still timed out for reporter (#8509); 18.1.0 adds /me story sharing (#8363) and film (#8377); more key redaction. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-30.html)
+- **Update: ffmpeg-skill 5.6 helps your agent pick the best takes** — Update to 28 Dec item. 5.6.0 npm 29 Dec 13:47Z: local video-editing/takes workflow adapted from browser-use/video-use, plan approval before render, preview, 19 specialist skills' operations, contract --json; SDR single video/stereo master; SKILL.md 1,103 -> 1,777 words. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-30.html)
 
 ## 2026-Dec-29
 - **oh-my-claudecode 5.30.1 fixes plugin installs that were running an old build** — 28 Dec 12:29: plugin/marketplace installs had shipped dist/ and bridge/ from the v5.24.0 build, now rebuilt from v5.30.0 source; npm users unaffected; 5.30.0 (27 Dec) mem-search runs in forked context, new manual memory-review and agent-mailbox skills. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-29.html)
