@@ -2,10 +2,60 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-29
-run_count: 141
-digest_count: 138
+last_run: 2026-12-30
+run_count: 142
+digest_count: 139
 entries:
+  - fingerprint: uk-national-ai-in-education-taskforce-seldon-bunting-sunak-adviser-school-ai-strategy-template-april-dec2026
+    title: "Update: a 60-strong UK taskforce, advised by Rishi Sunak, will write a plan for AI in schools"
+    first_seen: 2026-12-30
+    digest: ai-impact-on-education-2026-Dec-30.html
+    urls:
+      - https://uk.news.yahoo.com/rishi-sunak-calls-ai-lessons-131954743.html
+      - https://www.joe.co.uk/news/rishi-sunak-ai-school-lessons-566734
+      - https://dailyaibrief.com/news/rishi-sunak-national-ai-in-education-taskforce-schools-Ed0OWHEC
+      - https://educationpost.in/news/global-education/uk-schools-urged-to-teach-ai-as-rishi-sunak-backs-national-classroom-strategy
+      - https://www.inkl.com/news/warning-that-traditional-teaching-risks-being-eclipsed-by-ai-tech
+  - fingerprint: california-ab2148-public-school-employees-contractors-natural-persons-effective-jan1-2027-dec2026
+    title: "From 1 January, California law says public school staff must be human, but AI can still do much of the teaching"
+    first_seen: 2026-12-30
+    digest: ai-impact-on-education-2026-Dec-30.html
+    urls:
+      - https://edsource.org/updates/california-law-ensures-humans-not-ai-are-teaching-the-states-k-12-students
+      - https://calmatters.digitaldemocracy.org/bills/b-29877
+      - https://www.gov.ca.gov/2026/06/30/governor-newsom-signs-legislation-6-30-26/
+      - https://www.forbes.com/sites/lanceeliot/2026/12/17/california-says-teachers-must-be-human-but-loophole-allows-ai-to-still-do-nearly-all-the-teaching/
+      - https://thebayareabrief.com/articles/california-2027-school-laws-ab-2148-human-teachers-addictive-feeds-kindergarten-devices-dec-2026
+  - fingerprint: andhra-pradesh-ai-living-labs-free-ai-education-class-6-up-h100-rs100-hour-dec28-dec2026
+    title: "Andhra Pradesh promises free AI lessons from Class 6 and cheap computing power for students"
+    first_seen: 2026-12-30
+    digest: ai-impact-on-education-2026-Dec-30.html
+    urls:
+      - https://www.businesstoday.in/india/story/ai-should-not-be-a-privilege-andhra-pradesh-offers-nvidia-h100-gpu-at-just-rs-100-an-hour-576392-2026-12-30
+      - https://www.indiatvnews.com/technology/news/andhra-pradesh-launches-ai-living-labs-students-and-startups-get-nvidia-h100-access-at-rs-100-hour-2026-12-30-1063193
+      - https://www.thehansindia.com/amp/news/cities/amaravati/naidu-launches-ai-living-labs-to-take-ai-to-every-home-1156940
+      - https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-unveils-ai-living-labs-platform-in-ap-2018184
+      - https://egov.eletsonline.com/2026/12/ap-ai-living-labs/
+      - https://theopenpress.in/article/free-ai-course-class-6-andhra-pradesh
+  - fingerprint: yonsei-transfer-exam-ai-cheating-arrest-warrant-sought-dec24-announced-dec30-dec2026
+    title: "Update: Seoul police seek to detain a man accused of using AI in Yonsei University’s transfer exam"
+    first_seen: 2026-12-30
+    digest: ai-impact-on-education-2026-Dec-30.html
+    urls:
+      - https://www.news1.kr/society/incident-accident/6402468
+      - https://www.segye.com/newsView/20261230503805
+      - https://www.fnnews.com/news/202612301018134038
+      - https://view.asiae.co.kr/article/2026123007561328145
+      - https://www.insight.co.kr/news/587940
+  - fingerprint: eu-horizon-generation-ai-genai-stem-study-8000-pupils-eight-countries-ph-freiburg-klagenfurt-dec2026
+    title: "An eight-country study will test whether AI helps 8,000 pupils learn science and maths"
+    first_seen: 2026-12-30
+    digest: ai-impact-on-education-2026-Dec-30.html
+    urls:
+      - https://www.5min.at/klagenfurt/5202612251042/macht-ki-unsere-kinder-schlauer-oder-denkfaul-forscher-wollen-es-wissen/
+      - https://www.mein-klagenfurt.at/aktuelle-pressemeldungen/nachrichten-dezember-2026/ki-ist-laengst-im-klassenzimmer-angekommen-uni-klagenfurt-erforscht-chancen-und-risiken
+      - https://idw-online.de/en/news873298
+      - https://www.ingenieur.de/karriere/bildung/hilft-ki-beim-mint-lernen-europaeische-studie-startet-unter-freiburger-leitung/
   - fingerprint: korea-moe-msit-three-school-generative-ai-guides-core-assessment-without-ai-teacher-final-score-dec29-dec2026
     title: "South Korea tells schools that AI can help with marking, but the teacher must set the grade"
     first_seen: 2026-12-29
@@ -5432,6 +5482,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-30 (5 items; items 1, 3 and 4 from 28–30 Dec, item 2 a June law effective 1 Jan, item 5 from ~25 Dec; items 1 and 4 are updates; Firecrawl skipped)
+- **Update: a 60-strong UK taskforce, advised by Rishi Sunak, will write a plan for AI in schools** — UK (reported 30 Dec, ‘launched Wednesday’; exact date not confirmed): National AI in Education Taskforce, co-chairs Seldon and Bunting, Sunak adviser, ~60 experts; School AI Strategy template due at Times summit in April; poll 60% want UK to lead, 58% distrust government, 67% say AI outpacing schools (pollster not named); follows Sept Seldon report. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-30.html)
+- **From 1 January, California law says public school staff must be human, but AI can still do much of the teaching** — California (signed 30 June 2026, Chapter 45; effective 1 Jan 2027): AB 2148 (Muratsuchi) defines public school employees and contractors as natural persons; broad list of roles; broader AI limits dropped from earlier drafts; critics (Forbes 17 Dec, GazeWire) say no cap on AI’s teaching role. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-30.html)
+- **Andhra Pradesh promises free AI lessons from Class 6 and cheap computing power for students** — Andhra Pradesh, India (28 Dec; coverage to 30 Dec): CM Naidu launches AI Living Labs; free AI education Class VI to college, ITIs, polytechnics; Nvidia H100 at Rs 100/hour; government datasets, hosted models incl. Telugu-first; courses reported as planned/‘coming soon’, teacher training needed; separate from Bodhan AI Tutor (June 2027). [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-30.html)
+- **Update: Seoul police seek to detain a man accused of using AI in Yonsei University’s transfer exam** — South Korea (announced 30 Dec): Seodaemun police applied 24 Dec for a detention warrant for man, 20, obstruction of business by deception, Yonsei transfer exam 19 Dec; hidden phone, generative AI answers; prosecutors’ interview 31 Dec before any court request; separate probe of woman in 20s with mini camera. Updates 22 Dec item on extending the 10-year ban. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-30.html)
+- **An eight-country study will test whether AI helps 8,000 pupils learn science and maths** — EU (Klagenfurt release covered ~25 Dec; project began June 2026): Generation AI (GenAI), Horizon Europe €3.4m, led by PH Freiburg; ~8,000 pupils aged 12–13 and 16–17 in Austria, Germany, Netherlands, Spain, Cyprus, Portugal, Turkey, Norway; three learning conditions; STEM results, concentration, wellbeing, equity, checking AI answers; no results or end date found. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-30.html)
 
 ## 2026-Dec-29 (5 items; items 1–4 from 28–29 Dec, item 5 from 18 or 27 Dec as reports differ; Firecrawl skipped)
 - **South Korea tells schools that AI can help with marking, but the teacher must set the grade** — South Korea (published 29 Dec; some reports give 30 Dec as release day): education and science ministries’ three genAI guides (primary, secondary, teachers); core of assessed tasks without AI, devices can be collected; disclose tool, prompts and edits; teacher sets final score; no personal data; primary pupils with an adult, under-14s need guardian consent to sign up; no legal force per CASRAI, but student assessment is ‘high-impact’ under the AI Basic Act; subject examples promised for the new school year. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-29.html)
