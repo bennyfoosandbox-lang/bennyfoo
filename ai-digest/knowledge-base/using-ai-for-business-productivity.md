@@ -2,10 +2,53 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-30
-run_count: 153
-digest_count: 153
+last_run: 2026-12-31
+run_count: 154
+digest_count: 154
 entries:
+  - fingerprint: ai-reach-at-work-769-us-workers-51pct-use-27pct-key-tasks-arxiv-2612-42986-dec2026
+    title: "Half of US workers use AI for a key part of their job, but only for about a quarter of their main tasks"
+    first_seen: 2026-12-31
+    digest: using-ai-for-business-productivity-2026-Dec-31.html
+    urls:
+      - https://arxiv.org/abs/2612.42986
+      - https://i10x.ai/news/us-workers-ai-key-tasks-reach-study-interviews-automation-rare
+      - https://aichanging.work/en/blog/us-workers-ai-reach-key-tasks-interviews-arxiv-2612-42986
+  - fingerprint: california-ab-1609-customer-service-chatbot-human-agent-15-minutes-500m-jan-1-2027
+    title: "From tomorrow, big companies' chatbots in California can't pose as human and must offer a way to reach a person"
+    first_seen: 2026-12-31
+    digest: using-ai-for-business-productivity-2026-Dec-31.html
+    urls:
+      - https://www.quarles.com/newsroom/publications/please-hold-for-no-longer-than-fifteen-minutes-new-customer-service-requirements-for-ai-chatbots
+      - https://www.hunton.com/hunton-retail-law-resource/californias-new-chatbot-law-requires-human-customer-service-access
+      - https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1609
+      - https://sigmalawgroup.com/blog/2026-12-29-california-ab-1609-customer-service-chatbots/
+  - fingerprint: samsung-spica-first-office-ai-agent-dx-division-desktop-browser-dec2026
+    title: "Samsung gives its phone, TV and appliance staff its first office AI agent"
+    first_seen: 2026-12-31
+    digest: using-ai-for-business-productivity-2026-Dec-31.html
+    urls:
+      - https://zdnet.co.kr/view/?no=20261229143721
+      - https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent
+      - https://www.ajunews.com/view/20261229172608856
+      - https://www.fnnews.com/news/202612291810219866
+      - https://m.inews24.com/v/9993007
+  - fingerprint: jobassist-41pct-absorbed-laid-off-colleagues-duties-ai-cuts-34pct-no-raise-dec2026
+    title: "After AI-linked layoffs, four in ten workers in a survey say they permanently took on a former colleague's work"
+    first_seen: 2026-12-31
+    digest: using-ai-for-business-productivity-2026-Dec-31.html
+    urls:
+      - https://www.techradar.com/pro/nearly-half-of-workers-have-been-forced-to-take-on-former-colleagues-duties-after-ai-linked-layoffs
+      - https://aiweekly.co/alerts/jobassist-survey-of-3000-workers-41-permanently-absorbed-laid-off-colleagues
+      - https://www.newsminimalist.com/articles/nearly-half-of-workers-absorb-ex-colleagues-duties-after-ai-linked-layoffs-5db28b75
+  - fingerprint: google-gemini-3-6-3-7-3-8-flash-api-price-doubles-1-january-2027
+    title: "Update: Google's cheaper Gemini Flash models double in price tomorrow"
+    first_seen: 2026-12-31
+    digest: using-ai-for-business-productivity-2026-Dec-31.html
+    urls:
+      - https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing
+      - https://apidog.com/blog/gemini-3-8-flash-pricing/
+      - https://www.vgentive.com/insights/gemini-api-price-increase-2027
   - fingerprint: anthropic-umber-finch-claude-desktop-hidden-device-check-dec-2026
     title: "Anthropic apologises for a hidden check that collected device details from some Claude users' computers"
     first_seen: 2026-12-30
@@ -6548,6 +6591,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2026-Dec-31
+- **Half of US workers use AI for a key part of their job, but only for about a quarter of their main tasks** — Preprint 26 Dec (Eckardt/Geiecke): 769 US workers, AI-led interviews Sep-Oct 2026; ~51% use AI for at least one key task, ~27% of key tasks among users, 3.5% of users have a fully automated task; reasons: time 65%, quality 57%; barriers: capability, physical work, human contact, access limits. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-31.html)
+- **From tomorrow, big companies' chatbots in California can't pose as human and must offer a way to reach a person** — Effective 1 Jan 2027 (Ch. 733, chaptered 28 Sep): firms >$500M national revenue; no posing as human, simple route to a person in business hours, good-faith 15 minutes or callback in one business day; penalties reportedly $5,000/$10,000, public enforcement, no private right of action. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-31.html)
+- **Samsung gives its phone, TV and appliance staff its first office AI agent** — 29 Dec Korean press: SPICA desktop app + browser extension for DX division, internal notice 1 Dec; room booking, expenses; chip (DS) division under review, no date; external ChatGPT/Gemini/Claude allowed since June; no results published. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-31.html)
+- **After AI-linked layoffs, four in ten workers in a survey say they permanently took on a former colleague's work** — Reported 29-30 Dec: 3,000+ employees in UK/US/Canada/Australia; 41% permanently absorbed laid-off colleagues' duties, 34% without a raise, 33% heavier workload, 21% say AI credited for overtime, 18% job-hunting; method and base for 41% not published. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-31.html)
+- **Update: Google's cheaper Gemini Flash models double in price tomorrow** — Update to 29 Nov entry: intro rates for Gemini 3.6/3.7/3.8 Flash end 31 Dec; from 1 Jan input $0.75 to $1.50, output $3.75 to $7.50 per 1M tokens (global standard); batch/flex, priority and cache reads double too. Checked on Google's pricing page. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-31.html)
 
 ## 2026-Dec-30
 - **Anthropic apologises for a hidden check that collected device details from some Claude users' computers** — 28-29 Dec: 'Umber Finch' device check ran 15-27 Dec in Claude Desktop on <10% of Free/Pro/Max/Ultra accounts (anti-abuse); hardware IDs, VPN, managed-device status; similar mobile test; Team/Enterprise/API reportedly excluded; off, data being deleted; Addy Osmani apologised; removed in 20.3155.2. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-30.html)
