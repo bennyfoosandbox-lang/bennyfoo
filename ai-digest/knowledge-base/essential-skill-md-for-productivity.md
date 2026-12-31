@@ -2,10 +2,50 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-30
-run_count: 147
-digest_count: 147
+last_run: 2026-12-31
+run_count: 148
+digest_count: 148
 entries:
+  - fingerprint: claude-desktop-20-10192-0-offers-skill-from-repeated-steps-plugin-suggest-wait-skillscanning-uploads-dec29
+    title: "Claude Desktop now offers to turn steps you repeat into a skill"
+    first_seen: 2026-12-31
+    digest: essential-skill-md-for-productivity-2026-Dec-31.html
+    urls:
+      - https://claude.com/docs/cowork/changelog
+      - https://claude.com/docs/third-party/claude-desktop/changelog
+  - fingerprint: openclaw-2026-12-24-install-card-231503-agent-plugins-tool-loses-install-action-dec30
+    title: "OpenClaw now shows you a skill or plugin before it's installed"
+    first_seen: 2026-12-31
+    digest: essential-skill-md-for-productivity-2026-Dec-31.html
+    urls:
+      - https://www.npmjs.com/package/openclaw/v/2026.12.24
+      - https://github.com/openclaw/openclaw/pull/231503
+      - https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.1
+  - fingerprint: qwen-code-0-35-0-auto-edit-asks-skills-hooks-allowedtools-22339-learned-skill-install-rollback-23102-dec30
+    title: "Qwen Code 0.35.0 asks before a skill can start programs"
+    first_seen: 2026-12-31
+    digest: essential-skill-md-for-productivity-2026-Dec-31.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0
+      - https://github.com/QwenLM/qwen-code/pull/22339
+      - https://github.com/QwenLM/qwen-code/pull/23102
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.35.0
+  - fingerprint: oh-my-claudecode-5-31-1-undo-skill-auto-checkpoints-6205-eleven-retired-stubs-removed-6198-dec30
+    title: "oh-my-claudecode 5.31.1 can undo your agent's changes, and drops 11 old skills"
+    first_seen: 2026-12-31
+    digest: essential-skill-md-for-productivity-2026-Dec-31.html
+    urls:
+      - https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.31.1
+      - https://github.com/Yeachan-Heo/oh-my-claudecode/pull/6205
+      - https://github.com/Yeachan-Heo/oh-my-claudecode/pull/6198
+      - https://www.npmjs.com/package/oh-my-claude-sisyphus/v/5.31.1
+  - fingerprint: google-skills-agent-platform-semantic-governance-1-0-0-agents-cli-sgp-6b178b3-dec31
+    title: "Google adds a skill for writing plain-English rules that agents must follow"
+    first_seen: 2026-12-31
+    digest: essential-skill-md-for-productivity-2026-Dec-31.html
+    urls:
+      - https://github.com/google/skills/commit/6b178b3
+      - https://github.com/google/skills/commits/main
   - fingerprint: skills-cli-1-13-0-git-minimumage-verifiedonly-commit-policy-3301-archive-hardening-1-13-1-dec29
     title: "The skills installer can now refuse brand-new or unverified code"
     first_seen: 2026-12-30
@@ -5168,6 +5208,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2026-Dec-31
+- **Claude Desktop now offers to turn steps you repeat into a skill** — Claude Desktop 20.10192.0 dated 29 Dec (20.10192.1 same day): offers to turn repeated steps into a skill unless skillCreationEnabled false; plugin suggestions wait up to 10 min for Add/Not now; skillScanningEnabled covers uploaded plugins; compiled Python/Node libraries savable with caution. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-31.html)
+- **OpenClaw now shows you a skill or plugin before it's installed** — npm 30 Dec 03:43Z: install card for plugin/skill requests, agent plugins tool loses install action (#231503), official results first; shell install still possible; sessions_create rejects cwd (#230914, #231779); forced skill replace keeps source Git checkout. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-31.html)
+- **Qwen Code 0.35.0 asks before a skill can start programs** — npm 30 Dec 05:15Z: Auto-Edit asks before skills with hooks/allowedTools and agents with executors, MCP servers or hooks (#22339), bundled and text-only skills exempt, background subagents declined without a rule; learned SKILL.md drafts manual install/rollback in Web Shell (#23102). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-31.html)
+- **oh-my-claudecode 5.31.1 can undo your agent's changes, and drops 11 old skills** — npm 30 Dec 02:52Z (5.31.0 tagged, not published): default-on git checkpoints + undo skill (#6205), OMC_AUTO_CHECKPOINT=0 to disable; 11 retired stubs removed (#6198: ultrawork, ultraqa, merge-readiness, deep-dive, sciomc, ccg, omc-teams, mcp-setup, omc-reference, learner, writer-memory); 13 skill folders added, 196 -> 198 SKILL.md files. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-31.html)
+- **Google adds a skill for writing plain-English rules that agents must follow** — 31 Dec commit 6b178b3: new skill 1.0.0 (SKILL.md 215 lines, seven reference files) driving agents-cli sgp; needs gcloud 581.0.0+, agents-cli 1.6.1+; plan approval before changes, dry run suspends enforcement region-wide, billable resources, eight regions. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-31.html)
 
 ## 2026-Dec-30
 - **The skills installer can now refuse brand-new or unverified code** — npm 29 Dec 05:05Z (1.13.1 at 10:16Z): global git.minimumAge/git.verifiedOnly settings (#3301), off by default, apply to add/use/install/sync/update from Git, not npm/local/direct downloads/well-known catalogs; archive path fixes (#3323, #3344). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-30.html)
