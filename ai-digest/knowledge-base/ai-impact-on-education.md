@@ -2,10 +2,55 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-30
-run_count: 142
-digest_count: 139
+last_run: 2026-12-31
+run_count: 143
+digest_count: 140
 entries:
+  - fingerprint: upessc-tgt-pgt-teacher-exam-alleged-ai-generated-questions-prayagraj-protest-dec2026
+    title: "Thousands protest in India over claims that AI wrote a teacher recruitment exam"
+    first_seen: 2026-12-31
+    digest: ai-impact-on-education-2026-Dec-31.html
+    urls:
+      - https://scroll.in/latest/1098110/ai-generated-paper-up-teacher-exam-aspirants-protest-enters-sixth-day
+      - https://www.outlookindia.com/national/prayagraj-tgt-pgt-protest-police-detain-three-students-ai-question-paper-row
+      - https://news.kollegeapply.com/news/up-tgt-pgt-protest-2026-commission-rejects-ai-generated-paper-claims
+      - https://thechenabtimes.com/2026/12/31/uttar-pradesh-tgt-pgt-exam-controversy-escalates-amidst-allegations-of-ai-generated-questions/
+      - https://itdcindia.com/upessc-rules-out-cancellation-amid-tgt-pgt-protests/
+  - fingerprint: gyeonggi-ahn-min-seok-elementary-generative-ai-ban-ai-wise-school-jan5-vision-dec2026
+    title: "South Korea’s most populous province weighs a full ban on generative AI in primary schools"
+    first_seen: 2026-12-31
+    digest: ai-impact-on-education-2026-Dec-31.html
+    urls:
+      - https://news.sbs.co.kr/english/article.do?news_id=N1008917843
+      - https://en.nocutnews.co.kr/news/6627922
+      - https://www.news1.kr/local/gyeonggi/6400463
+      - https://en.sedaily.com/society/2026/11/09/gyeonggi-education-office-weighs-ai-rules-by-school-level
+      - https://weekly.hankooki.com/news/articleView.html?idxno=7201048
+  - fingerprint: ireland-sec-2027-leaving-cert-coursework-ai-detectors-not-supported-indemnity-dec2026
+    title: "Ireland’s exam body tells schools not to use AI detectors to judge Leaving Cert coursework"
+    first_seen: 2026-12-31
+    digest: ai-impact-on-education-2026-Dec-31.html
+    urls:
+      - https://www.irishexaminer.com/news/arid-41953756.html
+      - https://dailyaibrief.com/news/ireland-sec-leaving-cert-ai-detection-tools-guidelines-2027-msbj3OkO
+  - fingerprint: brown-serrano-econ1170-53-students-admit-ai-midterm-some-cases-dismissed-dec2026
+    title: "Update: 53 Brown University students have admitted using AI on one exam, their professor says"
+    first_seen: 2026-12-31
+    digest: ai-impact-on-education-2026-Dec-31.html
+    urls:
+      - https://www.washingtonpost.com/education/2026/12/22/after-dozens-ivy-leaguers-used-ai-cheat-some-confessed-apologized/
+      - https://www.universityherald.com/articles/80842/20261223/53-students-confess-ai-cheating-what-happened-brown-university.htm
+      - https://educationpost.in/news/global-education/53-brown-university-students-confess-to-using-ai-to-cheat
+      - https://plagiarismcheckerplus.com/news/brown-university-53-students-admit-ai-economics-midterm
+  - fingerprint: lilly-endowment-aihe-8-collaborative-grants-242m-total-539m-indiana-dec2026
+    title: "Update: another $242 million takes one foundation’s AI spending on Indiana colleges to $539 million"
+    first_seen: 2026-12-31
+    digest: ai-impact-on-education-2026-Dec-31.html
+    urls:
+      - https://lillyendowment.org/news/grants-will-fund-collaborative-projects-of-indiana-colleges-and-universities-to-help-address-the-challenges-and-opportunities-posed-by-artificial-intelligence/
+      - https://www.forbes.com/sites/michaeltnietzel/2026/12/15/lilly-endowment-gives-242-million-to-indiana-colleges-in-new-round-of-ai-grants/
+      - https://www.indianatech.edu/news/ai-consortium-with-lilly-endowment-grant/
+      - https://news.iu.edu/live/news/55223-indiana-universities-healthcare-partners-to-launch
   - fingerprint: uk-national-ai-in-education-taskforce-seldon-bunting-sunak-adviser-school-ai-strategy-template-april-dec2026
     title: "Update: a 60-strong UK taskforce, advised by Rishi Sunak, will write a plan for AI in schools"
     first_seen: 2026-12-30
@@ -5482,6 +5527,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2026-Dec-31 (5 items; items 1–2 from 29–31 Dec, item 3 from ~24–26 Dec, item 4 from 22 Dec, item 5 from mid-Dec; items 4 and 5 are updates; Firecrawl results not used)
+- **Thousands protest in India over claims that AI wrote a teacher recruitment exam** — India (30–31 Dec): UPESSC TGT/PGT teacher recruitment exams (held Dec, ~11 lakh candidates); aspirants in Prayagraj on day six of protest allege AI-generated, out-of-syllabus questions, want re-exam; chairman Prashant Kumar denies, cites SOP banning AI and affidavit to Allahabad High Court; no cancellation; objections extended 1→5 Jan; three-professor committee. Claim unproven. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-31.html)
+- **South Korea’s most populous province weighs a full ban on generative AI in primary schools** — South Korea (interviews published 29 Dec; New Year address 31 Dec): Gyeonggi superintendent Ahn Min-seok discussing full in-school genAI ban in elementary, limited teacher-guided use in middle/high, AI ethics in kindergarten; ‘AI Wise School’; stricter than Nov draft (supervised educational AI in elementary); one-year first run, three-year impact study with ‘Phone-Free School’; details due at 5 Jan 2027 vision event; not final. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-31.html)
+- **Ireland’s exam body tells schools not to use AI detectors to judge Leaving Cert coursework** — Ireland (reported ~24–26 Dec): State Examinations Commission 2027 Leaving Cert coursework guidelines: AI detectors unreliable, not to be used to authenticate work or report malpractice; unapproved use may void indemnity (AI Brief only); in-class supervision; brainstorming/planning allowed if acknowledged, generating or rewriting = plagiarism; coursework ≥40% in several subjects. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-31.html)
+- **Update: 53 Brown University students have admitted using AI on one exam, their professor says** — US (Washington Post 22 Dec; coverage 23 Dec): Serrano says 53 ECON 1170 students admitted AI use on take-home midterm (avg 96 vs 48.6 in-person final); some cases dismissed for insufficient evidence; figure is the professor’s, not Brown’s; Brown cites case-by-case review and Sept provost guidance. Updates 3 Aug item. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-31.html)
+- **Update: another $242 million takes one foundation’s AI spending on Indiana colleges to $539 million** — US (mid-Dec; Forbes 15 Dec): Lilly Endowment AIHE large-scale collaborative round: eight grants, >$242M ($12.485M–$46.984M); Indiana Tech-led six-university consortium $34.688M; Wabash-led $30.299M; IU Foundation $16.774M (health workforce); initiative total $539.182M. Updates Nov $291.7M item. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-31.html)
 
 ## 2026-Dec-30 (5 items; items 1, 3 and 4 from 28–30 Dec, item 2 a June law effective 1 Jan, item 5 from ~25 Dec; items 1 and 4 are updates; Firecrawl skipped)
 - **Update: a 60-strong UK taskforce, advised by Rishi Sunak, will write a plan for AI in schools** — UK (reported 30 Dec, ‘launched Wednesday’; exact date not confirmed): National AI in Education Taskforce, co-chairs Seldon and Bunting, Sunak adviser, ~60 experts; School AI Strategy template due at Times summit in April; poll 60% want UK to lead, 58% distrust government, 67% say AI outpacing schools (pollster not named); follows Sept Seldon report. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-30.html)
