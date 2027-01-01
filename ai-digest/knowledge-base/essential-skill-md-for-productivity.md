@@ -2,10 +2,48 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2026-12-31
-run_count: 148
-digest_count: 148
+last_run: 2027-01-01
+run_count: 149
+digest_count: 149
 entries:
+  - fingerprint: claude-desktop-20-12914-0-3p-user-marketplace-plugins-in-code-sessions-sync-automatically-reminders-dec31
+    title: "Update: Claude Desktop can now keep plugins you add up to date by itself"
+    first_seen: 2027-01-01
+    digest: essential-skill-md-for-productivity-2027-Jan-01.html
+    urls:
+      - https://claude.com/docs/cowork/changelog
+      - https://claude.com/docs/third-party/claude-desktop/changelog
+  - fingerprint: awesome-copilot-skill-eval-pilot-6484-vally-0-23-0-adding-skill-evals-guide-base-vs-candidate-dec31
+    title: "GitHub's Copilot collection starts testing whether skills actually work"
+    first_seen: 2027-01-01
+    digest: essential-skill-md-for-productivity-2027-Jan-01.html
+    urls:
+      - https://github.com/github/awesome-copilot/pull/6484
+      - https://github.com/github/awesome-copilot/commit/7a14b5a
+  - fingerprint: ffmpeg-skill-5-7-0-review-ask-answer-openings-make-short-keep-drop-fix-trusted-media-no-sandbox-dec31
+    title: "Update: ffmpeg-skill 5.7 asks you to choose instead of guessing"
+    first_seen: 2027-01-01
+    digest: essential-skill-md-for-productivity-2027-Jan-01.html
+    urls:
+      - https://github.com/kajisho5/ffmpeg-skill/releases/tag/v5.7.0
+      - https://www.npmjs.com/package/ffmpeg-skill/v/5.7.0
+  - fingerprint: qwen-code-0-35-1-failed-skills-reported-as-errors-23140-skill-favorites-23196-sdk-ask-permissions-23178-dec31
+    title: "Update: Qwen Code 0.35.1 stops reporting failed skills as successes"
+    first_seen: 2027-01-01
+    digest: essential-skill-md-for-productivity-2027-Jan-01.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1
+      - https://github.com/QwenLM/qwen-code/pull/23140
+      - https://github.com/QwenLM/qwen-code/pull/23196
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.35.1
+  - fingerprint: openclaw-2026-12-25-sandbox-read-only-agent-skills-missing-235052-skill-command-discovery-sync-removal-dec31
+    title: "Update: OpenClaw 2026.12.25 fixes skills that went missing in read-only sandboxes"
+    first_seen: 2027-01-01
+    digest: essential-skill-md-for-productivity-2027-Jan-01.html
+    urls:
+      - https://www.npmjs.com/package/openclaw/v/2026.12.25
+      - https://github.com/openclaw/openclaw/releases/tag/v2026.12.25
+      - https://github.com/openclaw/openclaw/pull/235052
   - fingerprint: claude-desktop-20-10192-0-offers-skill-from-repeated-steps-plugin-suggest-wait-skillscanning-uploads-dec29
     title: "Claude Desktop now offers to turn steps you repeat into a skill"
     first_seen: 2026-12-31
@@ -5208,6 +5246,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2027-Jan-01
+- **Update: Claude Desktop can now keep plugins you add up to date by itself** — Update to 31 Dec item. 20.12914.0 dated 31 Dec, 3P deployments section: user-added marketplace plugins also run in Code sessions, incl. earlier ones (userPluginMarketplacesEnabled); Sync automatically default-on for new marketplaces, about daily, brings new hooks/programs; off via disableAutoUpdates or disableNonessentialTelemetry; in-task reminders. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-01.html)
+- **GitHub's Copilot collection starts testing whether skills actually work** — #6484 merged 31 Dec: optional, advisory behavioural evals with Vally 0.23.0 and github/evals-action, base vs candidate skill comparison comment; four skills (convert-plaintext-to-md, create-architectural-decision-record, editorconfig, update-markdown-file-index); fork PRs skip the run; guide docs/adding-skill-evals.md. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-01.html)
+- **Update: ffmpeg-skill 5.7 asks you to choose instead of guessing** — Update to 30 Dec item. npm 31 Dec 23:52Z: review --words/--ask/--answer lets the person choose between two or three openings before rendering; make short --keep/--drop previously removed only captions, now cuts video; own/trusted recordings no longer need a sandbox, untrusted media still does. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-01.html)
+- **Update: Qwen Code 0.35.1 stops reporting failed skills as successes** — Update to 31 Dec item. npm 31 Dec 01:55Z: runtime skill failures end as error and fire PostToolUseFailure instead of PostToolUse (#23140); Web Shell skill favorites per browser/workspace and up to four recent skills (#23196); TS/Python SDK stream-JSON sessions default to Ask Permissions (#23178). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-01.html)
+- **Update: OpenClaw 2026.12.25 fixes skills that went missing in read-only sandboxes** — Update to 31 Dec item. npm 31 Dec 12:31Z: sandboxes with workspaceAccess ro and workdir /agent hid bundled/managed/learned skills, now mounted read-only at /openclaw/skills (#235052); Podman and retained containers untested; skill-command-discovery-sync removal due in first January 2027 stable. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-01.html)
 
 ## 2026-Dec-31
 - **Claude Desktop now offers to turn steps you repeat into a skill** — Claude Desktop 20.10192.0 dated 29 Dec (20.10192.1 same day): offers to turn repeated steps into a skill unless skillCreationEnabled false; plugin suggestions wait up to 10 min for Add/Not now; skillScanningEnabled covers uploaded plugins; compiled Python/Node libraries savable with caution. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2026-Dec-31.html)
