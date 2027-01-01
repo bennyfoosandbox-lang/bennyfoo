@@ -2,10 +2,58 @@
 topic: "AI Impact on Education"
 topic_slug: ai-impact-on-education
 created: 2026-07-29
-last_run: 2026-12-31
-run_count: 143
-digest_count: 140
+last_run: 2027-01-01
+run_count: 144
+digest_count: 141
 entries:
+  - fingerprint: alpha-school-london-first-overseas-campus-2027-no-site-unions-jan2027
+    title: "Alpha School, the US group that teaches with AI apps, plans a London school but has no site yet"
+    first_seen: 2027-01-01
+    digest: ai-impact-on-education-2027-Jan-01.html
+    urls:
+      - https://www.aol.co.uk/articles/us-school-group-educates-children-120019000.html
+      - https://www.cnews.fr/monde/2027-01-01/un-groupe-scolaire-americain-qui-mise-sur-lintelligence-artificielle-pour
+      - https://periskopi.com/en/2027/1/alpha-school-prepares-to-open-london-campus-in-2027
+      - https://newsdive.net/2027/01/01/ai-driven-us-school-network-plans-first-uk-campus-in-london/
+      - https://ukpulse.co.uk/news/us-ai-focused-alpha-school-prepares-to-open-london-branch-in-2027
+  - fingerprint: punjab-pakistan-11-million-papers-on-screen-ai-assisted-marking-2027-year-of-ai
+    title: "Pakistan’s Punjab starts its “Year of AI” with a plan to mark 11 million exam papers on screen"
+    first_seen: 2027-01-01
+    digest: ai-impact-on-education-2027-Jan-01.html
+    urls:
+      - https://propakistani.pk/2027/01/01/maryam-nawaz-starts-punjabs-ai-year-with-a-deadline-already-ticking/
+      - https://www.nation.com.pk/05-Dec-2026/11m-exam-papers-across-punjab-marked-digitally-2027
+      - https://propakistani.pk/2026/12/05/punjab-tests-on-screen-marking-system-ahead-of-2027-board-exams/
+      - https://insideai.news/news/ai-policy-and-regulation/punjab-ai-exam-marking/16661/
+      - https://hiraacademy.com.pk/osm-system-punjab-boards-2027/
+      - https://www.24newshd.tv/14-Dec-2026/maryam-nawaz-announces-major-education-reforms-across-punjab
+  - fingerprint: korea-social-trends-2026-half-grade-4-6-used-generative-ai-grades-gap
+    title: "Half of South Korea’s older primary pupils used generative AI in a single week, official report shows"
+    first_seen: 2027-01-01
+    digest: ai-impact-on-education-2027-Jan-01.html
+    urls:
+      - https://en.sedaily.com/business/2027/01/02/even-grade-schoolers-are-hooked-on-chatgpt-what-parents
+      - https://www.khan.co.kr/en/article/202612251050017/
+      - https://insights.nope.net/2025-kpf-teen-media-use-survey-korea
+      - https://zdnet.co.kr/view/?no=20261229182020
+  - fingerprint: gems-education-gr8-lab-dubai-ai-self-paced-pilot-january-2027
+    title: "A large Dubai school group is due to start an AI-led learning pilot this month"
+    first_seen: 2027-01-01
+    digest: ai-impact-on-education-2027-Jan-01.html
+    urls:
+      - https://www.thenationalnews.com/news/uae/2026/12/25/ten-changes-coming-to-uae-schools-in-2027-that-parents-need-to-know/
+      - https://www.khaleejtimes.com/uae/education/human-mentors-no-timetable-dubai-school-to-test-ai-powered-personalised-learning
+      - https://gulf.education/gems-gr8-ai-powered-school-model-launch-january/
+      - https://economymiddleeast.com/news/dubai-gems-education-reveals-gr8-school-with-ai-11-teacher-mentoring-ahead-of-january-2027-launch/
+  - fingerprint: utah-scr3-student-ai-policy-congress-resolution-2027-session
+    title: "Utah lawmakers are asked to back AI rules for schools that students helped to write"
+    first_seen: 2027-01-01
+    digest: ai-impact-on-education-2027-Jan-01.html
+    urls:
+      - https://le.utah.gov/Session/2027/bills/introduced/SCR003.pdf
+      - https://legiscan.com/UT/bill/SCR003/2027?guid=16ejObed8DV4YCPB5o7i82
+      - https://sutherlandinstitute.org/sutherland-institute-sponsors-essay-contest-and-statewide-student-congress-on-ai-policy/
+      - https://www.schools.utah.gov/adminrules/administrativerules/_administrative_rules_/_effective_rules/R277334EffectiveOctober82026.pdf
   - fingerprint: upessc-tgt-pgt-teacher-exam-alleged-ai-generated-questions-prayagraj-protest-dec2026
     title: "Thousands protest in India over claims that AI wrote a teacher recruitment exam"
     first_seen: 2026-12-31
@@ -5527,6 +5575,13 @@ entries:
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
 
+
+## 2027-Jan-01 (5 items; item 1 from 1 Jan, item 2 a 1 Jan report plus December plans, items 3–4 from 24–25 Dec, item 5 from mid-Dec; Firecrawl skipped)
+- **Alpha School, the US group that teaches with AI apps, plans a London school but has no site yet** — UK (Guardian, widely carried 1 Jan 2027): Alpha School plans first campus outside US/Puerto Rico in London in 2027; no site secured; deposits said to be enough to proceed; 5 dinners, 100+ parents since Sept 2026; London summer school; ecosystem director up to $400k; NASUWT wants statutory safeguards, NAHT critical; no London fees given. [digest](../ai-impact-on-education/ai-impact-on-education-2027-Jan-01.html)
+- **Pakistan’s Punjab starts its “Year of AI” with a plan to mark 11 million exam papers on screen** — Pakistan (plan announced 5 Dec; Year of AI piece 1 Jan 2027): exam-reform task force chair Mian Muzammil Mahmood says 11M answer sheets to be marked on screen in 2027 with AI assistance; BISE Rawalpindi mock with 100+ students; matric from 16 March; no model, vendor or appeals process named; AI role not confirmed by board notice; AI curriculum Grades 1–12 approved 14 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2027-Jan-01.html)
+- **Half of South Korea’s older primary pupils used generative AI in a single week, official report shows** — South Korea (report 24 Dec; parent guide dated 2 Jan KST): Korean Social Trends 2026: 51.2% of Grade 4–6 pupils used generative AI in past week (2025 data; same figure in a 2025 youth media survey: middle 69.8%, high 82.3%); use 67.5% among average-grade vs 59.6% low-grade teens; grades gap wider than income gap; association only. Ministry guides themselves covered 30 Dec. [digest](../ai-impact-on-education/ai-impact-on-education-2027-Jan-01.html)
+- **A large Dubai school group is due to start an AI-led learning pilot this month** — UAE (The National 25 Dec; launch due Jan 2027): GEMS GR8 Lab pilot alongside normal schooling, 50–100 pupils Years 7–13 at each of three schools; AI self-paced core subjects plus ~90 min–2 h live teaching and industry mentors; full-time GR8 School planned Sept 2027; fees and school names not found; start not confirmed. [digest](../ai-impact-on-education/ai-impact-on-education-2027-Jan-01.html)
+- **Utah lawmakers are asked to back AI rules for schools that students helped to write** — US (filed mid-Dec for 2027 session): SCR 3 urges Utah State Board of Education to consider and act on recommendations of Student AI Policy Congress (20–21 Nov, 29 students, one per Senate district) and AI Student Task Force; wording against elementary generative AI use on ordinary classwork; two Republican sponsors; non-binding, no vote; HB 273 requires LEA AI policies by 1 July 2027. [digest](../ai-impact-on-education/ai-impact-on-education-2027-Jan-01.html)
 
 ## 2026-Dec-31 (5 items; items 1–2 from 29–31 Dec, item 3 from ~24–26 Dec, item 4 from 22 Dec, item 5 from mid-Dec; items 4 and 5 are updates; Firecrawl results not used)
 - **Thousands protest in India over claims that AI wrote a teacher recruitment exam** — India (30–31 Dec): UPESSC TGT/PGT teacher recruitment exams (held Dec, ~11 lakh candidates); aspirants in Prayagraj on day six of protest allege AI-generated, out-of-syllabus questions, want re-exam; chairman Prashant Kumar denies, cites SOP banning AI and affidavit to Allahabad High Court; no cancellation; objections extended 1→5 Jan; three-professor committee. Claim unproven. [digest](../ai-impact-on-education/ai-impact-on-education-2026-Dec-31.html)
