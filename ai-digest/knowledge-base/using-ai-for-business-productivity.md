@@ -2,10 +2,54 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2026-12-31
-run_count: 154
-digest_count: 154
+last_run: 2027-01-01
+run_count: 155
+digest_count: 155
 entries:
+  - fingerprint: technalysis-agentic-ai-1006-us-one-in-five-slowed-hiring-26pct-agents-as-employees-dec2026
+    title: "One in five US companies in a survey have slowed or avoided hiring because of AI agents"
+    first_seen: 2027-01-01
+    digest: using-ai-for-business-productivity-2027-Jan-01.html
+    urls:
+      - https://www.zmescience.com/future/companies-are-already-treating-ai-agents-like-employees-and-hiring-fewer-humans-even-when-they-dont-trust-ai/
+      - https://aimatter.in/2026/12/28/one-in-five-us-firms-in-a-survey-held/
+      - https://www.techspot.com/news/114822-74-enterprises-have-agentic-ai-production-42-expect.html
+      - https://technalysisresearch.com/downloads/TECHnalysis%20Research%20Agentic%20AI%20Survey%20Report%20Executive%20Summary.pdf
+  - fingerprint: california-ab-1883-emotion-ai-neural-data-ban-sb-951-ai-layoff-notice-in-force-jan-1-2027
+    title: "From today, California employers can't use AI to read workers' emotions, and must say when AI is behind a mass layoff"
+    first_seen: 2027-01-01
+    digest: using-ai-for-business-productivity-2027-Jan-01.html
+    urls:
+      - https://ogletree.com/insights-resources/blog-posts/california-governor-signs-3-bills-targeting-ai-and-workplace-surveillance/
+      - https://www.fisherphillips.com/en/insights/insights/california-bans-ai-tools-that-read-employees-emotions-or-nervous-system-data
+      - https://legiscan.com/CA/text/AB1883/id/3456503
+      - https://ogletree.com/insights-resources/blog-posts/california-amends-cal-warn-act-to-require-ai-and-automation-disclosures-in-layoff-notices/
+      - https://calmatters.digitaldemocracy.org/bills/ca_202520260sb951
+  - fingerprint: atlassian-blame-game-experiment-984-workers-agent-error-39pct-blame-speed-memo-dec2026
+    title: "When an AI agent makes the mistake, people blame the employee less and expect the company to have checked"
+    first_seen: 2027-01-01
+    digest: using-ai-for-business-productivity-2027-Jan-01.html
+    urls:
+      - https://fortune.com/article/ai-fear-mistakes-at-work-blame-moral-crumple-zone-atlassian/
+      - https://www.atlassian.com/blog/ai-at-work/ai-is-making-mistakes-at-work-no-ones-sure-who-is-on-the-hook
+      - https://finance.yahoo.com/technology/ai/articles/ai-fear-moved-ai-taking-184555583.html
+  - fingerprint: meta-layoffs-ai-selection-lawsuit-orrick-denies-injunction-25-workers-dec-30-2026
+    title: "A US judge won't reinstate 25 former Meta workers who say AI helped choose them for layoffs, but their claims go on"
+    first_seen: 2027-01-01
+    digest: using-ai-for-business-productivity-2027-Jan-01.html
+    urls:
+      - https://reason.com/volokh/2026/12/30/no-preliminary-injunction-in-case-alleging-that-meta-used-ai-to-dismiss-employees-in-discriminatory-ways/
+      - https://www.latintimes.com/judge-rejects-former-meta-employees-ai-layoff-bid-603757
+      - https://mlq.ai/news/judge-denies-25-ex-meta-workers-bid-to-undo-ai-era-layoffs/
+      - https://jbiznews.com/judge-denies-ex-meta-workers-bid-ai-layoffs/
+  - fingerprint: walkme-2120-us-workers-79pct-delegate-more-if-can-watch-ai-52pct-approve-every-action-dec2026
+    title: "Four in five workers who use AI would hand it more work if they could watch it and step in"
+    first_seen: 2027-01-01
+    digest: using-ai-for-business-productivity-2027-Jan-01.html
+    urls:
+      - https://www.inc.com/dan-schawbel/nearly-4-in-5-workers-would-give-ai-more-of-their-jobs-if-they-could-watch-it-work/91459435
+      - https://insight.tmcnet.com/insight/79-of-us-workplace-ai-users-would-delegate-more-with-oversight-c2e2b4
+      - https://aberokii.substack.com/p/approve-every-step-sales-ai-in-plain
   - fingerprint: ai-reach-at-work-769-us-workers-51pct-use-27pct-key-tasks-arxiv-2612-42986-dec2026
     title: "Half of US workers use AI for a key part of their job, but only for about a quarter of their main tasks"
     first_seen: 2026-12-31
@@ -6591,6 +6635,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2027-Jan-01
+- **One in five US companies in a survey have slowed or avoided hiring because of AI agents** — Dec 2026 survey, 1,006 US tech decision-makers (medium/large firms): ~20% slowed or avoided hiring due to agents, 12% cut staff in an area, 18% hired for AI roles; 42% expect smaller workforce in 24 months, 15% larger; ~26% treat agents as employees, 7% fully autonomous, 61% human oversight; self-reported. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-01.html)
+- **From today, California employers can't use AI to read workers' emotions, and must say when AI is behind a mass layoff** — In force 1 Jan 2027. AB 1883 (Ch. 853): no AI surveillance tools to infer emotional state or collect neural data; up to $500 per violation; safety/defence exceptions; call-centre sentiment scoring unclear. Update on SB 951 (Ch. 860, signed 30 Sep): Cal/WARN notices must disclose AI/automation as substantial cause, job functions, technology type. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-01.html)
+- **When an AI agent makes the mistake, people blame the employee less and expect the company to have checked** — c. 30 Dec Fortune on Atlassian Teamwork Lab experiment (5-10 Nov, 984 US knowledge workers, fictional flawed report): employee blame 70 (self), 51 (chatbot), 39 (agent); speed-first memo 39 vs safety-first 50, company 19 vs 13; 49% cite missing peer review in agent case vs 26%; vendor study. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-01.html)
+- **A US judge won't reinstate 25 former Meta workers who say AI helped choose them for layoffs, but their claims go on** — 30 Dec: Judge Orrick (N.D. Cal.) denied preliminary injunction to 25 ex-Meta staff from May 2026 layoffs alleging AI-assisted selection (Metamate, productivity score); record did not show AI chose anyone but 'more nuanced' than Meta first suggested; Meta denies AI use; arbitration continues. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-01.html)
+- **Four in five workers who use AI would hand it more work if they could watch it and step in** — Late Dec: WalkMe/Propeller survey of 2,120 US workers using AI (25 Nov-5 Dec): 79% would delegate more if they could watch and intervene; 52% approve every action, 36% important only, 7% told after; payments/system changes 46% on-screen vs 23% background; vendor interest. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-01.html)
 
 ## 2026-Dec-31
 - **Half of US workers use AI for a key part of their job, but only for about a quarter of their main tasks** — Preprint 26 Dec (Eckardt/Geiecke): 769 US workers, AI-led interviews Sep-Oct 2026; ~51% use AI for at least one key task, ~27% of key tasks among users, 3.5% of users have a fully automated task; reasons: time 65%, quality 57%; barriers: capability, physical work, human contact, access limits. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2026-Dec-31.html)
