@@ -2,10 +2,51 @@
 topic: "Essential SKILL.md Skills for Improving Productivity"
 topic_slug: essential-skill-md-for-productivity
 created: 2026-07-20
-last_run: 2027-01-01
-run_count: 149
-digest_count: 149
+last_run: 2027-01-02
+run_count: 150
+digest_count: 150
 entries:
+  - fingerprint: qwen-code-0-36-0-unattended-runs-start-project-hooks-mcp-23499-workspace-root-skill-discovery-23293-reload-runtime-skills-23309-jan1
+    title: "Update: Qwen Code 0.36.0 now starts a project's own hooks and tool servers in unattended runs"
+    first_seen: 2027-01-02
+    digest: essential-skill-md-for-productivity-2027-Jan-02.html
+    urls:
+      - https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0
+      - https://github.com/QwenLM/qwen-code/pull/23499
+      - https://github.com/QwenLM/qwen-code/pull/23293
+      - https://www.npmjs.com/package/@qwen-code/qwen-code/v/0.36.0
+  - fingerprint: ffmpeg-skill-5-8-0-to-5-13-1-redact-faces-words-from-record-fix-update-rollback-karaoke-lyrics-jan1-2
+    title: "Update: ffmpeg-skill can now hide faces and bleep out names before you share a video"
+    first_seen: 2027-01-02
+    digest: essential-skill-md-for-productivity-2027-Jan-02.html
+    urls:
+      - https://github.com/kajisho5/ffmpeg-skill/releases
+      - https://www.npmjs.com/package/ffmpeg-skill/v/5.13.1
+  - fingerprint: openfilm-1-0-0-ai-video-agent-24-skills-studio-editor-private-screenings-jan1
+    title: "OpenFilm 1.0 gives your coding agent a video editor you can take over"
+    first_seen: 2027-01-02
+    digest: essential-skill-md-for-productivity-2027-Jan-02.html
+    urls:
+      - https://github.com/openfilm/openfilm/releases/tag/v1.0.0
+      - https://github.com/openfilm/openfilm
+      - https://www.npmjs.com/package/openfilm/v/1.0.0
+  - fingerprint: openclaw-2026-12-27-plugin-sdk-51-removals-on-hold-238107-skill-command-discovery-sync-2026-12-26-symlinked-workspace-skills-218802-jan1
+    title: "Update: OpenClaw puts off a change that could have broken skill plugins"
+    first_seen: 2027-01-02
+    digest: essential-skill-md-for-productivity-2027-Jan-02.html
+    urls:
+      - https://github.com/openclaw/openclaw/pull/238107
+      - https://github.com/openclaw/openclaw/pull/218802
+      - https://www.npmjs.com/package/openclaw/v/2026.12.27
+      - https://github.com/openclaw/openclaw/releases/tag/v2026.12.26
+  - fingerprint: oh-my-codex-0-36-1-to-0-36-3-ultragoal-blocked-not-done-5094-5139-planner-tickets-approval-5131-jan1
+    title: "oh-my-codex 0.36.3 stops calling a plan finished when reviews are still open"
+    first_seen: 2027-01-02
+    digest: essential-skill-md-for-productivity-2027-Jan-02.html
+    urls:
+      - https://github.com/Yeachan-Heo/oh-my-codex/releases/tag/v0.36.3
+      - https://github.com/Yeachan-Heo/oh-my-codex/releases
+      - https://www.npmjs.com/package/oh-my-codex/v/0.36.3
   - fingerprint: claude-desktop-20-12914-0-3p-user-marketplace-plugins-in-code-sessions-sync-automatically-reminders-dec31
     title: "Update: Claude Desktop can now keep plugins you add up to date by itself"
     first_seen: 2027-01-01
@@ -5246,6 +5287,13 @@ entries:
 
 Running log of everything already covered, newest first. Future runs read the YAML `entries` above as the dedup set.
 
+
+## 2027-Jan-02
+- **Update: Qwen Code 0.36.0 now starts a project's own hooks and tool servers in unattended runs** — Update to 1 Jan item. npm 1 Jan 07:18Z: qwen -p, piped and stream-JSON runs start project hooks and MCP servers without approval outside Docker/Podman sandboxes (#23499); rejected items stay off; folder trust or --safe-mode prevents it; project skill discovery anchored to workspace root, subfolder-only skills no longer load (#23293); Reload runtime applies workspace skills to existing sessions (#23309). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-02.html)
+- **Update: ffmpeg-skill can now hide faces and bleep out names before you share a video** — Update to 1 Jan item. 5.8.0 (1 Jan 07:03Z) to 5.13.1 (2 Jan 01:45Z): redact --faces/--words (5.9), make short --record/--from-record --fix (5.10), low-frame-rate --except fix, redo affected videos (5.11), update/--rollback/--auto off by default (5.12), caption --karaoke with 445 MB models (5.13); SKILL.md 197 -> 177 lines. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-02.html)
+- **OpenFilm 1.0 gives your coding agent a video editor you can take over** — First mention. Release 1 Jan, npm 14:59Z: MIT, npx skills add openfilm/openfilm, 24 SKILL.md files in the package, Studio editor, private screenings with password, 4 GB uploads, Node 22.2+ and ffmpeg; desktop 1.0 for macOS Apple silicon and Windows x64 only. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-02.html)
+- **Update: OpenClaw puts off a change that could have broken skill plugins** — Update to 1 Jan item. 2026.12.27 (npm 1 Jan 15:34Z): 51 Plugin SDK compatibility removals due 31 Dec now removal-pending with no date, incl. skill-command-discovery-sync (#238107); 2026.12.26 (npm 1 Jan 05:44Z): workspace skills load through double symlinks (#218802), POSIX tests only. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-02.html)
+- **oh-my-codex 0.36.3 stops calling a plan finished when reviews are still open** — 0.36.1 to 0.36.3 all 1 Jan (0.36.3 npm 23:25Z): ultragoal nested review chains resolve, stranded reviews reported blocked with exit 0 (#5094); ordinary completion default vs --strict full gate (#5139); tracker tickets need user request or approval, instruction only (#5131). [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-02.html)
 
 ## 2027-Jan-01
 - **Update: Claude Desktop can now keep plugins you add up to date by itself** — Update to 31 Dec item. 20.12914.0 dated 31 Dec, 3P deployments section: user-added marketplace plugins also run in Code sessions, incl. earlier ones (userPluginMarketplacesEnabled); Sync automatically default-on for new marketplaces, about daily, brings new hooks/programs; off via disableAutoUpdates or disableNonessentialTelemetry; in-task reminders. [digest](../essential-skill-md-for-productivity/essential-skill-md-for-productivity-2027-Jan-01.html)
