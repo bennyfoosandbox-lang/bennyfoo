@@ -2,10 +2,59 @@
 topic: "Using AI for Business Productivity"
 topic_slug: using-ai-for-business-productivity
 created: 2026-07-20
-last_run: 2027-01-01
-run_count: 155
-digest_count: 155
+last_run: 2027-01-02
+run_count: 156
+digest_count: 156
 entries:
+  - fingerprint: anthropic-sift-chat-titles-team-enterprise-june-2024-dec-2026-disclosure-jan2027
+    title: "Anthropic says it wrongly sent Claude chat titles to an outside fraud-checking firm for two and a half years, business plans included"
+    first_seen: 2027-01-02
+    digest: using-ai-for-business-productivity-2027-Jan-02.html
+    urls:
+      - https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+      - https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
+      - https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/
+      - https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371
+      - https://aragonresearch.com/anthropic-and-sift-inside-the-enterprise-privacy-blind-spot/
+  - fingerprint: chatgpt-desktop-mac-codex-git-diff-upload-bug-mooth-openai-confirms-jan2027
+    title: "ChatGPT's Mac app sent unfinished code to OpenAI even when users had switched data sharing off"
+    first_seen: 2027-01-02
+    digest: using-ai-for-business-productivity-2027-Jan-02.html
+    urls:
+      - https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+      - https://www.notebookcheck.net/ChatGPT-Desktop-sent-plaintext-Git-code-to-OpenAI-even-with-training-and-analytics-off.1493159.0.html
+      - https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/
+      - https://officechai.com/ai/openai-admits-chatgpt-desktop-sent-users-code-changes-to-its-servers-even-with-analytics-turned-off/
+      - https://blog.pebblous.ai/blog/chatgpt-desktop-codex-git-diff-upload/en/
+  - fingerprint: maryland-afscme-council-3-tentative-contract-ai-terms-25000-state-workers-dec2026
+    title: "Maryland agrees not to punish state workers for an AI system's mistakes, in a draft contract covering about 25,000 people"
+    first_seen: 2027-01-02
+    digest: using-ai-for-business-productivity-2027-Jan-02.html
+    urls:
+      - https://marylandmatters.org/2026/12/31/state-union-reach-multiyear-deal-to-increase-wages-protect-workers-from-ai/
+      - https://www.thebanner.com/politics-power/state-government/afscme-maryland-wes-moore-agreement-MMZPIZ2M5ZDURP2ZS6JPLEUW5U/
+      - https://wtop.com/maryland/2027/01/state-union-reach-multiyear-deal-to-increase-wages-protect-workers-from-ai/
+      - https://www.wbaltv.com/article/maryland-state-workers-union-deal-pay-raises-layoff-protections/74827458
+      - https://baltimorechronicle.com/politics/afscme-maryland-contract-state-workers/
+  - fingerprint: ft-poll-193-economists-ai-jobs-2027-55pct-little-net-change-36pct-moderate-3pct-large-jan2027
+    title: "Most economists in an FT poll expect AI to change total job numbers little in 2027, but see new graduates losing out"
+    first_seen: 2027-01-02
+    digest: using-ai-for-business-productivity-2027-Jan-02.html
+    urls:
+      - https://www.tovima.com/financial-times/big-economies-set-to-withstand-ai-jobs-disruption-in-2027-ft-poll-finds/
+      - https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027
+      - https://www.chaincatcher.com/en/article/2316707
+      - https://finance.biggo.com/news/899727ca-31bc-4153-9421-3dbcede99ca5
+  - fingerprint: korea-new-year-messages-2027-hd-hyundai-doosan-hyosung-bespin-511-agents-redesign-work
+    title: "Korean company heads use New Year messages to ask for results from AI, and tell staff the final decision stays with people"
+    first_seen: 2027-01-02
+    digest: using-ai-for-business-productivity-2027-Jan-02.html
+    urls:
+      - https://www.dailian.co.kr/news/view/1734708/%EB%B0%95%EC%A0%95%EC%9B%90-%EB%91%90%EC%82%B0-%ED%9A%8C%EC%9E%A5-%EC%A0%81%EA%B8%B0-%ED%88%AC%EC%9E%90%EB%A1%9C-AI-2027
+      - https://biz.heraldcorp.com/article/10984832
+      - https://www.etoday.co.kr/news/view/2667266
+      - https://www.aitimes.com/news/articleView.html?idxno=219097
+      - https://www.fnnews.com/news/202612311734032337
   - fingerprint: technalysis-agentic-ai-1006-us-one-in-five-slowed-hiring-26pct-agents-as-employees-dec2026
     title: "One in five US companies in a survey have slowed or avoided hiring because of AI agents"
     first_seen: 2027-01-01
@@ -6635,6 +6684,13 @@ entries:
 # Knowledge Base — Using AI for Business Productivity
 
 Running log of everything already covered, newest first. Each bullet links the digest it appeared in. Future runs read the YAML `entries` above as the dedup set so nothing here is reported twice.
+
+## 2027-Jan-02
+- **Anthropic says it wrongly sent Claude chat titles to an outside fraud-checking firm for two and a half years, business plans included** — Disclosed c. 1 Jan: chat/project/artifact titles (can quote prompts), some page addresses and limited mobile location sent to fraud vendor Sift; web + Desktop, all plans incl. Team/Enterprise, Jun 2024-Dec 2026; full chats not shared; API, Bedrock, Vertex, Foundry, CLI, Gov excluded; deletion in progress; vendor audit under way. Separate from Umber Finch (30 Dec entry). [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-02.html)
+- **ChatGPT's Mac app sent unfinished code to OpenAI even when users had switched data sharing off** — c. 31 Dec-1 Jan: Mooth found ChatGPT Desktop (macOS, build 26.1218) uploaded uncommitted/untracked Git changes up to 1 MiB per turn with training and analytics off; OpenAI's Sottiaux confirmed June bug, feature disabled, data being deleted; Free/Plus/Pro/Team in scope, Enterprise ZDR and Codex CLI not; client fix unconfirmed. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-02.html)
+- **Maryland agrees not to punish state workers for an AI system's mistakes, in a draft contract covering about 25,000 people** — 31 Dec: tentative three-year deal, ~25,000 state workers; no discipline over 'rogue AI outputs', no employee likenesses in AI models, limits on AI surveillance, joint labor-management AI committee; ratification vote expected January; contract text not seen. Watch for the vote. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-02.html)
+- **Most economists in an FT poll expect AI to change total job numbers little in 2027, but see new graduates losing out** — 1 Jan: annual FT survey of 193 economists (December): 55% little or no net AI employment change in major economies in 2027, 36% moderate net losses, 3% large; graduates and junior white-collar most exposed via slower hiring; AI investment/asset correction a bigger worry. Read via secondary coverage. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-02.html)
+- **Korean company heads use New Year messages to ask for results from AI, and tell staff the final decision stays with people** — 31 Dec-1 Jan: Doosan (AI as skilled colleague, redesign processes), HD Hyundai ('AI native' staff; robotics unit problem-solving time -63% with Palantir agents), Hyosung (people decide and answer for results), Bespin Global (511 agents, 36,800 hours/year, figure first used Oct 2026; ~72 hours per agent); all self-reported. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-02.html)
 
 ## 2027-Jan-01
 - **One in five US companies in a survey have slowed or avoided hiring because of AI agents** — Dec 2026 survey, 1,006 US tech decision-makers (medium/large firms): ~20% slowed or avoided hiring due to agents, 12% cut staff in an area, 18% hired for AI roles; 42% expect smaller workforce in 24 months, 15% larger; ~26% treat agents as employees, 7% fully autonomous, 61% human oversight; self-reported. [digest](../using-ai-for-business-productivity/using-ai-for-business-productivity-2027-Jan-01.html)
